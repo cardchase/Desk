@@ -447,7 +447,7 @@ class LatestSoccerSyncer:
         comp_urls = load_competition_urls(self.data_dir, green_only=green_only)
         self.log(
             f"🏆 Current-Season Catch-Up: scanning {len(comp_urls):,} "
-            f"{'Green Tier ' if green_only else ''}competitions (first/latest `/results/` page only)."
+            f"{'Green Tier ' if green_only else ''}competitions (current season `/results/`, auto-paginating up to {max_pages_per_comp} pages)."
         )
         page = await context.new_page()
         await Stealth().apply_stealth_async(page)
@@ -456,63 +456,75 @@ class LatestSoccerSyncer:
 
         try:
             for idx, comp_url in enumerate(comp_urls, 1):
-                try:
-                    await page.goto(comp_url, wait_until="domcontentloaded", timeout=30000)
-                    await page.wait_for_timeout(2000)
-                    if idx == 1:
+                for attempt in range(2):
+                    try:
+                        await page.goto(comp_url, wait_until="domcontentloaded", timeout=30000)
+                        await page.wait_for_timeout(2000)
+                        if idx == 1 and attempt == 0:
+                            try:
+                                accept_btn = page.locator('#onetrust-accept-btn-handler, button:has-text("I Accept")').first
+                                if await accept_btn.count() > 0:
+                                    await accept_btn.click(timeout=1500)
+                            except Exception:
+                                pass
+
+                        comp_new = 0
+                        for pnum in range(1, max_pages_per_comp + 1):
+                            for _ in range(8):
+                                await page.evaluate("window.scrollBy(0, 900)")
+                                await page.wait_for_timeout(250)
+
+                            links = await page.evaluate(r"""() => {
+                                let out = [];
+                                let seen = new Set();
+                                for (let a of document.querySelectorAll('a[href*="/football/"]')) {
+                                    let raw = (a.href || '').split('?')[0];
+                                    let href = raw.includes('/h2h/') ? raw.replace(/:[^/]*$/, '') : raw.split('#')[0];
+                                    if (!href || seen.has(href)) continue;
+                                    if (href.includes('/results') || href.includes('/standings') || href.includes('/outrights') || href.includes('/user/')) continue;
+                                    if (!(href.includes('/h2h/') || /-[a-zA-Z0-9]{8}\/?$/.test(href))) continue;
+                                    seen.add(href);
+                                    out.push(href);
+                                }
+                                return out;
+                            }""")
+
+                            page_new = 0
+                            for u in links:
+                                if u not in known_urls and u not in seen_new:
+                                    seen_new.add(u)
+                                    discovered.append(u)
+                                    page_new += 1
+                                    comp_new += 1
+
+                            # Early-stop: if we hit already-scraped matches (0 new on this page), stop paginating!
+                            if page_new == 0:
+                                break
+
+                            # Try clicking Next page if available
+                            next_btn = page.locator('a.pagination-link:has-text("Next"), a[aria-label="Next"]').first
+                            if await next_btn.count() > 0:
+                                await next_btn.click(timeout=2000)
+                                await page.wait_for_timeout(1800)
+                            else:
+                                break
+
+                        if comp_new > 0 or idx % 25 == 0:
+                            short_c = comp_url.replace("https://www.oddsportal.com/football/", "").strip("/")
+                            self.log(f"  [{idx}/{len(comp_urls)}] {short_c}: +{comp_new} new match URLs (total queued: {len(discovered):,})")
+                        break
+                    except Exception as e:
+                        # Recycle tab immediately so an in-flight redirect NEVER cascades into the next competition!
                         try:
-                            accept_btn = page.locator('#onetrust-accept-btn-handler, button:has-text("I Accept")').first
-                            if await accept_btn.count() > 0:
-                                await accept_btn.click(timeout=1500)
+                            await page.close()
                         except Exception:
                             pass
-
-                    comp_new = 0
-                    for pnum in range(1, max_pages_per_comp + 1):
-                        for _ in range(8):
-                            await page.evaluate("window.scrollBy(0, 900)")
-                            await page.wait_for_timeout(250)
-
-                        links = await page.evaluate(r"""() => {
-                            let out = [];
-                            let seen = new Set();
-                            for (let a of document.querySelectorAll('a[href*="/football/"]')) {
-                                let raw = (a.href || '').split('?')[0];
-                                let href = raw.includes('/h2h/') ? raw.replace(/:[^/]*$/, '') : raw.split('#')[0];
-                                if (!href || seen.has(href)) continue;
-                                if (href.includes('/results') || href.includes('/standings') || href.includes('/outrights') || href.includes('/user/')) continue;
-                                if (!(href.includes('/h2h/') || /-[a-zA-Z0-9]{8}\/?$/.test(href))) continue;
-                                seen.add(href);
-                                out.push(href);
-                            }
-                            return out;
-                        }""")
-
-                        page_new = 0
-                        for u in links:
-                            if u not in known_urls and u not in seen_new:
-                                seen_new.add(u)
-                                discovered.append(u)
-                                page_new += 1
-                                comp_new += 1
-
-                        # Early-stop: if we hit already-scraped matches (0 new on this page), stop paginating!
-                        if page_new == 0:
-                            break
-
-                        # Try clicking Next page if available
-                        next_btn = page.locator('a.pagination-link:has-text("Next"), a[aria-label="Next"]').first
-                        if await next_btn.count() > 0:
-                            await next_btn.click(timeout=2000)
-                            await page.wait_for_timeout(1800)
-                        else:
-                            break
-
-                    if comp_new > 0 or idx % 25 == 0:
-                        short_c = comp_url.replace("https://www.oddsportal.com/football/", "").strip("/")
-                        self.log(f"  [{idx}/{len(comp_urls)}] {short_c}: +{comp_new} new match URLs (total queued: {len(discovered):,})")
-                except Exception as e:
-                    self.log(f"  ⚠️ [{idx}/{len(comp_urls)}] Skip {comp_url}: {e}")
+                        page = await context.new_page()
+                        await Stealth().apply_stealth_async(page)
+                        if attempt == 0 and ("interrupted by another navigation" in str(e) or "Execution context was destroyed" in str(e)):
+                            continue
+                        self.log(f"  ⚠️ [{idx}/{len(comp_urls)}] Skip {comp_url}: {type(e).__name__} ({str(e).splitlines()[0][:120]})")
+                        break
         finally:
             try:
                 await page.close()
