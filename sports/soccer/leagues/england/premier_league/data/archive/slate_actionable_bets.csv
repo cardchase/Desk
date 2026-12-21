@@ -1,0 +1,8 @@
+Date,Match,Stream,Selection,Bookmaker_Odds,Model_Prob,Model_Fair_Odds,Expected_Value,Stake_Units,Rationale
+2026-11-14,Bournemouth vs Aston Villa,BTTS: Yes,BTTS: YES,1.95,52.3%,1.91,+2.1%,1.0,High-Odds BTTS Yes Neural Alpha (+2.1% EV vs implied 51.3%)
+2026-11-14,Bournemouth vs Aston Villa,1X2: Away Win,Away Win (Aston Villa),2.8,38.9%,2.57,+8.9%,1.0,"Road Warrior Away Value (+8.9% EV, Odds 2.80 in 2.65-3.45 zone, AwayElo=1674 vs HomeElo=1722, Mu_Away=1.15>=1.05)"
+2026-11-14,Chelsea vs Brentford,Same-Game Combo,BTTS Yes + Over 2.5,2.3,51.1%,1.96,+17.4%,1.0,"Bilateral High-Tempo Shootout (Lambda=1.76>=1.45, Mu=1.36>=1.25, ExpG=3.12>=2.90)"
+2026-11-15,Leeds vs Nottingham,1X2: Draw,Draw (X),3.8,27.2%,3.68,+3.2%,1.0,"Dual-Consensus Tactical Parity Draw (EV_Gen=+7.4%, EV_NN=+3.2%)"
+2026-11-15,Fulham vs Newcastle,1X2: Away Win,Away Win (Newcastle),3.0,38.9%,2.57,+16.7%,1.0,"Road Warrior Away Value (+16.7% EV, Odds 3.00 in 2.65-3.45 zone, AwayElo=1565 vs HomeElo=1569, Mu_Away=1.12>=1.05)"
+2026-11-15,Sunderland vs West Ham,Totals: Under 2.5,Under 2.5 Goals,1.98,54.6%,1.83,+8.0%,1.0,"Contrarian Under 2.5 Neural Alpha (+8.0% EV, P_NN=54.6%, ExpG=2.68<2.90)"
+2026-11-15,Sunderland vs West Ham,1X2: Away Win,Away Win (West Ham),3.4,38.9%,2.57,+32.3%,1.0,"Road Warrior Away Value (+32.3% EV, Odds 3.40 in 2.65-3.45 zone, AwayElo=1559 vs HomeElo=1562, Mu_Away=1.12>=1.05)"

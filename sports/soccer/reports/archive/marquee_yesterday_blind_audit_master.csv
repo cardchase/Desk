@@ -1,0 +1,23 @@
+Num,Competition,Match,Actual_Score,Market,Pick,Odds,Stake,Result,PnL
+1,Premier League,Newcastle vs Arsenal,2-2,Totals Over 2.5,Over 2.5,1.76,1.0,WON,0.76
+2,Premier League,Manchester City vs Fulham,1-1,Totals Under 2.5,Under 2.5,2.92,1.0,WON,1.92
+3,Premier League,Manchester City vs Fulham,1-1,BTTS,BTTS No,2.1,1.0,LOST,-1.0
+4,Premier League,Bournemouth vs Nottingham,2-0,Totals Over 2.5,Over 2.5,2.1,1.0,LOST,-1.0
+5,Premier League,Tottenham vs Ipswich,2-0,Totals Under 2.5,Under 2.5,2.6,1.0,WON,1.6
+6,Premier League,Chelsea vs Leeds,1-4,Totals Over 2.5,Over 2.5,1.92,1.0,WON,0.92
+7,Premier League,Aston Villa vs Sunderland,0-0,BTTS,BTTS No,2.1,1.0,WON,1.1
+8,Bundesliga,Schalke vs Stuttgart,0-0,Double Chance,DC X2,1.29,1.0,WON,0.29
+9,Bundesliga,Schalke vs Stuttgart,0-0,Totals Under 2.5,Under 2.5,3.0,1.0,WON,2.0
+10,Bundesliga,Schalke vs Stuttgart,0-0,BTTS,BTTS No,2.75,1.0,WON,1.75
+11,Bundesliga,Union Berlin vs RB Leipzig,1-5,Double Chance,DC X2,1.13,1.0,WON,0.13
+12,Bundesliga,Union Berlin vs RB Leipzig,1-5,Totals Over 2.5,Over 2.5,1.49,1.0,WON,0.49
+13,Bundesliga,Union Berlin vs RB Leipzig,1-5,BTTS,BTTS No,2.25,1.0,LOST,-1.0
+14,Bundesliga,B. Monchengladbach vs Dortmund,0-1,Double Chance,DC X2,1.22,1.0,WON,0.22
+15,Bundesliga,B. Monchengladbach vs Dortmund,0-1,Totals Over 2.5,Over 2.5,1.55,1.0,LOST,-1.0
+16,Bundesliga,Bayer Leverkusen vs Paderborn,4-0,Double Chance,DC 1X,1.1,1.0,WON,0.1
+17,Bundesliga,Bayer Leverkusen vs Paderborn,4-0,BTTS,BTTS No,2.25,1.0,WON,1.25
+18,Bundesliga,Eintracht Frankfurt vs Hoffenheim,1-0,Totals Over 2.5,Over 2.5,1.36,1.0,LOST,-1.0
+19,Ligue 1,Monaco vs Auxerre,1-1,Totals Over 2.5,Over 2.5,1.7,1.0,LOST,-1.0
+20,Ligue 1,Lens vs Toulouse,1-1,Double Chance,DC 1X,1.36,1.0,WON,0.36
+21,Ligue 1,Nice vs PSG,2-3,Totals Over 2.5,Over 2.5,1.4,1.0,WON,0.4
+22,Ligue 1,Nice vs PSG,2-3,BTTS,BTTS Yes,1.5,1.0,WON,0.5

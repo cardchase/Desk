@@ -1,0 +1,12 @@
+# Italy Serie A — Quantitative Syndicate Workspace
+- **Gatekeeper Tier**: Tier 1 Core Marquee (Rank #17)
+- **Generated**: 2026-11-30 12:38
+- **Source**: `sports/soccer/data/soccer_historical.csv` (Read-Only Sanitized Slice)
+- **Clean Matches**: `7,412` (`Train=6,812` | `Val=300` | `Blind Test=300`: `11 Jan 2026` → `29 Nov 2026`)
+- **Validation Champion**: `DC MLE (45%, xi=0.003, l2=1.8, rho=+0.047) + HistGBDT Poisson (50%) + Elo/Form Logistic (5%)` + Validation Platt Calibration
+- **Blind 300-Match Result (Policy A, Odds >= 1.50)**: `182` bets | `87` wins (`47.80%`) | **`-0.81u`** (`-0.45%` ROI) | Max DD `17.45u` | Goals MAE `0.907/0.9` | Law 11 Market-Beating: **`1/4`**
+- **Reports**:
+  - Master Excel Workbook: `reports/serie_a_season_audit_300_matches.xlsx`
+  - Interactive Visualizer: `reports/serie_a_interactive_equity_visualizer.html`
+  - Validation Model Tournament: `reports/model_tournament_validation.csv`
+  - Actionable Bets Ledger: `reports/backtest_300_actionable_bets.csv`

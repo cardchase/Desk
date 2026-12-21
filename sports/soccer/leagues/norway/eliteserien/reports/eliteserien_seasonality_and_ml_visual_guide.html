@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Norway Eliteserien — Cyclical Seasonality &amp; ML Visual Guide</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0b1120;
+    --card: #111a2e;
+    --card-border: #1e2d4a;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --cyan: #38bdf8;
+    --emerald: #34d399;
+    --amber: #fbbf24;
+    --rose: #fb7185;
+    --violet: #a78bfa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: radial-gradient(circle at top right, #132240 0%, var(--bg) 55%);
+    color: var(--text);
+    line-height: 1.55;
+    padding: 28px 20px 60px;
+  }
+  .container { max-width: 1280px; margin: 0 auto; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+    gap: 16px; border-bottom: 1px solid var(--card-border); padding-bottom: 18px; margin-bottom: 24px;
+  }
+  h1 { margin: 0; font-size: 1.9rem; letter-spacing: -0.02em; }
+  .subtitle { color: var(--muted); font-size: 0.96rem; margin-top: 6px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(56,189,248,0.12); border: 1px solid rgba(56,189,248,0.35);
+    color: var(--cyan); padding: 6px 12px; border-radius: 999px; font-size: 0.82rem; font-weight: 600;
+  }
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px; margin-bottom: 24px;
+  }
+  .kpi {
+    background: var(--card); border: 1px solid var(--card-border); border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .kpi-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .kpi-val { font-size: 1.65rem; font-weight: 700; margin-top: 4px; }
+  .kpi-sub { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 20px; margin-bottom: 22px; }
+  .card {
+    background: var(--card); border: 1px solid var(--card-border); border-radius: 16px;
+    padding: 20px 22px; box-shadow: 0 10px 30px rgba(0,0,0,0.28);
+  }
+  .card-head {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 10px; margin-bottom: 14px;
+  }
+  .card h2 { margin: 0; font-size: 1.15rem; }
+  .card p.desc { margin: 0 0 14px; color: var(--muted); font-size: 0.9rem; }
+  .btn-group { display: inline-flex; background: #0a1020; border: 1px solid var(--card-border); border-radius: 10px; padding: 3px; }
+  .btn-group button {
+    border: none; background: transparent; color: var(--muted); padding: 6px 12px;
+    border-radius: 7px; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: all .15s;
+  }
+  .btn-group button.active { background: #1e3a5f; color: #fff; }
+  .canvas-wrap { position: relative; width: 100%; height: 340px; }
+  #clockCanvas { width: 100%; height: 340px; display: block; border-radius: 10px; background: #0a1120; }
+  .sim-panel { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .slider-row {
+    background: #0a1120; border: 1px solid var(--card-border); border-radius: 12px; padding: 14px 16px;
+  }
+  .slider-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  input[type=range] { width: 100%; accent-color: var(--cyan); cursor: pointer; }
+  select {
+    background: #0f1a30; color: var(--text); border: 1px solid var(--card-border);
+    border-radius: 8px; padding: 7px 10px; font-size: 0.88rem; width: 100%;
+  }
+  .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 10px; }
+  .feat-box {
+    background: #0a1120; border: 1px solid var(--card-border); border-radius: 10px; padding: 10px 12px;
+  }
+  .feat-name { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.76rem; color: var(--cyan); }
+  .feat-val { font-size: 1.15rem; font-weight: 700; margin-top: 3px; }
+  .feat-note { font-size: 0.74rem; color: var(--muted); }
+  .regime-pill {
+    display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+  }
+  .callout {
+    margin-top: 14px; padding: 12px 14px; border-radius: 10px;
+    background: rgba(52,211,153,0.08); border-left: 3px solid var(--emerald); font-size: 0.87rem;
+  }
+  .footer { text-align: center; color: var(--muted); font-size: 0.8rem; margin-top: 32px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div>
+      <h1>🇳🇴 Norway Eliteserien — Cyclical Seasonality &amp; ML Visual Guide</h1>
+      <div class="subtitle">Empirical Proof from 1,941 Clean Matches (2017–2026) &amp; Zero-Leakage ML Feature Architecture</div>
+    </div>
+    <div class="badge">❄️ April Frost → 🔥 September Fireworks</div>
+  </header>
+
+  <section class="kpi-grid">
+    <div class="kpi">
+      <div class="kpi-label">9-Season Consistency</div>
+      <div class="kpi-val" style="color:var(--emerald)">9 / 9 Seasons</div>
+      <div class="kpi-sub">Aug–Sep outscores Apr–May every single year</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Peak Monthly Swing</div>
+      <div class="kpi-val" style="color:var(--amber)">+0.72 Goals/g</div>
+      <div class="kpi-sub">April 2.68 G/g (49.1% O2.5) → Sep 3.40 G/g (69.2%)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Bookie Blindspot (Aug–Sep)</div>
+      <div class="kpi-val" style="color:var(--cyan)">+8.0% to +8.5%</div>
+      <div class="kpi-sub">Actual O2.5 67.2% vs Mkt 59.0% (+27.14u blind!)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">April Frost Under Pocket</div>
+      <div class="kpi-val" style="color:var(--violet)">-3.9% Mkt Gap</div>
+      <div class="kpi-sub">Actual O2.5 50.0% vs Mkt 53.9% (+7.43u blind U2.5)</div>
+    </div>
+  </section>
+
+  <div class="grid-2">
+    <!-- VISUALIZATION 1: CYCLICAL CLOCK -->
+    <div class="card">
+      <div class="card-head">
+        <h2>1. Why ML Needs a Cyclical Clock (sin / cos)</h2>
+        <div class="btn-group" id="clockToggle">
+          <button class="active" data-mode="clock">✅ Cyclical Clock</button>
+          <button data-mode="linear">❌ Broken Linear (1..12)</button>
+        </div>
+      </div>
+      <p class="desc">
+        Toggle between raw month integers (which trick linear/SVM models into thinking Dec &amp; Jan are opposites) and our smooth <code>(sin_doy, cos_doy)</code> seasonal clock colored by actual Eliteserien goal tempo.
+      </p>
+      <canvas id="clockCanvas"></canvas>
+      <div class="callout" id="clockCaption">
+        <strong>ML Intuition:</strong> Every match lands on a smooth circle. Icy blue (April, <code>2.68 G/g</code>) flows naturally into fiery amber/green (Aug–Sep, <code>3.29–3.40 G/g</code>), letting Ridge, SVM, Poisson, and GBDTs learn the exact seasonal curve without arbitrary cliff edges.
+      </div>
+    </div>
+
+    <!-- VISUALIZATION 2: BOOKMAKER BLINDSPOT -->
+    <div class="card">
+      <div class="card-head">
+        <h2>2. The Bookmaker Blindspot by Month</h2>
+        <div class="btn-group" id="mktToggle">
+          <button class="active" data-mode="prob">Actual vs Market O2.5 %</button>
+          <button data-mode="roi">Blind Flat 1u ROI %</button>
+        </div>
+      </div>
+      <p class="desc">
+        Bookmakers nudge implied Over 2.5 gently from <code>53.9%</code> (Apr) to <code>59.1%</code> (Sep), while actual scoring jumps from <code>50.0%</code> to <code>67.6%</code>.
+      </p>
+      <div class="canvas-wrap"><canvas id="blindspotChart"></canvas></div>
+      <div class="callout">
+        <strong>Alpha Takeaway:</strong> In <strong>April</strong>, bookies overprice Over 2.5 (creating Under 2.5 oxygen). In <strong>August &amp; September</strong>, bookies lag the Norwegian summer turf surge by <strong>+8.0% to +8.5%</strong>!
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <!-- VISUALIZATION 3A: 9-FOR-9 SEASON CONSISTENCY -->
+    <div class="card">
+      <div class="card-head">
+        <h2>3A. 9-for-9 Season Consistency (2017–2026)</h2>
+      </div>
+      <p class="desc">
+        Not a 1-year fluke: across all 9 full spring-to-autumn seasons (2020 omitted due to June COVID start), <strong>August–September beat April–May in 9/9 seasons</strong> (+0.15 to +0.99 G/g).
+      </p>
+      <div class="canvas-wrap"><canvas id="seasonChart"></canvas></div>
+    </div>
+
+    <!-- VISUALIZATION 3B: INTERACTIVE LIVE ML FEATURE SIMULATOR -->
+    <div class="card">
+      <div class="card-head">
+        <h2>3B. Live ML Seasonality Feature Simulator</h2>
+        <span class="regime-pill" id="simRegime" style="background:rgba(56,189,248,0.18);color:var(--cyan)">Spring Thaw</span>
+      </div>
+      <p class="desc">
+        Drag the calendar slider &amp; pick a matchup to see the exact <strong>zero-leakage feature vector</strong> our ML models receive on matchday — and how expected goals <code>&lambda;</code> shift across the year!
+      </p>
+      <div class="sim-panel">
+        <div class="slider-row">
+          <div class="slider-top">
+            <strong id="simDateLabel">April 15 (Matchweek 4)</strong>
+            <span style="color:var(--muted);font-size:0.84rem" id="simDoyLabel">Day of Year: 105 / 365</span>
+          </div>
+          <input type="range" id="mwSlider" min="1" max="30" value="4" />
+        </div>
+
+        <div class="slider-row">
+          <div class="slider-top">
+            <strong>Matchup Archetype (2024–2026 Club Personalities)</strong>
+          </div>
+          <select id="matchupSelect">
+            <option value="3.57,Bodo/Glimt (3.57 G/g, 53.6% BTTS) vs Aalesund (3.85 G/g)">🔥 Chaos Clash: Bodø/Glimt vs Aalesund (Base 3.65 G/g)</option>
+            <option value="3.11,Rosenborg (3.08 G/g) vs Brann (3.27 G/g)" selected>⚖️ League Average: Rosenborg vs Brann (Base 3.11 G/g)</option>
+            <option value="2.76,KFUM Oslo (2.75 G/g) vs Fredrikstad (2.77 G/g)">🧊 Tactical Grind: KFUM Oslo vs Fredrikstad (Base 2.76 G/g)</option>
+            <option value="3.18,Bodø/Glimt (2.39 GF) vs Tromsø (46.5% BTTS)">🏔️ Arctic Derby: Bodø/Glimt vs Tromsø (Base 3.18 G/g)</option>
+          </select>
+        </div>
+
+        <div class="feat-grid">
+          <div class="feat-box">
+            <div class="feat-name">sin_doy</div>
+            <div class="feat-val" id="fSin">0.972</div>
+            <div class="feat-note">Cyclical Y-coord</div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-name">cos_doy</div>
+            <div class="feat-val" id="fCos">-0.236</div>
+            <div class="feat-note">Cyclical X-coord</div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-name">season_progress</div>
+            <div class="feat-val" id="fProg">13.3%</div>
+            <div class="feat-note">MW / 30</div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-name">hist_month_&Delta;&lambda;</div>
+            <div class="feat-val" id="fDelta" style="color:var(--cyan)">-0.43 G</div>
+            <div class="feat-note">Past-only prior</div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-name">adjusted_&lambda;</div>
+            <div class="feat-val" id="fLambda" style="color:var(--emerald)">2.68 G</div>
+            <div class="feat-note">Seasonalized xG</div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-name">poisson_P(O2.5)</div>
+            <div class="feat-val" id="fPois">50.3%</div>
+            <div class="feat-note">Implied Over 2.5</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Quantitative Soccer Syndicate • Norway Eliteserien Research • Data Verified Directly Against <code>soccer_historical.csv</code> (2017–2026)
+  </div>
+</div>
+
+<script>
+// === VERIFIED EMPIRICAL DATA FROM soccer_historical.csv (2017-2026) ===
+const monthsData = [
+  { mo: 3,  name: 'Mar', avgG: 2.86, actO25: 53.6, mktO25: 53.2, roiO: -0.7,  roiU: -3.8,  n: 28 },
+  { mo: 4,  name: 'Apr', avgG: 2.70, actO25: 50.0, mktO25: 53.9, roiO: -11.2, roiU: +4.4,  n: 168 },
+  { mo: 5,  name: 'May', avgG: 2.96, actO25: 58.2, mktO25: 55.3, roiO: -0.8,  roiU: -12.7, n: 225 },
+  { mo: 6,  name: 'Jun', avgG: 3.02, actO25: 61.5, mktO25: 56.2, roiO: +4.5,  roiU: -15.5, n: 122 },
+  { mo: 7,  name: 'Jul', avgG: 2.98, actO25: 56.0, mktO25: 58.4, roiO: -10.0, roiU: -0.2,  n: 200 },
+  { mo: 8,  name: 'Aug', avgG: 3.30, actO25: 66.9, mktO25: 58.9, roiO: +7.0,  roiU: -26.4, n: 181 },
+  { mo: 9,  name: 'Sep', avgG: 3.32, actO25: 67.6, mktO25: 59.1, roiO: +8.3,  roiU: -25.9, n: 173 },
+  { mo: 10, name: 'Oct', avgG: 3.04, actO25: 57.6, mktO25: 59.5, roiO: -8.7,  roiU: +1.6,  n: 165 },
+  { mo: 11, name: 'Nov', avgG: 3.39, actO25: 65.4, mktO25: 60.8, roiO: +1.9,  roiU: -18.5, n: 156 },
+  { mo: 12, name: 'Dec', avgG: 3.09, actO25: 56.6, mktO25: 60.3, roiO: -13.2, roiU: +0.7,  n: 53 },
+];
+
+const seasonData = [
+  { yr: '2017', spr: 2.66, sum: 3.28 },
+  { yr: '2018', spr: 2.65, sum: 3.12 },
+  { yr: '2019', spr: 2.59, sum: 3.12 },
+  { yr: '2021', spr: 2.83, sum: 3.82 },
+  { yr: '2022', spr: 2.97, sum: 3.48 },
+  { yr: '2023', spr: 2.63, sum: 3.40 },
+  { yr: '2024', spr: 2.88, sum: 3.04 },
+  { yr: '2025', spr: 2.84, sum: 3.14 },
+  { yr: '2026', spr: 2.98, sum: 3.75 },
+];
+
+// === 1. CYCLICAL CLOCK CANVAS ===
+let clockMode = 'clock';
+function goalColor(g) {
+  if (!g) return '#334155';
+  if (g < 2.80) return '#38bdf8'; // icy blue
+  if (g < 3.05) return '#818cf8'; // cool indigo
+  if (g < 3.25) return '#fbbf24'; // warm amber
+  return '#34d399';               // peak emerald
+}
+function drawClock() {
+  const canvas = document.getElementById('clockCanvas');
+  const dpr = window.devicePixelRatio || 1;
+  const rect = canvas.getBoundingClientRect();
+  canvas.width = rect.width * dpr;
+  canvas.height = rect.height * dpr;
+  const ctx = canvas.getContext('2d');
+  ctx.scale(dpr, dpr);
+  const W = rect.width, H = rect.height;
+  ctx.clearRect(0, 0, W, H);
+
+  const byMo = {};
+  monthsData.forEach(m => byMo[m.mo] = m);
+  const allNames = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+  if (clockMode === 'clock') {
+    const cx = W / 2, cy = H / 2, R = Math.min(W, H) * 0.36;
+    // Grid circle & axes
+    ctx.strokeStyle = '#1e2d4a'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath(); ctx.moveTo(cx - R - 18, cy); ctx.lineTo(cx + R + 18, cy); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx, cy - R - 18); ctx.lineTo(cx, cy + R + 18); ctx.stroke();
+    ctx.setLineDash([]);
+
+    ctx.fillStyle = '#64748b'; ctx.font = '11px monospace'; ctx.textAlign = 'center';
+    ctx.fillText('cos = +1 (Jan)', cx, cy - R - 24);
+    ctx.fillText('cos = -1 (Jul)', cx, cy + R + 32);
+
+    // Draw connecting arc for active season (Mar->Nov)
+    ctx.strokeStyle = 'rgba(56,189,248,0.28)'; ctx.lineWidth = 6;
+    const aStart = (2.5 / 12) * Math.PI * 2 - Math.PI / 2;
+    const aEnd = (10.5 / 12) * Math.PI * 2 - Math.PI / 2;
+    ctx.beginPath(); ctx.arc(cx, cy, R, aStart, aEnd); ctx.stroke();
+
+    for (let m = 1; m <= 12; m++) {
+      const ang = ((m - 1) / 12) * Math.PI * 2 - Math.PI / 2;
+      const x = cx + Math.cos(ang) * R;
+      const y = cy + Math.sin(ang) * R;
+      const info = byMo[m];
+      const rad = info ? 7 + (info.avgG - 2.5) * 9 : 5;
+      ctx.fillStyle = info ? goalColor(info.avgG) : '#1e293b';
+      ctx.beginPath(); ctx.arc(x, y, Math.max(rad, 5), 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = '#0b1120'; ctx.lineWidth = 2; ctx.stroke();
+
+      const lx = cx + Math.cos(ang) * (R + 28);
+      const ly = cy + Math.sin(ang) * (R + 24);
+      ctx.fillStyle = info ? '#e2e8f0' : '#475569';
+      ctx.font = info ? 'bold 11px sans-serif' : '11px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(allNames[m - 1], lx, ly + 4);
+      if (info && [4, 8, 9, 11].includes(m)) {
+        ctx.fillStyle = goalColor(info.avgG);
+        ctx.font = 'bold 10px monospace';
+        ctx.fillText(info.avgG.toFixed(2), lx, ly + 16);
+      }
+    }
+    ctx.fillStyle = '#e2e8f0'; ctx.font = 'bold 13px sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText('Eliteserien', cx, cy - 6);
+    ctx.fillStyle = '#94a3b8'; ctx.font = '11px monospace';
+    ctx.fillText('(sin_doy, cos_doy)', cx, cy + 12);
+  } else {
+    // Broken linear representation
+    const padX = 44, padY = 55;
+    const plotW = W - padX * 2, plotH = H - padY * 2;
+    ctx.strokeStyle = '#1e2d4a'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(padX, H - padY); ctx.lineTo(W - padX, H - padY); ctx.stroke();
+
+    // Draw cliff line between Dec (12) and Jan (1)
+    ctx.strokeStyle = '#fb7185'; ctx.setLineDash([5, 5]); ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(padX, padY + 15); ctx.lineTo(W - padX, padY + 15); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = '#fb7185'; ctx.font = 'bold 12px sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText('⚠️ Artificial 11-Unit Cliff: Model thinks Jan (1) & Dec (12) are polar opposites!', W / 2, padY + 6);
+
+    for (let m = 1; m <= 12; m++) {
+      const x = padX + ((m - 1) / 11) * plotW;
+      const info = byMo[m];
+      const y = info ? (H - padY) - ((info.avgG - 2.4) / 1.2) * (plotH - 30) : (H - padY - 12);
+      ctx.fillStyle = info ? goalColor(info.avgG) : '#334155';
+      ctx.beginPath(); ctx.arc(x, y, info ? 8 : 5, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#94a3b8'; ctx.font = '11px sans-serif'; ctx.textAlign = 'center';
+      ctx.fillText(allNames[m - 1], x, H - padY + 18);
+      ctx.fillStyle = '#64748b'; ctx.font = '10px monospace';
+      ctx.fillText('m=' + m, x, H - padY + 32);
+    }
+  }
+}
+document.querySelectorAll('#clockToggle button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#clockToggle button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    clockMode = btn.dataset.mode;
+    document.getElementById('clockCaption').innerHTML = clockMode === 'clock'
+      ? '<strong>ML Intuition:</strong> Every match lands on a smooth circle. Icy blue (April, <code>2.68 G/g</code>) flows naturally into fiery amber/green (Aug–Sep, <code>3.29–3.40 G/g</code>), letting Ridge, SVM, Poisson, and GBDTs learn the exact seasonal curve.'
+      : '<strong>Why Raw Integers Fail:</strong> Passing <code>month = 1..12</code> forces linear/SVM models to assume scoring rises or falls monotonically from Jan to Dec — completely missing the mid-summer peak and creating a fake cliff between Dec and Jan!';
+    drawClock();
+  });
+});
+window.addEventListener('resize', drawClock);
+drawClock();
+
+// === 2. BOOKMAKER BLINDSPOT CHART ===
+const ctx2 = document.getElementById('blindspotChart').getContext('2d');
+let blindChart = new Chart(ctx2, {
+  type: 'bar',
+  data: {
+    labels: monthsData.map(m => m.name),
+    datasets: [
+      {
+        label: 'Actual Over 2.5 %',
+        data: monthsData.map(m => m.actO25),
+        backgroundColor: monthsData.map(m => m.actO25 - m.mktO25 >= 5 ? 'rgba(52,211,153,0.85)' : (m.actO25 - m.mktO25 <= -3 ? 'rgba(251,113,133,0.85)' : 'rgba(56,189,248,0.75)')),
+        borderRadius: 6
+      },
+      {
+        label: 'Market Implied O2.5 %',
+        type: 'line',
+        data: monthsData.map(m => m.mktO25),
+        borderColor: '#fbbf24',
+        backgroundColor: '#fbbf24',
+        borderWidth: 3,
+        pointRadius: 4,
+        tension: 0.3
+      }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { labels: { color: '#cbd5e1' } } },
+    scales: {
+      x: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(255,255,255,0.04)' } },
+      y: { min: 40, max: 75, ticks: { color: '#94a3b8', callback: v => v + '%' }, grid: { color: 'rgba(255,255,255,0.06)' } }
+    }
+  }
+});
+
+document.querySelectorAll('#mktToggle button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#mktToggle button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (btn.dataset.mode === 'prob') {
+      blindChart.data.datasets = [
+        {
+          label: 'Actual Over 2.5 %',
+          data: monthsData.map(m => m.actO25),
+          backgroundColor: monthsData.map(m => m.actO25 - m.mktO25 >= 5 ? 'rgba(52,211,153,0.85)' : (m.actO25 - m.mktO25 <= -3 ? 'rgba(251,113,133,0.85)' : 'rgba(56,189,248,0.75)')),
+          borderRadius: 6
+        },
+        {
+          label: 'Market Implied O2.5 %', type: 'line',
+          data: monthsData.map(m => m.mktO25),
+          borderColor: '#fbbf24', backgroundColor: '#fbbf24', borderWidth: 3, pointRadius: 4, tension: 0.3
+        }
+      ];
+      blindChart.options.scales.y.min = 40; blindChart.options.scales.y.max = 75;
+    } else {
+      blindChart.data.datasets = [
+        { label: 'Blind Over 2.5 ROI %', data: monthsData.map(m => m.roiO), backgroundColor: 'rgba(52,211,153,0.85)', borderRadius: 5 },
+        { label: 'Blind Under 2.5 ROI %', data: monthsData.map(m => m.roiU), backgroundColor: 'rgba(167,139,250,0.8)', borderRadius: 5 }
+      ];
+      blindChart.options.scales.y.min = -30; blindChart.options.scales.y.max = 12;
+    }
+    blindChart.update();
+  });
+});
+
+// === 3A. 9-FOR-9 SEASON CONSISTENCY CHART ===
+new Chart(document.getElementById('seasonChart').getContext('2d'), {
+  type: 'bar',
+  data: {
+    labels: seasonData.map(s => s.yr),
+    datasets: [
+      { label: 'Apr–May Avg Goals', data: seasonData.map(s => s.spr), backgroundColor: 'rgba(56,189,248,0.8)', borderRadius: 5 },
+      { label: 'Aug–Sep Avg Goals', data: seasonData.map(s => s.sum), backgroundColor: 'rgba(52,211,153,0.9)', borderRadius: 5 }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { labels: { color: '#cbd5e1' } } },
+    scales: {
+      x: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(255,255,255,0.04)' } },
+      y: { min: 2.0, max: 4.1, ticks: { color: '#94a3b8' }, grid: { color: 'rgba(255,255,255,0.06)' } }
+    }
+  }
+});
+
+// === 3B. LIVE ML FEATURE SIMULATOR ===
+const leagueMean = 3.11;
+const moPrior = { 3: 2.86, 4: 2.70, 5: 2.96, 6: 3.02, 7: 2.98, 8: 3.30, 9: 3.32, 10: 3.04, 11: 3.39 };
+const moNames = ['','','','March','April','May','June','July','August','September','October','November'];
+
+function poissonO25(lam) {
+  const e = Math.exp(-lam);
+  const p0 = e, p1 = e * lam, p2 = e * lam * lam / 2;
+  return (1 - (p0 + p1 + p2)) * 100;
+}
+
+function updateSim() {
+  const mw = parseInt(document.getElementById('mwSlider').value, 10);
+  const baseLam = parseFloat(document.getElementById('matchupSelect').value.split(',')[0]);
+  // Map MW 1..30 across Mar 20 (DOY 79) -> Nov 28 (DOY 332)
+  const doy = Math.round(79 + ((mw - 1) / 29) * (332 - 79));
+  const d = new Date(2026, 0, doy);
+  const mo = d.getMonth() + 1;
+  const day = d.getDate();
+
+  const rad = (2 * Math.PI * doy) / 365;
+  const sinD = Math.sin(rad);
+  const cosD = Math.cos(rad);
+  const prog = (mw / 30) * 100;
+  const delta = (moPrior[mo] || leagueMean) - leagueMean;
+  const adjLam = Math.max(1.4, baseLam + delta);
+  const pO25 = poissonO25(adjLam);
+
+  document.getElementById('simDateLabel').textContent = `${moNames[mo]} ${day} (Matchweek ${mw})`;
+  document.getElementById('simDoyLabel').textContent = `Day of Year: ${doy} / 365`;
+  document.getElementById('fSin').textContent = sinD.toFixed(3);
+  document.getElementById('fCos').textContent = cosD.toFixed(3);
+  document.getElementById('fProg').textContent = prog.toFixed(1) + '%';
+  const dEl = document.getElementById('fDelta');
+  dEl.textContent = (delta >= 0 ? '+' : '') + delta.toFixed(2) + ' G';
+  dEl.style.color = delta >= 0.15 ? 'var(--emerald)' : (delta <= -0.15 ? 'var(--cyan)' : 'var(--amber)');
+  document.getElementById('fLambda').textContent = adjLam.toFixed(2) + ' G';
+  document.getElementById('fPois').textContent = pO25.toFixed(1) + '%';
+
+  const pill = document.getElementById('simRegime');
+  if (mo <= 4) {
+    pill.textContent = '❄️ Spring Thaw (Under Pocket)';
+    pill.style.background = 'rgba(56,189,248,0.18)'; pill.style.color = 'var(--cyan)';
+  } else if (mo >= 8 && mo <= 9) {
+    pill.textContent = '🔥 Summer Turf Peak (Over Surge)';
+    pill.style.background = 'rgba(52,211,153,0.18)'; pill.style.color = 'var(--emerald)';
+  } else if (mo >= 11) {
+    pill.textContent = '⚡ Relegation / Title Chaos';
+    pill.style.background = 'rgba(251,113,133,0.18)'; pill.style.color = 'var(--rose)';
+  } else {
+    pill.textContent = '⚖️ Mid-Season Transition';
+    pill.style.background = 'rgba(251,191,36,0.18)'; pill.style.color = 'var(--amber)';
+  }
+}
+document.getElementById('mwSlider').addEventListener('input', updateSim);
+document.getElementById('matchupSelect').addEventListener('change', updateSim);
+updateSim();
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+{
+  "version": "Champion v2",
+  "league": "Netherlands Eredivisie",
+  "val_900": {
+    "bets": 240,
+    "wins": 146,
+    "strike_rate": 60.83,
+    "net_profit": 43.88,
+    "roi": 18.28,
+    "max_drawdown": 7.83
+  },
+  "val_900_totals": {
+    "bets": 143,
+    "wins": 87,
+    "strike_rate": 60.84,
+    "net_profit": 21.58,
+    "roi": 15.09,
+    "max_drawdown": 5.25
+  },
+  "val_900_btts": {
+    "bets": 97,
+    "wins": 59,
+    "strike_rate": 60.82,
+    "net_profit": 22.3,
+    "roi": 22.99,
+    "max_drawdown": 6.34
+  },
+  "test_300": {
+    "bets": 45,
+    "wins": 21,
+    "strike_rate": 46.67,
+    "net_profit": -6.48,
+    "roi": -14.4,
+    "max_drawdown": 12.45
+  },
+  "test_300_totals": {
+    "bets": 31,
+    "wins": 15,
+    "strike_rate": 48.39,
+    "net_profit": -5.07,
+    "roi": -16.35,
+    "max_drawdown": 10.31
+  },
+  "test_300_btts": {
+    "bets": 14,
+    "wins": 6,
+    "strike_rate": 42.86,
+    "net_profit": -1.41,
+    "roi": -10.07,
+    "max_drawdown": 3.89
+  },
+  "combined_1200_oos": {
+    "bets": 285,
+    "wins": 167,
+    "strike_rate": 58.6,
+    "net_profit": 37.4,
+    "roi": 13.12
+  },
+  "calibration_test_300": {
+    "Totals Over 2.5 (0.85*SDC +0.04 + 0.15*ML)": {
+      "n": 259,
+      "brier_mod": 0.22139,
+      "brier_mkt": 0.21826,
+      "diff_bps": 31.2,
+      "ll_mod": 0.63308,
+      "ll_mkt": 0.62633,
+      "beats": false,
+      "top20_yes": 90.0,
+      "top20_no": 55.0
+    },
+    "BTTS Yes/No (0.70*SDC -0.16 + 0.30*ML)": {
+      "n": 250,
+      "brier_mod": 0.22946,
+      "brier_mkt": 0.23002,
+      "diff_bps": -5.6,
+      "ll_mod": 0.65117,
+      "ll_mkt": 0.65217,
+      "beats": true,
+      "top20_yes": 85.0,
+      "top20_no": 45.0
+    }
+  },
+  "mls_audit": {
+    "unique_scores": 11,
+    "dc_contradictions": 0,
+    "flips": 43,
+    "exact_hits": 30,
+    "dir_hits": 136
+  }
+}

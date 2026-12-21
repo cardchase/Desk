@@ -41,6 +41,7 @@ backend/vibe_etl.db
 *.log
 *.tmp
 *.bak
+*.bak_*
 *.swp
 *~
 scratch/
@@ -48,6 +49,16 @@ backend/scratch/
 backend/outputs/
 backend/uploads/
 outputs/
+catboost_info/
+sports.zip
+sports/soccer/data/soccer_historical.csv
+sports/soccer/data/soccer_historical.parquet
+sports/soccer/data/.soccer_historical_parquet.meta
+sports/soccer/data/archive/
+sports/soccer/data/football_data_uk/
+sports/soccer/data/soccer_historical_corrupt_healed_patches.*
+sports/soccer/data/soccer_historical_corrupt_healing_state.*
+sports/soccer/data/soccer_historical_latest_sync.*
 
 # ==========================================
 # Environment Variables & Secrets

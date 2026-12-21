@@ -1,0 +1,8 @@
+Date,Match,Stream,Selection,Bookmaker_Odds,Model_Prob,Model_Fair_Odds,Expected_Value,Stake_Units,Rationale
+2026-11-14,Wolves vs West Ham,BTTS: Yes,BTTS: YES,1.95,58.0%,1.72,+13.2%,1.0,Deep MLP Alpha Edge (+13.2% EV). Neural win prob 58.0% vs Bookmaker implied 51.3%
+2026-11-14,Wolves vs West Ham,Totals: Over 2.5,Over 2.5 Goals,2.05,70.2%,1.42,+43.9%,1.0,"High-Conviction Goal Expectancy (3.63 goals >= 2.95 threshold, historical ~69% strike rate)"
+2026-11-14,Wolves vs West Ham,Same-Game Combo,BTTS Yes + Over 2.5,2.3,53.5%,1.87,+23.1%,1.0,Correlated High-Tempo Combo (Exp Goals 3.63 >= 2.95). 76.2% conditional covariance when BTTS lands
+2026-11-14,Brentford vs Newcastle,1X2: Draw,Draw (X),3.5,29.9%,3.35,+4.6%,1.0,Tactical Parity Lock (Elo Delta 1 <= 45). Fair Odds 3.35 vs Market 3.50 (+4.6% EV)
+2026-11-15,Ipswich vs Bournemouth,1X2: Draw,Draw (X),3.8,28.7%,3.48,+9.2%,1.0,Tactical Parity Lock (Elo Delta 4 <= 45). Fair Odds 3.48 vs Market 3.80 (+9.2% EV)
+2026-11-15,Birmingham vs Burnley,Totals: Over 2.5,Over 2.5 Goals,1.9,64.3%,1.55,+22.2%,1.0,"High-Conviction Goal Expectancy (3.31 goals >= 2.95 threshold, historical ~69% strike rate)"
+2026-11-15,Birmingham vs Burnley,Same-Game Combo,BTTS Yes + Over 2.5,2.3,49.0%,2.04,+12.7%,1.0,Correlated High-Tempo Combo (Exp Goals 3.31 >= 2.95). 76.2% conditional covariance when BTTS lands

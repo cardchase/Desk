@@ -1,0 +1,112 @@
+{
+  "league": "Italy Serie B",
+  "champion": {
+    "panel": "K5_MLP",
+    "models": [
+      "Dixon-Coles MLE",
+      "XGBoost",
+      "ExtraTrees",
+      "ElasticNet",
+      "MLP"
+    ],
+    "tier": "Opt A",
+    "scope": "Totals+BTTS",
+    "val_900_metrics": {
+      "bets": 244,
+      "wins": 121,
+      "strike_rate": 49.59,
+      "staked": 244.0,
+      "net_profit": 32.59,
+      "roi": 13.36,
+      "max_drawdown": 11.23,
+      "avg_odds": 2.31
+    },
+    "test_300_metrics": {
+      "bets": 61,
+      "wins": 24,
+      "strike_rate": 39.34,
+      "staked": 61.0,
+      "net_profit": -8.94,
+      "roi": -14.66,
+      "max_drawdown": 17.21,
+      "avg_odds": 2.22
+    }
+  },
+  "calibration_val_900": {
+    "Double Chance 1X": {
+      "n": 893,
+      "brier_mod": 0.1954,
+      "brier_mkt": 0.1869,
+      "brier_diff_bps": 85.2,
+      "ll_mod": 0.5789,
+      "ll_mkt": 0.559,
+      "beats": false
+    },
+    "Double Chance X2": {
+      "n": 893,
+      "brier_mod": 0.2328,
+      "brier_mkt": 0.2236,
+      "brier_diff_bps": 92.7,
+      "ll_mod": 0.6579,
+      "ll_mkt": 0.6381,
+      "beats": false
+    },
+    "Totals Over 2.5": {
+      "n": 794,
+      "brier_mod": 0.2497,
+      "brier_mkt": 0.2505,
+      "brier_diff_bps": -7.7,
+      "ll_mod": 0.6926,
+      "ll_mkt": 0.6946,
+      "beats": true
+    },
+    "BTTS Yes": {
+      "n": 777,
+      "brier_mod": 0.2495,
+      "brier_mkt": 0.254,
+      "brier_diff_bps": -44.3,
+      "ll_mod": 0.6922,
+      "ll_mkt": 0.7012,
+      "beats": true
+    }
+  },
+  "calibration_test_300": {
+    "Double Chance 1X": {
+      "n": 300,
+      "brier_mod": 0.1851,
+      "brier_mkt": 0.1814,
+      "brier_diff_bps": 36.6,
+      "ll_mod": 0.555,
+      "ll_mkt": 0.5447,
+      "beats": false
+    },
+    "Double Chance X2": {
+      "n": 300,
+      "brier_mod": 0.2299,
+      "brier_mkt": 0.2217,
+      "brier_diff_bps": 81.7,
+      "ll_mod": 0.6511,
+      "ll_mkt": 0.6345,
+      "beats": false
+    },
+    "Totals Over 2.5": {
+      "n": 293,
+      "brier_mod": 0.2511,
+      "brier_mkt": 0.2485,
+      "brier_diff_bps": 26.3,
+      "ll_mod": 0.6955,
+      "ll_mkt": 0.6903,
+      "beats": false
+    },
+    "BTTS Yes": {
+      "n": 289,
+      "brier_mod": 0.2479,
+      "brier_mkt": 0.2478,
+      "brier_diff_bps": 1.6,
+      "ll_mod": 0.6889,
+      "ll_mkt": 0.6886,
+      "beats": false
+    }
+  },
+  "elapsed_sec": 87.6
+}

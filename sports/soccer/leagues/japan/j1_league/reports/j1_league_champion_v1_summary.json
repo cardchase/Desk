@@ -1,0 +1,108 @@
+{
+  "league": "Japan J1 League",
+  "version": "Champion v1 (Single-SSOT Ground-Up 7-Step R&D)",
+  "data_hygiene": {
+    "total_matches": 3708,
+    "team_aliases_repaired": [
+      "Shimizu S -> Shimizu S-Pulse",
+      "V -> V-Varen Nagasaki"
+    ],
+    "penalty_90m_restored": 82,
+    "source": "soccer_historical.csv ONLY (NO FDUK)"
+  },
+  "totals_panel": {
+    "models": [
+      "LGB-Pois-X75",
+      "HistGBDT-X75",
+      "LGB-Bin-X75",
+      "LGB-Pois-X57"
+    ],
+    "features": "X75_J1 + X57_1X2",
+    "half_life_years": 2.0,
+    "tier": "Opt A (4/4 Unanimous)",
+    "gates": [
+      "Favorite-Flipped"
+    ],
+    "temps_val900": {
+      "LGB-Pois-X75": 1.0,
+      "HistGBDT-X75": 0.825,
+      "LGB-Bin-X75": 1.125,
+      "LGB-Pois-X57": 1.0
+    }
+  },
+  "btts_stream": "GATED OFF (0/27 Law 11 on 900-Val; 4-model calibrated ensemble used for display & matrix)",
+  "dc_stream": "GATED OFF",
+  "val_900": {
+    "bets": 92,
+    "wins": 55,
+    "strike_rate": 59.78,
+    "net_profit": 27.81,
+    "roi": 30.23,
+    "max_drawdown": 4.7
+  },
+  "test_300": {
+    "bets": 40,
+    "wins": 20,
+    "strike_rate": 50.0,
+    "net_profit": 3.0,
+    "roi": 7.5,
+    "max_drawdown": 3.78
+  },
+  "test_300_tiers": {
+    "opt_a_raw": {
+      "bets": 43,
+      "wins": 22,
+      "strike_rate": 51.16,
+      "net_profit": 3.8,
+      "roi": 8.84,
+      "max_drawdown": 4.78
+    },
+    "opt_b_ff": {
+      "bets": 66,
+      "wins": 30,
+      "strike_rate": 45.45,
+      "net_profit": -2.54,
+      "roi": -3.85,
+      "max_drawdown": 9.04
+    },
+    "opt_c_ff": {
+      "bets": 98,
+      "wins": 46,
+      "strike_rate": 46.94,
+      "net_profit": -1.03,
+      "roi": -1.05,
+      "max_drawdown": 11.16
+    }
+  },
+  "combined_1200_oos": {
+    "bets": 132,
+    "net_profit": 30.81,
+    "roi": 23.34
+  },
+  "calibration_test_300": {
+    "Totals Over 2.5 (K4_Tot_J1)": {
+      "n": 286,
+      "brier_mod": 0.2496,
+      "brier_mkt": 0.24675,
+      "diff_bps": 28.5,
+      "ll_mod": 0.69251,
+      "ll_mkt": 0.68658,
+      "beats": false
+    },
+    "BTTS Yes/No (Display Ensemble \u2014 Gated OFF)": {
+      "n": 284,
+      "brier_mod": 0.25587,
+      "brier_mkt": 0.24249,
+      "diff_bps": 133.8,
+      "ll_mod": 0.70505,
+      "ll_mkt": 0.6779,
+      "beats": false
+    }
+  },
+  "mls_audit": {
+    "dc_contradictions": 0,
+    "exact_hits": 18,
+    "dir_hits": 129
+  },
+  "tempo_shock_test_300_r": 0.1867
+}

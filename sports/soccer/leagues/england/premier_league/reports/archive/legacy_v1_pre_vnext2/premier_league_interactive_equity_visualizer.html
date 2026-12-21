@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Premier League — Clean Zero-Snooping Audit Visualizer</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg: #070b14;
+            --surface: #0f172a;
+            --surface-border: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --cyan: #38bdf8;
+            --emerald: #10b981;
+            --amber: #f59e0b;
+            --purple: #a855f7;
+            --indigo: #6366f1;
+            --rose: #f43f5e;
+            --slate: #64748b;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 24px;
+        }
+        .container {
+            max-width: 1380px;
+            margin: 0 auto;
+        }
+        .header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            border: 1px solid var(--surface-border);
+            border-radius: 14px;
+            padding: 24px 28px;
+            margin-bottom: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .header-left h1 {
+            margin: 0 0 6px 0;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #ffffff;
+        }
+        .header-left p {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.12);
+            color: var(--cyan);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            padding: 6px 14px;
+            border-radius: 9999px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 12px;
+            padding: 20px;
+            transition: transform 0.15s ease, border-color 0.15s ease;
+        }
+        .card:hover { transform: translateY(-2px); }
+        .card-title {
+            font-size: 11px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            margin-bottom: 8px;
+        }
+        .card-val {
+            font-size: 26px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 6px;
+        }
+        .card-sub {
+            font-size: 11px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+        .chart-box {
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        .chart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .chart-header h3 {
+            margin: 0;
+            font-size: 16px;
+            color: #ffffff;
+        }
+        .table-box {
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            text-align: left;
+        }
+        th {
+            background: #1e293b;
+            color: var(--text-secondary);
+            font-weight: 600;
+            padding: 10px 14px;
+            border-bottom: 1px solid #334155;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 0.5px;
+        }
+        td {
+            padding: 12px 14px;
+            border-bottom: 1px solid #1e293b;
+            color: var(--text-primary);
+        }
+        tr:hover td { background: rgba(255, 255, 255, 0.02); }
+        .policy-callout {
+            background: rgba(56, 189, 248, 0.08);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            border-radius: 10px;
+            padding: 14px 18px;
+            font-size: 13px;
+            color: #bae6fd;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-left">
+                <h1>English Premier League — Clean Zero-Snooping Audit Visualizer</h1>
+                <p>Sanitized 300-Match Blind Holdout | True Dixon-Coles MLE + Opponent-Adjusted GBDT | Unified Policy A (Odds >= 1.50)</p>
+            </div>
+            <div class="badge">CLEAN AUDIT (-24.05u | -14.15% ROI)</div>
+        </div>
+
+        <div class="grid">
+            
+        <div class="card" style="border-color: #ef4444;">
+            <div class="card-title">Clean Net Profit</div>
+            <div class="card-val" style="color: #ef4444;">-24.05u</div>
+            <div class="card-sub">-14.15% ROI across 170 tickets (p=0.077)</div>
+        </div>
+        <div class="card" style="border-color: #38bdf8;">
+            <div class="card-title">Strike Rate</div>
+            <div class="card-val" style="color: #38bdf8;">42.35%</div>
+            <div class="card-sub">72 Wins / 98 Losses</div>
+        </div>
+        <div class="card" style="border-color: #ef4444;">
+            <div class="card-title">Max Drawdown</div>
+            <div class="card-val" style="color: #ef4444;">34.92u</div>
+            <div class="card-sub">300-Match Blind Holdout</div>
+        </div>
+        <div class="card" style="border-color: #a855f7;">
+            <div class="card-title">Dixon-Coles ρ (MLE)</div>
+            <div class="card-val" style="color: #a855f7;">-0.089</div>
+            <div class="card-sub">Blend: 85% DC / 15% GBDT</div>
+        </div>
+        </div>
+
+        <div class="chart-box">
+            <div class="chart-header">
+                <h3>📈 Cumulative Equity Curve (300 Matches Rolling Out-of-Sample)</h3>
+                <span style="font-size: 12px; color: var(--text-secondary);">Click legend tags to toggle series</span>
+            </div>
+            <canvas id="equityChart" height="95"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <div class="chart-header">
+                <h3>📉 Underwater Drawdown Profile (Units from Equity Peak)</h3>
+                <span style="font-size: 12px; color: var(--text-secondary);">Dynamic Risk & Recovery Profiling</span>
+            </div>
+            <canvas id="drawdownChart" height="65"></canvas>
+        </div>
+
+        <div class="table-box">
+            <h3 style="margin-top:0; margin-bottom: 16px; font-size: 16px;">⚖️ Performance Audit & Stream Breakdown</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Execution Stream</th>
+                        <th>Quant Strategy Engine</th>
+                        <th>Bets</th>
+                        <th>Wins</th>
+                        <th>Strike Rate</th>
+                        <th>Staked</th>
+                        <th>Net Profit</th>
+                        <th>ROI %</th>
+                        <th>Max Drawdown</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr style="background: transparent;">
+            <td><strong style="color: #38bdf8; font-weight: normal;">Stream 1: Double Chance</strong></td>
+            <td style="color: var(--text-secondary);">Dixon-Coles MLE + GBDT (P>=0.50, EV>=1.04)</td>
+            <td style="font-weight: normal;">53</td>
+            <td style="font-weight: normal;">33</td>
+            <td style="font-weight: normal; color: var(--emerald);">62.26%</td>
+            <td>53.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+9.58u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+18.08%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">6.81u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #f59e0b; font-weight: normal;">Stream 2: Totals O/U 2.5</strong></td>
+            <td style="color: var(--text-secondary);">Dixon-Coles MLE + GBDT (P>=0.45, EV>=1.05)</td>
+            <td style="font-weight: normal;">97</td>
+            <td style="font-weight: normal;">34</td>
+            <td style="font-weight: normal; color: var(--emerald);">35.05%</td>
+            <td>97.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-24.09u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-24.84%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">27.40u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #ec4899; font-weight: normal;">Stream 3: BTTS</strong></td>
+            <td style="color: var(--text-secondary);">Dixon-Coles MLE + GBDT (P>=0.52, EV>=1.05)</td>
+            <td style="font-weight: normal;">20</td>
+            <td style="font-weight: normal;">5</td>
+            <td style="font-weight: normal; color: var(--emerald);">25.00%</td>
+            <td>20.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-9.54u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-47.70%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">8.59u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #ef4444; font-weight: bold;">TOTAL CLEAN PORTFOLIO</strong></td>
+            <td style="color: var(--text-secondary);">Zero Snooping | Sanitized Odds | Policy A >= 1.50</td>
+            <td style="font-weight: bold;">170</td>
+            <td style="font-weight: bold;">72</td>
+            <td style="font-weight: bold; color: var(--emerald);">42.35%</td>
+            <td>170.0u</td>
+            <td style="font-weight: bold; color: var(--emerald);">-24.05u</td>
+            <td style="font-weight: bold; color: var(--emerald);">-14.15%</td>
+            <td style="font-weight: bold; color: var(--text-secondary);">34.92u</td>
+        </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="policy-callout">
+            Zero Snooping 3-Way Walk-Forward | Canonical Deduplicated & Odds-Sanitized Dataset | Strict Flat 1.0u | Policy A Hard Floor (Odds >= 1.50) | Zero Imputation
+        </div>
+    </div>
+
+    <script>
+        const labels = ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10", "M11", "M12", "M13", "M14", "M15", "M16", "M17", "M18", "M19", "M20", "M21", "M22", "M23", "M24", "M25", "M26", "M27", "M28", "M29", "M30", "M31", "M32", "M33", "M34", "M35", "M36", "M37", "M38", "M39", "M40", "M41", "M42", "M43", "M44", "M45", "M46", "M47", "M48", "M49", "M50", "M51", "M52", "M53", "M54", "M55", "M56", "M57", "M58", "M59", "M60", "M61", "M62", "M63", "M64", "M65", "M66", "M67", "M68", "M69", "M70", "M71", "M72", "M73", "M74", "M75", "M76", "M77", "M78", "M79", "M80", "M81", "M82", "M83", "M84", "M85", "M86", "M87", "M88", "M89", "M90", "M91", "M92", "M93", "M94", "M95", "M96", "M97", "M98", "M99", "M100", "M101", "M102", "M103", "M104", "M105", "M106", "M107", "M108", "M109", "M110", "M111", "M112", "M113", "M114", "M115", "M116", "M117", "M118", "M119", "M120", "M121", "M122", "M123", "M124", "M125", "M126", "M127", "M128", "M129", "M130", "M131", "M132", "M133", "M134", "M135", "M136", "M137", "M138", "M139", "M140", "M141", "M142", "M143", "M144", "M145", "M146", "M147", "M148", "M149", "M150", "M151", "M152", "M153", "M154", "M155", "M156", "M157", "M158", "M159", "M160", "M161", "M162", "M163", "M164", "M165", "M166", "M167", "M168", "M169", "M170", "M171", "M172", "M173", "M174", "M175", "M176", "M177", "M178", "M179", "M180", "M181", "M182", "M183", "M184", "M185", "M186", "M187", "M188", "M189", "M190", "M191", "M192", "M193", "M194", "M195", "M196", "M197", "M198", "M199", "M200", "M201", "M202", "M203", "M204", "M205", "M206", "M207", "M208", "M209", "M210", "M211", "M212", "M213", "M214", "M215", "M216", "M217", "M218", "M219", "M220", "M221", "M222", "M223", "M224", "M225", "M226", "M227", "M228", "M229", "M230", "M231", "M232", "M233", "M234", "M235", "M236", "M237", "M238", "M239", "M240", "M241", "M242", "M243", "M244", "M245", "M246", "M247", "M248", "M249", "M250", "M251", "M252", "M253", "M254", "M255", "M256", "M257", "M258", "M259", "M260", "M261", "M262", "M263", "M264", "M265", "M266", "M267", "M268", "M269", "M270", "M271", "M272", "M273", "M274", "M275", "M276", "M277", "M278", "M279", "M280", "M281", "M282", "M283", "M284", "M285", "M286", "M287", "M288", "M289", "M290", "M291", "M292", "M293", "M294", "M295", "M296", "M297", "M298", "M299", "M300"];
+        
+        // Equity Chart
+        const ctxEq = document.getElementById('equityChart').getContext('2d');
+        new Chart(ctxEq, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{"label": "Master Clean Portfolio", "data": [0.0, 0.0, -0.09, -0.09, -1.09, 0.41, 0.41, -0.59, -1.59, 1.46, 1.46, 1.46, 1.46, 0.46, -0.54, -0.54, -0.54, -0.54, -0.54, -0.54, -1.54, -1.54, -3.54, -3.54, -2.74, -1.94, -1.94, -1.94, -1.14, -1.14, -1.14, -1.14, -2.14, -1.09, -2.09, -2.09, -3.09, -3.09, -2.09, -2.09, -4.09, -2.99, -2.99, -2.99, -2.99, -3.99, -4.99, -4.99, -5.99, -5.99, -5.99, -5.08, -5.08, -5.08, -5.08, -6.08, -7.08, -7.08, -7.08, -8.08, -8.08, -8.08, -10.08, -10.08, -10.08, -11.08, -12.08, -12.08, -12.08, -12.08, -12.08, -13.08, -14.08, -12.98, -11.68, -12.68, -12.68, -11.68, -11.68, -11.68, -10.3, -10.3, -10.3, -10.3, -10.3, -10.3, -9.39, -9.39, -11.39, -10.34, -10.24, -10.24, -9.29, -9.29, -9.29, -10.29, -11.29, -11.29, -11.29, -12.29, -13.29, -13.29, -14.29, -13.34, -14.34, -14.34, -14.34, -14.34, -15.34, -14.84, -14.84, -14.84, -15.04, -15.06, -15.06, -15.06, -16.06, -18.06, -18.06, -18.06, -19.06, -18.39, -18.39, -18.39, -19.39, -20.39, -21.39, -21.39, -20.29, -20.29, -21.29, -22.29, -22.29, -22.29, -22.29, -21.29, -19.79, -21.79, -21.79, -20.49, -20.49, -20.49, -19.82, -18.19, -19.19, -20.19, -21.19, -22.19, -22.19, -22.19, -23.19, -24.19, -24.19, -24.19, -25.19, -26.19, -27.19, -27.19, -28.19, -27.19, -28.19, -27.66, -26.06, -27.06, -29.06, -29.06, -29.06, -30.06, -31.06, -31.06, -32.06, -30.76, -29.66, -29.66, -29.66, -30.16, -29.46, -29.46, -29.46, -30.46, -30.46, -31.46, -32.46, -33.46, -32.73, -30.78, -30.78, -31.78, -30.28, -29.37, -29.46, -28.36, -29.36, -27.73, -27.73, -27.73, -25.6, -25.87, -25.87, -27.87, -27.37, -25.84, -25.84, -25.84, -25.84, -25.84, -25.84, -25.84, -24.93, -25.93, -25.93, -25.93, -25.93, -25.93, -25.93, -26.93, -26.93, -26.93, -26.93, -26.93, -26.93, -26.93, -26.93, -26.93, -26.93, -26.38, -25.43, -24.52, -24.52, -25.52, -25.52, -25.52, -26.52, -24.32, -25.32, -25.32, -25.32, -26.32, -26.32, -26.32, -26.32, -26.32, -26.32, -26.32, -25.41, -25.41, -25.41, -26.41, -26.41, -26.43, -24.09, -24.09, -24.09, -24.09, -24.09, -24.09, -24.09, -24.09, -23.29, -24.29, -24.29, -24.29, -25.29, -25.29, -25.29, -26.29, -27.29, -27.29, -28.29, -28.29, -29.29, -30.29, -30.29, -30.29, -27.77, -27.77, -27.77, -27.77, -27.77, -25.32, -24.07, -24.07, -24.07, -24.07, -24.07, -23.54, -23.54, -24.54, -24.54, -24.54, -23.38, -22.88, -23.88, -23.05, -23.05, -23.05, -24.05, -24.05, -24.05, -24.05], "borderColor": "#ef4444", "backgroundColor": "rgba(16, 185, 129, 0.08)", "borderWidth": 3.0, "fill": true, "tension": 0.2}, {"label": "Stream 1: Double Chance", "data": [0.0, 0.0, 0.91, 0.91, 0.91, 0.91, 0.91, 0.91, 0.91, 2.66, 2.66, 2.66, 2.66, 2.66, 2.66, 2.66, 2.66, 2.66, 2.66, 2.66, 1.66, 1.66, 0.66, 0.66, 0.66, 1.46, 1.46, 1.46, 1.46, 1.46, 1.46, 1.46, 1.46, 1.46, 1.46, 1.46, 1.46, 1.46, 1.46, 1.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, 0.46, -0.54, 0.56, 0.56, 0.56, 0.56, 0.56, -0.44, -0.44, -0.44, -0.44, -0.44, -0.44, -0.44, -0.44, -0.44, -0.44, -1.44, -1.44, -2.44, -2.44, -2.44, -2.44, -2.44, -2.44, -2.44, -2.44, -2.44, -2.44, -2.44, -2.44, -2.44, -1.49, -1.49, -1.49, -1.49, -1.49, -1.49, -0.99, -0.99, -0.99, -1.99, -1.99, -1.99, -1.99, -1.99, -2.99, -2.99, -2.99, -2.99, -2.32, -2.32, -2.32, -2.32, -2.32, -2.32, -2.32, -2.32, -2.32, -2.32, -2.32, -2.32, -2.32, -2.32, -2.32, -1.82, -2.82, -2.82, -2.82, -2.82, -2.82, -2.15, -2.15, -2.15, -2.15, -2.15, -3.15, -3.15, -3.15, -3.15, -3.15, -3.15, -3.15, -3.15, -3.15, -4.15, -4.15, -4.15, -4.15, -4.15, -3.62, -2.82, -2.82, -3.82, -3.82, -3.82, -3.82, -3.82, -3.82, -3.82, -3.82, -3.82, -3.82, -3.82, -3.32, -2.62, -2.62, -2.62, -2.62, -2.62, -2.62, -2.62, -2.62, -1.89, -0.94, -0.94, -0.94, -0.94, -0.94, -0.03, -0.03, -0.03, -0.03, -0.03, -0.03, 0.8, 1.53, 1.53, 0.53, 1.03, 1.03, 1.03, 1.03, 1.03, 1.03, 1.03, 1.03, 1.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 1.49, 2.44, 3.35, 3.35, 2.35, 2.35, 2.35, 2.35, 5.55, 5.55, 5.55, 5.55, 5.55, 5.55, 5.55, 5.55, 5.55, 5.55, 5.55, 6.46, 6.46, 6.46, 5.46, 5.46, 5.46, 6.35, 6.35, 6.35, 6.35, 6.35, 6.35, 6.35, 6.35, 7.15, 6.15, 6.15, 6.15, 5.15, 5.15, 5.15, 5.15, 5.15, 5.15, 5.15, 5.15, 5.15, 5.15, 5.15, 5.15, 6.32, 6.32, 6.32, 6.32, 6.32, 7.47, 8.72, 8.72, 8.72, 8.72, 8.72, 9.25, 9.25, 8.25, 8.25, 8.25, 8.25, 8.75, 8.75, 9.58, 9.58, 9.58, 9.58, 9.58, 9.58, 9.58], "borderColor": "#38bdf8", "borderWidth": 1.8, "borderDash": [5, 4], "fill": false, "tension": 0.2}, {"label": "Stream 2: Totals O/U 2.5", "data": [0.0, 0.0, 0.0, 0.0, -1.0, 0.5, 0.5, -0.5, -1.5, -0.2, -0.2, -0.2, -0.2, -1.2, -2.2, -2.2, -2.2, -2.2, -2.2, -2.2, -2.2, -2.2, -2.2, -2.2, -1.4, -1.4, -1.4, -1.4, -0.6, -0.6, -0.6, -0.6, -1.6, -1.6, -2.6, -2.6, -2.6, -2.6, -1.6, -1.6, -2.6, -1.5, -1.5, -1.5, -1.5, -2.5, -3.5, -3.5, -4.5, -4.5, -4.5, -3.59, -3.59, -3.59, -3.59, -4.59, -5.59, -5.59, -5.59, -5.59, -5.59, -5.59, -6.59, -6.59, -6.59, -7.59, -8.59, -8.59, -8.59, -8.59, -8.59, -9.59, -9.59, -9.59, -8.29, -9.29, -9.29, -8.29, -7.29, -7.29, -7.29, -7.29, -7.29, -7.29, -7.29, -7.29, -6.38, -6.38, -7.38, -7.38, -6.28, -6.28, -5.33, -5.33, -5.33, -6.33, -7.33, -7.33, -7.33, -8.33, -9.33, -9.33, -9.33, -9.33, -10.33, -10.33, -10.33, -10.33, -11.33, -11.33, -11.33, -11.33, -10.53, -9.55, -9.55, -9.55, -10.55, -11.55, -11.55, -11.55, -12.55, -12.55, -12.55, -12.55, -13.55, -14.55, -15.55, -15.55, -14.45, -14.45, -15.45, -16.45, -16.45, -16.45, -16.45, -15.45, -14.45, -15.45, -15.45, -14.15, -14.15, -14.15, -14.15, -12.52, -13.52, -14.52, -15.52, -15.52, -15.52, -15.52, -16.52, -16.52, -16.52, -16.52, -17.52, -18.52, -18.52, -18.52, -19.52, -19.52, -20.52, -20.52, -19.72, -19.72, -20.72, -20.72, -20.72, -21.72, -22.72, -22.72, -23.72, -22.42, -21.32, -21.32, -21.32, -22.32, -22.32, -22.32, -22.32, -23.32, -23.32, -24.32, -25.32, -26.32, -26.32, -25.32, -25.32, -25.32, -23.82, -22.91, -23.91, -22.81, -23.81, -22.18, -22.18, -22.18, -20.88, -21.88, -21.88, -22.88, -22.88, -21.35, -21.35, -21.35, -21.35, -21.35, -21.35, -21.35, -21.35, -21.35, -21.35, -21.35, -21.35, -21.35, -21.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -22.35, -23.35, -24.35, -25.35, -25.35, -25.35, -25.35, -25.35, -25.35, -25.35, -25.35, -25.35, -25.35, -25.35, -25.35, -25.35, -25.35, -25.35, -26.35, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -24.9, -25.9, -25.9, -25.9, -25.9, -26.9, -26.9, -26.9, -26.9, -25.55, -25.55, -25.55, -25.55, -25.55, -24.25, -24.25, -24.25, -24.25, -24.25, -24.25, -24.25, -24.25, -24.25, -24.25, -24.25, -23.09, -23.09, -23.09, -23.09, -23.09, -23.09, -24.09, -24.09, -24.09, -24.09], "borderColor": "#f59e0b", "borderWidth": 1.8, "borderDash": [3, 3], "fill": false, "tension": 0.2}, {"label": "Stream 3: BTTS", "data": [0.0, 0.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -0.95, -0.95, -0.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -1.95, -2.95, -2.95, -2.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -3.95, -2.57, -2.57, -2.57, -2.57, -2.57, -2.57, -2.57, -2.57, -2.57, -1.52, -1.52, -1.52, -1.52, -1.52, -1.52, -1.52, -1.52, -1.52, -1.52, -1.52, -1.52, -1.52, -2.52, -2.52, -2.52, -2.52, -2.52, -2.52, -2.52, -2.52, -2.52, -2.52, -2.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -3.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -3.52, -3.52, -3.52, -3.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -4.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -5.52, -6.52, -6.52, -6.52, -6.52, -6.52, -6.52, -6.52, -6.52, -6.52, -6.52, -6.52, -6.52, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -5.54, -6.54, -6.54, -6.54, -7.54, -7.54, -7.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -8.54, -9.54, -9.54, -9.54, -9.54, -9.54, -9.54, -9.54, -9.54], "borderColor": "#ec4899", "borderWidth": 1.8, "borderDash": [2, 2], "fill": false, "tension": 0.2}]
+            },
+            options: {
+                responsive: true,
+                interaction: { mode: 'index', intersect: false },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: { color: '#cbd5e1', font: { size: 12, weight: 600 }, padding: 14, usePointStyle: true }
+                    },
+                    tooltip: {
+                        backgroundColor: '#1e293b',
+                        titleColor: '#f8fafc',
+                        bodyColor: '#cbd5e1',
+                        borderColor: '#334155',
+                        borderWidth: 1,
+                        padding: 10,
+                        callbacks: {
+                            label: function(ctx) {
+                                return ctx.dataset.label + ': ' + (ctx.parsed.y >= 0 ? '+' : '') + ctx.parsed.y.toFixed(2) + 'u';
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', maxTicksLimit: 15 } },
+                    y: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', callback: v => (v >= 0 ? '+' : '') + v + 'u' } }
+                }
+            }
+        });
+
+        // Drawdown Chart
+        const ctxDd = document.getElementById('drawdownChart').getContext('2d');
+        new Chart(ctxDd, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{"label": "Underwater Drawdown (u)", "data": [-0.0, -0.0, -0.09, -0.09, -1.09, -0.0, -0.0, -1.0, -2.0, -0.0, -0.0, -0.0, -0.0, -1.0, -2.0, -2.0, -2.0, -2.0, -2.0, -2.0, -3.0, -3.0, -5.0, -5.0, -4.2, -3.4, -3.4, -3.4, -2.6, -2.6, -2.6, -2.6, -3.6, -2.55, -3.55, -3.55, -4.55, -4.55, -3.55, -3.55, -5.55, -4.45, -4.45, -4.45, -4.45, -5.45, -6.45, -6.45, -7.45, -7.45, -7.45, -6.54, -6.54, -6.54, -6.54, -7.54, -8.54, -8.54, -8.54, -9.54, -9.54, -9.54, -11.54, -11.54, -11.54, -12.54, -13.54, -13.54, -13.54, -13.54, -13.54, -14.54, -15.54, -14.44, -13.14, -14.14, -14.14, -13.14, -13.14, -13.14, -11.76, -11.76, -11.76, -11.76, -11.76, -11.76, -10.85, -10.85, -12.85, -11.8, -11.7, -11.7, -10.75, -10.75, -10.75, -11.75, -12.75, -12.75, -12.75, -13.75, -14.75, -14.75, -15.75, -14.8, -15.8, -15.8, -15.8, -15.8, -16.8, -16.3, -16.3, -16.3, -16.5, -16.52, -16.52, -16.52, -17.52, -19.52, -19.52, -19.52, -20.52, -19.85, -19.85, -19.85, -20.85, -21.85, -22.85, -22.85, -21.75, -21.75, -22.75, -23.75, -23.75, -23.75, -23.75, -22.75, -21.25, -23.25, -23.25, -21.95, -21.95, -21.95, -21.28, -19.65, -20.65, -21.65, -22.65, -23.65, -23.65, -23.65, -24.65, -25.65, -25.65, -25.65, -26.65, -27.65, -28.65, -28.65, -29.65, -28.65, -29.65, -29.12, -27.52, -28.52, -30.52, -30.52, -30.52, -31.52, -32.52, -32.52, -33.52, -32.22, -31.12, -31.12, -31.12, -31.62, -30.92, -30.92, -30.92, -31.92, -31.92, -32.92, -33.92, -34.92, -34.19, -32.24, -32.24, -33.24, -31.74, -30.83, -30.92, -29.82, -30.82, -29.19, -29.19, -29.19, -27.06, -27.33, -27.33, -29.33, -28.83, -27.3, -27.3, -27.3, -27.3, -27.3, -27.3, -27.3, -26.39, -27.39, -27.39, -27.39, -27.39, -27.39, -27.39, -28.39, -28.39, -28.39, -28.39, -28.39, -28.39, -28.39, -28.39, -28.39, -28.39, -27.84, -26.89, -25.98, -25.98, -26.98, -26.98, -26.98, -27.98, -25.78, -26.78, -26.78, -26.78, -27.78, -27.78, -27.78, -27.78, -27.78, -27.78, -27.78, -26.87, -26.87, -26.87, -27.87, -27.87, -27.89, -25.55, -25.55, -25.55, -25.55, -25.55, -25.55, -25.55, -25.55, -24.75, -25.75, -25.75, -25.75, -26.75, -26.75, -26.75, -27.75, -28.75, -28.75, -29.75, -29.75, -30.75, -31.75, -31.75, -31.75, -29.23, -29.23, -29.23, -29.23, -29.23, -26.78, -25.53, -25.53, -25.53, -25.53, -25.53, -25.0, -25.0, -26.0, -26.0, -26.0, -24.84, -24.34, -25.34, -24.51, -24.51, -24.51, -25.51, -25.51, -25.51, -25.51], "borderColor": "#ef4444", "backgroundColor": "rgba(239, 68, 68, 0.25)", "borderWidth": 2.0, "fill": true, "tension": 0.2}]
+            },
+            options: {
+                responsive: true,
+                interaction: { mode: 'index', intersect: false },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: { color: '#cbd5e1', font: { size: 12, weight: 600 }, padding: 14, usePointStyle: true }
+                    },
+                    tooltip: {
+                        backgroundColor: '#1e293b',
+                        titleColor: '#f8fafc',
+                        bodyColor: '#cbd5e1',
+                        borderColor: '#334155',
+                        borderWidth: 1,
+                        padding: 10,
+                        callbacks: {
+                            label: function(ctx) {
+                                return ctx.dataset.label + ': ' + ctx.parsed.y.toFixed(2) + 'u';
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', maxTicksLimit: 15 } },
+                    y: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', callback: v => v + 'u' }, max: 0 }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

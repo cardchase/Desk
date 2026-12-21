@@ -1,0 +1,804 @@
+{
+  "best_ov_blend_w": 1.0,
+  "best_ov_blend_metrics": {
+    "brier": 0.24516,
+    "diff_bps": 1.3,
+    "ll": 0.68319,
+    "l11": false,
+    "t40_y": 60.0,
+    "t40_n": 82.5
+  },
+  "best_bt_blend_w": 0.8,
+  "best_bt_blend_metrics": {
+    "brier": 0.2479,
+    "diff_bps": -10.1,
+    "ll": 0.68891,
+    "l11": true,
+    "t40_y": 72.5,
+    "t40_n": 67.5
+  },
+  "top_tot_v2": [
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 33,
+      "wins": 23,
+      "sr": 69.7,
+      "pnl": 14.31,
+      "roi": 43.36,
+      "dd": 2.03,
+      "calmar": 7.05,
+      "folds": [
+        5.12,
+        7.73,
+        1.46
+      ],
+      "models": [
+        "HistGB_X75_hl1.2_d2_l20",
+        "LGBBin_X57_hl3.5_d2_l15",
+        "LGBPois_X57_hl4.5_d3_m50_l20",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.5,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 24,
+      "wins": 19,
+      "sr": 79.17,
+      "pnl": 14.21,
+      "roi": 59.21,
+      "dd": 2.03,
+      "calmar": 7.0,
+      "folds": [
+        7.95,
+        2.96,
+        3.3
+      ],
+      "models": [
+        "HistGB_X75_hl1.2_d2_l20",
+        "LGBBin_X57_hl2.0_d2_l15",
+        "LGBPois_X57_hl4.5_d3_m50_l20",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.5,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 25,
+      "wins": 19,
+      "sr": 76.0,
+      "pnl": 13.27,
+      "roi": 53.08,
+      "dd": 2.0,
+      "calmar": 6.63,
+      "folds": [
+        4.87,
+        5.12,
+        3.28
+      ],
+      "models": [
+        "ENet_X57_hl3.5_C004",
+        "LGBBin_X57_hl2.0_d2_l15",
+        "LGBPois_X57_hl4.5_d3_m50_l20",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 24,
+      "wins": 18,
+      "sr": 75.0,
+      "pnl": 13.16,
+      "roi": 54.83,
+      "dd": 2.0,
+      "calmar": 6.58,
+      "folds": [
+        4.91,
+        3.51,
+        4.74
+      ],
+      "models": [
+        "CatPois_X57_hl1.2_d4_l25",
+        "HistGB_X75_hl1.2_d2_l20",
+        "RF_X75_hl2.0_d5_m35",
+        "SVM_X75_hl1.2_C03"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 37,
+      "wins": 24,
+      "sr": 64.86,
+      "pnl": 12.98,
+      "roi": 35.08,
+      "dd": 2.0,
+      "calmar": 6.49,
+      "folds": [
+        5.73,
+        5.51,
+        1.74
+      ],
+      "models": [
+        "HistGB_X75_hl1.2_d2_l20",
+        "LGBBin_X57_hl3.5_d2_l15",
+        "LGBPois_X57_hl4.5_d3_m50_l20",
+        "XGBBin_X57_hl2.0_d2_l15"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.5,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 24,
+      "wins": 18,
+      "sr": 75.0,
+      "pnl": 12.42,
+      "roi": 51.75,
+      "dd": 2.0,
+      "calmar": 6.21,
+      "folds": [
+        7.97,
+        2.87,
+        1.58
+      ],
+      "models": [
+        "ET_X57_hl3.5_d5_m35",
+        "LGBBin_X57_hl2.0_d2_l15",
+        "LGBPois_X57_hl4.5_d3_m50_l20",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 31,
+      "wins": 21,
+      "sr": 67.74,
+      "pnl": 12.29,
+      "roi": 39.65,
+      "dd": 2.0,
+      "calmar": 6.14,
+      "folds": [
+        4.95,
+        4.74,
+        2.6
+      ],
+      "models": [
+        "HistGB_X75_hl1.2_d2_l20",
+        "RF_X75_hl2.0_d5_m35",
+        "SVM_X75_hl1.2_C03",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 31,
+      "wins": 21,
+      "sr": 67.74,
+      "pnl": 12.19,
+      "roi": 39.32,
+      "dd": 2.0,
+      "calmar": 6.09,
+      "folds": [
+        3.93,
+        4.63,
+        3.63
+      ],
+      "models": [
+        "ET_X75_hl3.5_d5_m35",
+        "HistGB_X57_hl3.5_d2_l20",
+        "SVM_X75_hl1.2_C03",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 27,
+      "wins": 19,
+      "sr": 70.37,
+      "pnl": 12.26,
+      "roi": 45.41,
+      "dd": 2.03,
+      "calmar": 6.04,
+      "folds": [
+        3.04,
+        5.75,
+        3.47
+      ],
+      "models": [
+        "HistGB_X75_hl1.2_d2_l20",
+        "LGBBin_X57_hl3.5_d2_l15",
+        "SVM_X57_hl1.2_C03",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 34,
+      "wins": 22,
+      "sr": 64.71,
+      "pnl": 11.66,
+      "roi": 34.29,
+      "dd": 2.0,
+      "calmar": 5.83,
+      "folds": [
+        1.94,
+        7.72,
+        2.0
+      ],
+      "models": [
+        "ENet_X57_hl1.2_C004",
+        "ET_X57_hl3.5_d5_m35",
+        "RF_X75_hl2.0_d5_m35",
+        "SVM_X75_hl1.2_C03"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 30,
+      "wins": 20,
+      "sr": 66.67,
+      "pnl": 11.55,
+      "roi": 38.5,
+      "dd": 2.0,
+      "calmar": 5.78,
+      "folds": [
+        0.13,
+        3.28,
+        8.14
+      ],
+      "models": [
+        "ENet_X57_hl1.2_C004",
+        "LGBBin_X57_hl3.5_d2_l15",
+        "RF_X75_hl2.0_d5_m35",
+        "SVM_X75_hl1.2_C03"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.5,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 25,
+      "wins": 18,
+      "sr": 72.0,
+      "pnl": 11.52,
+      "roi": 46.08,
+      "dd": 2.0,
+      "calmar": 5.76,
+      "folds": [
+        5.95,
+        2.96,
+        2.61
+      ],
+      "models": [
+        "HistGB_X75_hl1.2_d2_l20",
+        "LGBPois_X57_hl4.5_d3_m50_l20",
+        "XGBBin_X57_hl2.0_d2_l15",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 26,
+      "wins": 18,
+      "sr": 69.23,
+      "pnl": 11.26,
+      "roi": 43.31,
+      "dd": 2.0,
+      "calmar": 5.63,
+      "folds": [
+        3.14,
+        4.65,
+        3.47
+      ],
+      "models": [
+        "HistGB_X75_hl1.2_d2_l20",
+        "LGBBin_X57_hl2.0_d2_l15",
+        "SVM_X75_hl1.2_C03",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 32,
+      "wins": 21,
+      "sr": 65.62,
+      "pnl": 11.26,
+      "roi": 35.19,
+      "dd": 2.0,
+      "calmar": 5.63,
+      "folds": [
+        6.05,
+        4.57,
+        0.64
+      ],
+      "models": [
+        "ENet_X57_hl1.2_C004",
+        "ET_X57_hl3.5_d5_m35",
+        "HistGB_X75_hl1.2_d2_l20",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.52,
+      "min_ev": 1.05,
+      "max_ev": 1.15,
+      "max_odd": 2.4,
+      "sdc_tol": 9.99,
+      "bets": 24,
+      "wins": 18,
+      "sr": 75.0,
+      "pnl": 11.59,
+      "roi": 48.29,
+      "dd": 2.07,
+      "calmar": 5.6,
+      "folds": [
+        7.69,
+        2.97,
+        0.93
+      ],
+      "models": [
+        "CatPois_X57_hl1.2_d4_l25",
+        "LGBPois_X57_hl4.5_d3_m50_l20",
+        "SVM_X57_hl1.2_C03",
+        "XGBPois_X75_hl3.0_d3_m25_l10"
+      ]
+    }
+  ],
+  "top_bt_v2": [
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 25,
+      "wins": 17,
+      "sr": 68.0,
+      "pnl": 11.26,
+      "roi": 45.04,
+      "dd": 1.0,
+      "calmar": 11.26,
+      "folds": [
+        0.53,
+        5.65,
+        5.08
+      ],
+      "models": [
+        "LGBFact_X57_hl1.2_d2_m40_l15",
+        "LogFact_X75_hl1.2_C003",
+        "RFFact_X57_hl1.2_d5_m30",
+        "SVMBT_X57_hl1.2_C04"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 29,
+      "wins": 21,
+      "sr": 72.41,
+      "pnl": 15.86,
+      "roi": 54.69,
+      "dd": 2.0,
+      "calmar": 7.93,
+      "folds": [
+        1.58,
+        6.75,
+        7.53
+      ],
+      "models": [
+        "LogFact_X75_hl1.2_C003",
+        "RFFact_X57_hl1.2_d5_m30",
+        "SVMBT_X57_hl1.2_C04",
+        "XGBFact_X75_hl4.5_d2_m30_l15"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 31,
+      "wins": 22,
+      "sr": 70.97,
+      "pnl": 14.58,
+      "roi": 47.03,
+      "dd": 2.0,
+      "calmar": 7.29,
+      "folds": [
+        0.53,
+        7.36,
+        6.69
+      ],
+      "models": [
+        "CatFact_X57_hl3.0_d3_l20",
+        "CatPoisBT_X57_hl2.0_d3_l18",
+        "LogFact_X57_hl2.0_C003",
+        "RFFact_X57_hl1.2_d5_m30"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 29,
+      "wins": 20,
+      "sr": 68.97,
+      "pnl": 13.79,
+      "roi": 47.55,
+      "dd": 2.0,
+      "calmar": 6.9,
+      "folds": [
+        0.64,
+        4.73,
+        8.42
+      ],
+      "models": [
+        "CatFact_X57_hl3.0_d3_l20",
+        "LogFact_X75_hl1.2_C003",
+        "RFFact_X57_hl1.2_d5_m30",
+        "SVMBT_X57_hl1.2_C04"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 36,
+      "wins": 23,
+      "sr": 63.89,
+      "pnl": 13.64,
+      "roi": 37.89,
+      "dd": 2.0,
+      "calmar": 6.82,
+      "folds": [
+        0.64,
+        6.23,
+        6.77
+      ],
+      "models": [
+        "ETFact_X99_hl4.0",
+        "LogFact_X75_hl1.2_C003",
+        "RFFact_X57_hl1.2_d5_m30",
+        "SVMBT_X57_hl1.2_C04"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.5,
+      "min_ev": 1.05,
+      "max_ev": 1.15,
+      "max_odd": 2.4,
+      "sdc_tol": 9.99,
+      "bets": 27,
+      "wins": 19,
+      "sr": 70.37,
+      "pnl": 12.77,
+      "roi": 47.3,
+      "dd": 2.0,
+      "calmar": 6.38,
+      "folds": [
+        2.37,
+        5.46,
+        4.94
+      ],
+      "models": [
+        "LogFact_X75_hl1.2_C003",
+        "RFFact_X57_hl1.2_d5_m30",
+        "SVMBT_X57_hl1.2_C04",
+        "XGBFact_X75_hl4.5_d2_m30_l15"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 35,
+      "wins": 22,
+      "sr": 62.86,
+      "pnl": 12.66,
+      "roi": 36.17,
+      "dd": 2.0,
+      "calmar": 6.33,
+      "folds": [
+        2.85,
+        6.27,
+        3.54
+      ],
+      "models": [
+        "ETFact_X99_hl4.0",
+        "LogFact_X57_hl2.0_C003",
+        "RFFact_X57_hl1.2_d5_m30",
+        "SVMBT_X57_hl1.2_C04"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 32,
+      "wins": 21,
+      "sr": 65.62,
+      "pnl": 12.56,
+      "roi": 39.25,
+      "dd": 2.0,
+      "calmar": 6.28,
+      "folds": [
+        1.54,
+        5.92,
+        5.1
+      ],
+      "models": [
+        "CatFact_X57_hl3.0_d3_l20",
+        "ETFact_X75_hl1.2_d5_m30",
+        "LogFact_X75_hl1.2_C003",
+        "SVMBT_X57_hl1.2_C04"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 36,
+      "wins": 25,
+      "sr": 69.44,
+      "pnl": 17.37,
+      "roi": 48.25,
+      "dd": 3.0,
+      "calmar": 5.79,
+      "folds": [
+        2.64,
+        9.08,
+        5.65
+      ],
+      "models": [
+        "LogFact_X57_hl2.0_C003",
+        "RFFact_X57_hl1.2_d5_m30",
+        "SVMBT_X57_hl1.2_C04",
+        "XGBFact_X75_hl4.5_d2_m30_l15"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 29,
+      "wins": 19,
+      "sr": 65.52,
+      "pnl": 11.37,
+      "roi": 39.21,
+      "dd": 2.0,
+      "calmar": 5.69,
+      "folds": [
+        2.44,
+        3.71,
+        5.22
+      ],
+      "models": [
+        "CatFact_X57_hl3.0_d3_l20",
+        "LogFact_X75_hl1.2_C003",
+        "SVMBT_X57_hl1.2_C04",
+        "XGBFact_X75_hl4.5_d2_m30_l15"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 33,
+      "wins": 21,
+      "sr": 63.64,
+      "pnl": 11.38,
+      "roi": 34.48,
+      "dd": 2.0,
+      "calmar": 5.69,
+      "folds": [
+        2.59,
+        8.07,
+        0.72
+      ],
+      "models": [
+        "ETFact_X75_hl1.2_d5_m30",
+        "LogFact_X75_hl1.2_C003",
+        "RFFact_X57_hl1.2_d5_m30",
+        "SVMBT_X57_hl1.2_C04"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 30,
+      "wins": 19,
+      "sr": 63.33,
+      "pnl": 11.16,
+      "roi": 37.2,
+      "dd": 2.0,
+      "calmar": 5.58,
+      "folds": [
+        3.85,
+        4.05,
+        3.26
+      ],
+      "models": [
+        "CatFact_X57_hl3.0_d3_l20",
+        "ETFact_X99_hl4.0",
+        "LogFact_X57_hl2.0_C003",
+        "SVMBT_X57_hl1.2_C04"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 30,
+      "wins": 19,
+      "sr": 63.33,
+      "pnl": 10.97,
+      "roi": 36.57,
+      "dd": 2.0,
+      "calmar": 5.49,
+      "folds": [
+        1.64,
+        3.91,
+        5.42
+      ],
+      "models": [
+        "CatFact_X57_hl3.0_d3_l20",
+        "ETFact_X99_hl4.0",
+        "LogFact_X75_hl1.2_C003",
+        "SVMBT_X57_hl1.2_C04"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.48,
+      "min_ev": 1.05,
+      "max_ev": 1.12,
+      "max_odd": 2.35,
+      "sdc_tol": 9.99,
+      "bets": 34,
+      "wins": 21,
+      "sr": 61.76,
+      "pnl": 10.91,
+      "roi": 32.09,
+      "dd": 2.0,
+      "calmar": 5.45,
+      "folds": [
+        2.85,
+        6.89,
+        1.17
+      ],
+      "models": [
+        "CatPoisBT_X99_hl1.5",
+        "LGBPoisBT_X57_hl3.0_d2_l15",
+        "RFFact_X57_hl1.2_d5_m30",
+        "SVMBT_X57_hl1.2_C04"
+      ]
+    },
+    {
+      "tier": "Opt B (3+/4)",
+      "p_fl": 0.5,
+      "min_ev": 1.05,
+      "max_ev": 1.15,
+      "max_odd": 2.4,
+      "sdc_tol": 9.99,
+      "bets": 27,
+      "wins": 18,
+      "sr": 66.67,
+      "pnl": 10.76,
+      "roi": 39.85,
+      "dd": 2.0,
+      "calmar": 5.38,
+      "folds": [
+        2.53,
+        5.72,
+        2.51
+      ],
+      "models": [
+        "CatFact_X57_hl3.0_d3_l20",
+        "LogFact_X75_hl1.2_C003",
+        "RFFact_X57_hl1.2_d5_m30",
+        "SVMBT_X57_hl1.2_C04"
+      ]
+    }
+  ]
+}

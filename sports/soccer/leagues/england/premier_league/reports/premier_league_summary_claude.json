@@ -1,0 +1,300 @@
+{
+  "version": "EPL _claude v2: cross-market value (Claude Opus 5.5, 2026-12-18)",
+  "rules": {
+    "under25_ev": 1.05,
+    "btts_no_ev": 1.08,
+    "min_odds": 1.5,
+    "shadow_home_dog_odds": [
+      3.6,
+      8.0
+    ],
+    "call_dog": 0.22,
+    "veto_margin": 0.05
+  },
+  "evidence": {
+    "A": [
+      {
+        "window": "2014/15-2018/19 (train, older odds source)",
+        "bets": 29,
+        "wins": 10,
+        "sr": 34.48,
+        "net": 1.72,
+        "roi": 5.93,
+        "dd": 6.0,
+        "t": 0.21,
+        "p": 0.835
+      },
+      {
+        "window": "2019/20-Sep 2023 (train)",
+        "bets": 25,
+        "wins": 9,
+        "sr": 36.0,
+        "net": 5.21,
+        "roi": 20.84,
+        "dd": 6.0,
+        "t": 0.63,
+        "p": 0.5353
+      },
+      {
+        "window": "Val fold 1 (300)",
+        "bets": 9,
+        "wins": 2,
+        "sr": 22.22,
+        "net": -1.94,
+        "roi": -21.56,
+        "dd": 5.0,
+        "t": -0.42,
+        "p": 0.689
+      },
+      {
+        "window": "Val fold 2 (300)",
+        "bets": 14,
+        "wins": 4,
+        "sr": 28.57,
+        "net": 1.25,
+        "roi": 8.93,
+        "dd": 6.6,
+        "t": 0.18,
+        "p": 0.8581
+      },
+      {
+        "window": "Val fold 3 (300)",
+        "bets": 5,
+        "wins": 2,
+        "sr": 40.0,
+        "net": 1.9,
+        "roi": 38.0,
+        "dd": 2.0,
+        "t": 0.45,
+        "p": 0.6763
+      },
+      {
+        "window": "BLIND 300 HOLDOUT",
+        "bets": 1,
+        "wins": 1,
+        "sr": 100.0,
+        "net": 2.4,
+        "roi": 240.0,
+        "dd": 0.0,
+        "t": 0.0,
+        "p": 1.0
+      }
+    ],
+    "B": [
+      {
+        "window": "2014/15-2018/19 (train, older odds source)",
+        "bets": 83,
+        "wins": 43,
+        "sr": 51.81,
+        "net": 9.2,
+        "roi": 11.08,
+        "dd": 7.0,
+        "t": 0.92,
+        "p": 0.3599
+      },
+      {
+        "window": "2019/20-Sep 2023 (train)",
+        "bets": 37,
+        "wins": 20,
+        "sr": 54.05,
+        "net": 3.09,
+        "roi": 8.35,
+        "dd": 5.82,
+        "t": 0.49,
+        "p": 0.6282
+      },
+      {
+        "window": "Val fold 1 (300)",
+        "bets": 6,
+        "wins": 3,
+        "sr": 50.0,
+        "net": 0.37,
+        "roi": 6.17,
+        "dd": 1.0,
+        "t": 0.13,
+        "p": 0.9027
+      },
+      {
+        "window": "Val fold 2 (300)",
+        "bets": 4,
+        "wins": 2,
+        "sr": 50.0,
+        "net": 0.35,
+        "roi": 8.75,
+        "dd": 2.0,
+        "t": 0.14,
+        "p": 0.8981
+      },
+      {
+        "window": "Val fold 3 (300)",
+        "bets": 2,
+        "wins": 1,
+        "sr": 50.0,
+        "net": 0.06,
+        "roi": 3.0,
+        "dd": 1.0,
+        "t": 0.0,
+        "p": 1.0
+      },
+      {
+        "window": "BLIND 300 HOLDOUT",
+        "bets": 1,
+        "wins": 1,
+        "sr": 100.0,
+        "net": 0.74,
+        "roi": 74.0,
+        "dd": 0.0,
+        "t": 0.0,
+        "p": 1.0
+      }
+    ],
+    "C": [
+      {
+        "window": "2014/15-2018/19 (train, older odds source)",
+        "bets": 214,
+        "wins": 53,
+        "sr": 24.77,
+        "net": 52.75,
+        "roi": 24.65,
+        "dd": 25.33,
+        "t": 1.6,
+        "p": 0.1108
+      },
+      {
+        "window": "2019/20-Sep 2023 (train)",
+        "bets": 224,
+        "wins": 54,
+        "sr": 24.11,
+        "net": 42.24,
+        "roi": 18.86,
+        "dd": 17.5,
+        "t": 1.29,
+        "p": 0.1976
+      },
+      {
+        "window": "Val fold 1 (300)",
+        "bets": 34,
+        "wins": 5,
+        "sr": 14.71,
+        "net": -4.16,
+        "roi": -12.24,
+        "dd": 13.0,
+        "t": -0.32,
+        "p": 0.7487
+      },
+      {
+        "window": "Val fold 2 (300)",
+        "bets": 40,
+        "wins": 7,
+        "sr": 17.5,
+        "net": -6.21,
+        "roi": -15.53,
+        "dd": 12.0,
+        "t": -0.51,
+        "p": 0.6108
+      },
+      {
+        "window": "Val fold 3 (300)",
+        "bets": 34,
+        "wins": 8,
+        "sr": 23.53,
+        "net": -0.04,
+        "roi": -0.12,
+        "dd": 7.0,
+        "t": -0.0,
+        "p": 0.997
+      },
+      {
+        "window": "BLIND 300 HOLDOUT",
+        "bets": 41,
+        "wins": 6,
+        "sr": 14.63,
+        "net": -11.52,
+        "roi": -28.1,
+        "dd": 19.5,
+        "t": -1.01,
+        "p": 0.3201
+      }
+    ],
+    "A+B": [
+      {
+        "window": "2014/15-2018/19 (train, older odds source)",
+        "bets": 112,
+        "wins": 53,
+        "sr": 47.32,
+        "net": 10.92,
+        "roi": 9.75,
+        "dd": 10.0,
+        "t": 0.85,
+        "p": 0.3968
+      },
+      {
+        "window": "2019/20-Sep 2023 (train)",
+        "bets": 62,
+        "wins": 29,
+        "sr": 46.77,
+        "net": 8.3,
+        "roi": 13.39,
+        "dd": 9.07,
+        "t": 0.8,
+        "p": 0.4249
+      },
+      {
+        "window": "Val fold 1 (300)",
+        "bets": 15,
+        "wins": 5,
+        "sr": 33.33,
+        "net": -1.57,
+        "roi": -10.47,
+        "dd": 6.0,
+        "t": -0.29,
+        "p": 0.773
+      },
+      {
+        "window": "Val fold 2 (300)",
+        "bets": 18,
+        "wins": 6,
+        "sr": 33.33,
+        "net": 1.6,
+        "roi": 8.89,
+        "dd": 8.6,
+        "t": 0.22,
+        "p": 0.8257
+      },
+      {
+        "window": "Val fold 3 (300)",
+        "bets": 7,
+        "wins": 3,
+        "sr": 42.86,
+        "net": 1.96,
+        "roi": 28.0,
+        "dd": 3.0,
+        "t": 0.45,
+        "p": 0.6715
+      },
+      {
+        "window": "BLIND 300 HOLDOUT",
+        "bets": 2,
+        "wins": 2,
+        "sr": 100.0,
+        "net": 3.14,
+        "roi": 157.0,
+        "dd": 0.0,
+        "t": 0.0,
+        "p": 1.0
+      }
+    ]
+  },
+  "winner_call_300": {
+    "called": 135,
+    "correct": 77,
+    "draw": 37,
+    "flips": 21,
+    "tossup": 165,
+    "veto": 5,
+    "exact": 42,
+    "mls_flips": 21
+  },
+  "workbook": "D:\\Project\\Desk\\sports\\soccer\\leagues\\england\\premier_league\\reports\\premier_league_season_audit_300_matches_claude.xlsx",
+  "elapsed_sec": 28.7
+}

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norway Eliteserien — Oracle Unified Single-Brain Audit (300-Match Blind Holdout)</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg: #070b14;
+            --surface: #0f172a;
+            --surface-border: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --cyan: #38bdf8;
+            --emerald: #10b981;
+            --amber: #f59e0b;
+            --purple: #a855f7;
+            --indigo: #6366f1;
+            --rose: #f43f5e;
+            --slate: #64748b;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 24px;
+        }
+        .container {
+            max-width: 1380px;
+            margin: 0 auto;
+        }
+        .header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            border: 1px solid var(--surface-border);
+            border-radius: 14px;
+            padding: 24px 28px;
+            margin-bottom: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .header-left h1 {
+            margin: 0 0 6px 0;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #ffffff;
+        }
+        .header-left p {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.12);
+            color: var(--cyan);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            padding: 6px 14px;
+            border-radius: 9999px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 12px;
+            padding: 20px;
+            transition: transform 0.15s ease, border-color 0.15s ease;
+        }
+        .card:hover { transform: translateY(-2px); }
+        .card-title {
+            font-size: 11px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            margin-bottom: 8px;
+        }
+        .card-val {
+            font-size: 26px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 6px;
+        }
+        .card-sub {
+            font-size: 11px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+        .chart-box {
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        .chart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .chart-header h3 {
+            margin: 0;
+            font-size: 16px;
+            color: #ffffff;
+        }
+        .table-box {
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            text-align: left;
+        }
+        th {
+            background: #1e293b;
+            color: var(--text-secondary);
+            font-weight: 600;
+            padding: 10px 14px;
+            border-bottom: 1px solid #334155;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 0.5px;
+        }
+        td {
+            padding: 12px 14px;
+            border-bottom: 1px solid #1e293b;
+            color: var(--text-primary);
+        }
+        tr:hover td { background: rgba(255, 255, 255, 0.02); }
+        .policy-callout {
+            background: rgba(56, 189, 248, 0.08);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            border-radius: 10px;
+            padding: 14px 18px;
+            font-size: 13px;
+            color: #bae6fd;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-left">
+                <h1>Norway Eliteserien — Oracle Unified Single-Brain Audit (300-Match Blind Holdout)</h1>
+                <p>Zero-FDUK Bleed-Free SSOT | Val (675m): 15b +4.40u (+29.3%) | Combined OOS: 16b +3.40u (+21.2%)</p>
+            </div>
+            <div class="badge">NORWAY ELITESERIEN | ORACLE UNIFIED</div>
+        </div>
+
+        <div class="grid">
+            
+        <div class="card" style="border-color: #ef4444;">
+            <div class="card-title">300-Holdout PnL</div>
+            <div class="card-val" style="color: #ef4444;">-1.00u</div>
+            <div class="card-sub">1 bets | -100.00% ROI (p=1.000)</div>
+        </div>
+        <div class="card" style="border-color: #38bdf8;">
+            <div class="card-title">Holdout Strike Rate</div>
+            <div class="card-val" style="color: #38bdf8;">0.0%</div>
+            <div class="card-sub">0/1 wins</div>
+        </div>
+        <div class="card" style="border-color: #f59e0b;">
+            <div class="card-title">Holdout Max DD</div>
+            <div class="card-val" style="color: #f59e0b;">1.00u</div>
+            <div class="card-sub">Flat 1.0u | Odds >= 1.50 | EV >= 5%</div>
+        </div>
+        <div class="card" style="border-color: #10b981;">
+            <div class="card-title">975 OOS Combined</div>
+            <div class="card-val" style="color: #10b981;">+3.40u</div>
+            <div class="card-sub">16b | 68.8% SR | +21.2% ROI</div>
+        </div>
+        </div>
+
+        <div class="chart-box">
+            <div class="chart-header">
+                <h3>📈 Cumulative Equity Curve (300 Matches Rolling Out-of-Sample)</h3>
+                <span style="font-size: 12px; color: var(--text-secondary);">Click legend tags to toggle series</span>
+            </div>
+            <canvas id="equityChart" height="95"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <div class="chart-header">
+                <h3>📉 Underwater Drawdown Profile (Units from Equity Peak)</h3>
+                <span style="font-size: 12px; color: var(--text-secondary);">Dynamic Risk & Recovery Profiling</span>
+            </div>
+            <canvas id="drawdownChart" height="65"></canvas>
+        </div>
+
+        <div class="table-box">
+            <h3 style="margin-top:0; margin-bottom: 16px; font-size: 16px;">⚖️ Performance Audit & Stream Breakdown</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Execution Stream</th>
+                        <th>Quant Strategy Engine</th>
+                        <th>Bets</th>
+                        <th>Wins</th>
+                        <th>Strike Rate</th>
+                        <th>Staked</th>
+                        <th>Net Profit</th>
+                        <th>ROI %</th>
+                        <th>Max Drawdown</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr style="background: transparent;">
+            <td><strong style="color: var(--text-primary); font-weight: normal;">Unified Totals</strong></td>
+            <td style="color: var(--text-secondary);">Stream Gated OFF (<3/3 Pos Val Folds @ EV>=4%)</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal; color: var(--emerald);">0.0%</td>
+            <td>0.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">0.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: var(--text-primary); font-weight: normal;">Unified BTTS</strong></td>
+            <td style="color: var(--text-secondary);">w_SDC=0.70 (EV[1.06,1.15], Odds[1.50,2.30], p>=0.46)</td>
+            <td style="font-weight: normal;">1</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal; color: var(--emerald);">0.0%</td>
+            <td>1.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-1.00u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-100.00%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">1.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: var(--text-primary); font-weight: normal;">Double Chance</strong></td>
+            <td style="color: var(--text-secondary);">GATED OFF (Law 11 Vig Protection)</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal; color: var(--emerald);">0.0%</td>
+            <td>0.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">0.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: var(--text-primary); font-weight: bold;">BLIND 300-HOLDOUT TOTAL</strong></td>
+            <td style="color: var(--text-secondary);">Unified Single-Brain | EV >= 5% | Zero Split-Brain</td>
+            <td style="font-weight: bold;">1</td>
+            <td style="font-weight: bold;">0</td>
+            <td style="font-weight: bold; color: var(--emerald);">0.0%</td>
+            <td>1.0u</td>
+            <td style="font-weight: bold; color: #ef4444;">-1.00u</td>
+            <td style="font-weight: bold; color: #ef4444;">-100.00%</td>
+            <td style="font-weight: bold; color: var(--text-secondary);">1.00u</td>
+        </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="policy-callout">
+            100% Zero-FDUK Bleed-Free SSOT | Flat 1.0u | Odds >= 1.50 | EV >= 1.05 | 3/3 Val Fold Gate | Paired DM & PnL p-values
+        </div>
+    </div>
+
+    <script>
+        const labels = ["#1 2025-06-23", "#2 2025-06-29", "#3 2025-06-30", "#4 2025-06-30", "#5 2025-06-30", "#6 2025-06-30", "#7 2025-07-05", "#8 2025-07-06", "#9 2025-07-06", "#10 2025-07-06", "#11 2025-07-06", "#12 2025-07-06", "#13 2025-07-06", "#14 2025-07-10", "#15 2025-07-13", "#16 2025-07-13", "#17 2025-07-13", "#18 2025-07-14", "#19 2025-07-14", "#20 2025-07-14", "#21 2025-07-17", "#22 2025-07-19", "#23 2025-07-19", "#24 2025-07-20", "#25 2025-07-20", "#26 2025-07-21", "#27 2025-07-26", "#28 2025-07-27", "#29 2025-07-27", "#30 2025-07-27", "#31 2025-07-27", "#32 2025-07-31", "#33 2025-08-03", "#34 2025-08-03", "#35 2025-08-03", "#36 2025-08-04", "#37 2025-08-04", "#38 2025-08-04", "#39 2025-08-10", "#40 2025-08-10", "#41 2025-08-11", "#42 2025-08-11", "#43 2025-08-16", "#44 2025-08-17", "#45 2025-08-18", "#46 2025-08-18", "#47 2025-08-18", "#48 2025-08-23", "#49 2025-08-24", "#50 2025-08-25", "#51 2025-08-26", "#52 2025-08-31", "#53 2025-09-01", "#54 2025-09-01", "#55 2025-09-01", "#56 2025-09-01", "#57 2025-09-01", "#58 2025-09-13", "#59 2025-09-14", "#60 2025-09-14", "#61 2025-09-15", "#62 2025-09-15", "#63 2025-09-20", "#64 2025-09-21", "#65 2025-09-21", "#66 2025-09-21", "#67 2025-09-22", "#68 2025-09-22", "#69 2025-09-22", "#70 2025-09-22", "#71 2025-09-24", "#72 2025-09-25", "#73 2025-09-28", "#74 2025-09-29", "#75 2025-09-29", "#76 2025-09-29", "#77 2025-09-30", "#78 2025-10-02", "#79 2025-10-04", "#80 2025-10-06", "#81 2025-10-06", "#82 2025-10-06", "#83 2025-10-18", "#84 2025-10-19", "#85 2025-10-19", "#86 2025-10-20", "#87 2025-10-20", "#88 2025-10-20", "#89 2025-10-26", "#90 2025-10-26", "#91 2025-10-27", "#92 2025-10-27", "#93 2025-10-30", "#94 2025-10-30", "#95 2025-11-03", "#96 2025-11-03", "#97 2025-11-03", "#98 2025-11-03", "#99 2025-11-03", "#100 2025-11-09", "#101 2025-11-09", "#102 2025-11-10", "#103 2025-11-10", "#104 2025-11-10", "#105 2025-11-10", "#106 2025-11-10", "#107 2025-11-10", "#108 2025-11-22", "#109 2025-11-23", "#110 2025-11-23", "#111 2025-11-24", "#112 2025-11-24", "#113 2025-12-01", "#114 2025-12-01", "#115 2025-12-01", "#116 2025-12-01", "#117 2025-12-01", "#118 2025-12-01", "#119 2026-03-09", "#120 2026-03-15", "#121 2026-03-15", "#122 2026-03-16", "#123 2026-03-16", "#124 2026-03-16", "#125 2026-03-20", "#126 2026-03-22", "#127 2026-03-22", "#128 2026-03-23", "#129 2026-03-23", "#130 2026-03-23", "#131 2026-03-23", "#132 2026-04-06", "#133 2026-04-07", "#134 2026-04-07", "#135 2026-04-07", "#136 2026-04-08", "#137 2026-04-11", "#138 2026-04-12", "#139 2026-04-12", "#140 2026-04-12", "#141 2026-04-13", "#142 2026-04-13", "#143 2026-04-13", "#144 2026-04-16", "#145 2026-04-16", "#146 2026-04-18", "#147 2026-04-20", "#148 2026-04-20", "#149 2026-04-20", "#150 2026-04-23", "#151 2026-04-26", "#152 2026-04-26", "#153 2026-04-27", "#154 2026-04-27", "#155 2026-04-27", "#156 2026-04-30", "#157 2026-05-03", "#158 2026-05-03", "#159 2026-05-04", "#160 2026-05-04", "#161 2026-05-04", "#162 2026-05-04", "#163 2026-05-09", "#164 2026-05-10", "#165 2026-05-11", "#166 2026-05-11", "#167 2026-05-16", "#168 2026-05-17", "#169 2026-05-17", "#170 2026-05-17", "#171 2026-05-17", "#172 2026-05-17", "#173 2026-05-21", "#174 2026-05-21", "#175 2026-05-25", "#176 2026-05-25", "#177 2026-05-26", "#178 2026-05-26", "#179 2026-05-26", "#180 2026-05-30", "#181 2026-05-30", "#182 2026-05-30", "#183 2026-05-30", "#184 2026-05-30", "#185 2026-05-31", "#186 2026-07-11", "#187 2026-07-12", "#188 2026-07-12", "#189 2026-07-12", "#190 2026-07-13", "#191 2026-07-13", "#192 2026-07-13", "#193 2026-07-17", "#194 2026-07-18", "#195 2026-07-19", "#196 2026-07-19", "#197 2026-07-19", "#198 2026-07-19", "#199 2026-07-19", "#200 2026-07-23", "#201 2026-07-23", "#202 2026-07-26", "#203 2026-07-26", "#204 2026-07-27", "#205 2026-07-27", "#206 2026-07-28", "#207 2026-08-01", "#208 2026-08-02", "#209 2026-08-03", "#210 2026-08-03", "#211 2026-08-03", "#212 2026-08-03", "#213 2026-08-08", "#214 2026-08-08", "#215 2026-08-09", "#216 2026-08-09", "#217 2026-08-09", "#218 2026-08-15", "#219 2026-08-16", "#220 2026-08-16", "#221 2026-08-17", "#222 2026-08-17", "#223 2026-08-17", "#224 2026-08-30", "#225 2026-08-31", "#226 2026-08-31", "#227 2026-08-31", "#228 2026-08-31", "#229 2026-08-31", "#230 2026-08-31", "#231 2026-08-31", "#232 2026-09-05", "#233 2026-09-05", "#234 2026-09-06", "#235 2026-09-07", "#236 2026-09-07", "#237 2026-09-13", "#238 2026-09-13", "#239 2026-09-13", "#240 2026-09-14", "#241 2026-09-14", "#242 2026-09-15", "#243 2026-09-19", "#244 2026-09-20", "#245 2026-09-20", "#246 2026-09-20", "#247 2026-09-21", "#248 2026-09-21", "#249 2026-09-21", "#250 2026-09-21", "#251 2026-10-10", "#252 2026-10-11", "#253 2026-10-11", "#254 2026-10-11", "#255 2026-10-12", "#256 2026-10-12", "#257 2026-10-12", "#258 2026-10-13", "#259 2026-10-17", "#260 2026-10-18", "#261 2026-10-18", "#262 2026-10-19", "#263 2026-10-19", "#264 2026-10-19", "#265 2026-10-19", "#266 2026-10-25", "#267 2026-10-26", "#268 2026-10-26", "#269 2026-10-26", "#270 2026-10-26", "#271 2026-10-26", "#272 2026-10-26", "#273 2026-10-31", "#274 2026-11-01", "#275 2026-11-01", "#276 2026-11-02", "#277 2026-11-02", "#278 2026-11-02", "#279 2026-11-02", "#280 2026-11-09", "#281 2026-11-09", "#282 2026-11-09", "#283 2026-11-09", "#284 2026-11-09", "#285 2026-11-10", "#286 2026-11-21", "#287 2026-11-22", "#288 2026-11-22", "#289 2026-11-22", "#290 2026-11-23", "#291 2026-11-23", "#292 2026-11-23", "#293 2026-11-23", "#294 2026-11-29", "#295 2026-11-29", "#296 2026-11-30", "#297 2026-11-30", "#298 2026-11-30", "#299 2026-11-30", "#300 2026-12-01"];
+        
+        // Equity Chart
+        const ctxEq = document.getElementById('equityChart').getContext('2d');
+        new Chart(ctxEq, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{"label": "Norway Eliteserien Unified Equity (u)", "data": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0], "borderColor": "#ef4444", "backgroundColor": "rgba(16,185,129,0.12)", "fill": true, "tension": 0.2}]
+            },
+            options: {
+                responsive: true,
+                interaction: { mode: 'index', intersect: false },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: { color: '#cbd5e1', font: { size: 12, weight: 600 }, padding: 14, usePointStyle: true }
+                    },
+                    tooltip: {
+                        backgroundColor: '#1e293b',
+                        titleColor: '#f8fafc',
+                        bodyColor: '#cbd5e1',
+                        borderColor: '#334155',
+                        borderWidth: 1,
+                        padding: 10,
+                        callbacks: {
+                            label: function(ctx) {
+                                return ctx.dataset.label + ': ' + (ctx.parsed.y >= 0 ? '+' : '') + ctx.parsed.y.toFixed(2) + 'u';
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', maxTicksLimit: 15 } },
+                    y: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', callback: v => (v >= 0 ? '+' : '') + v + 'u' } }
+                }
+            }
+        });
+
+        // Drawdown Chart
+        const ctxDd = document.getElementById('drawdownChart').getContext('2d');
+        new Chart(ctxDd, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{"label": "Underwater Drawdown (u)", "data": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0], "borderColor": "#ef4444", "backgroundColor": "rgba(239,68,68,0.15)", "fill": true, "tension": 0.2}]
+            },
+            options: {
+                responsive: true,
+                interaction: { mode: 'index', intersect: false },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: { color: '#cbd5e1', font: { size: 12, weight: 600 }, padding: 14, usePointStyle: true }
+                    },
+                    tooltip: {
+                        backgroundColor: '#1e293b',
+                        titleColor: '#f8fafc',
+                        bodyColor: '#cbd5e1',
+                        borderColor: '#334155',
+                        borderWidth: 1,
+                        padding: 10,
+                        callbacks: {
+                            label: function(ctx) {
+                                return ctx.dataset.label + ': ' + ctx.parsed.y.toFixed(2) + 'u';
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', maxTicksLimit: 15 } },
+                    y: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', callback: v => v + 'u' }, max: 0 }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

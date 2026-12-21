@@ -1,0 +1,12 @@
+# Italy Serie B — Quantitative Syndicate Workspace
+- **Gatekeeper Tier**: Tier 2 High-Integrity Secondary (Rank #46)
+- **Generated**: 2026-11-30 12:39
+- **Source**: `sports/soccer/data/soccer_historical.csv` (Read-Only Sanitized Slice)
+- **Clean Matches**: `8,414` (`Train=7,814` | `Val=300` | `Blind Test=300`: `26 Jan 2026` → `26 Nov 2026`)
+- **Validation Champion**: `DC MLE (45%, xi=0.0018, l2=3.0, rho=-0.108) + HistGBDT Poisson (0%) + Elo/Form Logistic (55%)` + Validation Platt Calibration
+- **Blind 300-Match Result (Policy A, Odds >= 1.50)**: `200` bets | `96` wins (`48.00%`) | **`-13.81u`** (`-6.91%` ROI) | Max DD `19.21u` | Goals MAE `0.872/0.824` | Law 11 Market-Beating: **`0/4`**
+- **Reports**:
+  - Master Excel Workbook: `reports/serie_b_season_audit_300_matches.xlsx`
+  - Interactive Visualizer: `reports/serie_b_interactive_equity_visualizer.html`
+  - Validation Model Tournament: `reports/model_tournament_validation.csv`
+  - Actionable Bets Ledger: `reports/backtest_300_actionable_bets.csv`

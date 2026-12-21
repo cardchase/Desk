@@ -1,0 +1,71 @@
+{
+  "version": "Champion v3",
+  "val_900": {
+    "bets": 47,
+    "wins": 34,
+    "strike_rate": 72.34,
+    "net_profit": 22.58,
+    "roi": 48.04,
+    "max_drawdown": 3.0
+  },
+  "test_300": {
+    "bets": 11,
+    "wins": 7,
+    "strike_rate": 63.64,
+    "net_profit": 3.31,
+    "roi": 30.09,
+    "max_drawdown": 3.0
+  },
+  "test_300_totals": {
+    "bets": 6,
+    "wins": 4,
+    "strike_rate": 66.67,
+    "net_profit": 2.0,
+    "roi": 33.33,
+    "max_drawdown": 1.0
+  },
+  "test_300_btts": {
+    "bets": 5,
+    "wins": 3,
+    "strike_rate": 60.0,
+    "net_profit": 1.31,
+    "roi": 26.2,
+    "max_drawdown": 2.0
+  },
+  "combined_1200_oos": {
+    "bets": 58,
+    "net_profit": 25.89,
+    "roi": 44.64
+  },
+  "calibration_test_300": {
+    "Totals Over 2.5 (StructDC rho=+0.02)": {
+      "n": 262,
+      "brier_mod": 0.2421,
+      "brier_mkt": 0.23927,
+      "diff_bps": 28.3,
+      "ll_mod": 0.67709,
+      "ll_mkt": 0.67129,
+      "beats": false,
+      "top20_yes": 65.0,
+      "top20_no": 70.0
+    },
+    "BTTS Yes/No (0.5*SDC -0.14 + 0.5*ML)": {
+      "n": 248,
+      "brier_mod": 0.24667,
+      "brier_mkt": 0.24629,
+      "diff_bps": 3.8,
+      "ll_mod": 0.68647,
+      "ll_mkt": 0.68571,
+      "beats": false,
+      "top20_yes": 80.0,
+      "top20_no": 60.0
+    }
+  },
+  "mls_audit": {
+    "unique_scores": 12,
+    "dc_contradictions": 0,
+    "flips": 14,
+    "exact_hits": 22,
+    "dir_hits": 87
+  }
+}

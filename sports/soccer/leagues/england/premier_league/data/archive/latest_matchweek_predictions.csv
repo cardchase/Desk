@@ -1,0 +1,10 @@
+Date,Match,HomeTeam,AwayTeam,Exp_Goals_Home,Exp_Goals_Away,Total_Exp_Goals,Most_Likely_Score,Score_Probability,Odds_1X2,Option_A_Sniper,Option_B_Balanced,Option_C_Volume,Tactical_Commentary,Actual_Score
+2026-11-07,Leeds vs Tottenham,Leeds,Tottenham,1.61,1.13,2.75,1-1,12.6%,2.80 / 3.25 / 2.55,PASS,PASS,DRAW @ 3.25 (Parity Value),"H2H Friction (5 past meetings, draw prob 22.0%); Leeds in Purple Patch (Mom Vel 0.88)",1-0
+2026-11-08,Fulham vs Newcastle,Fulham,Newcastle,1.39,1.28,2.67,1-1,13.3%,1.91 / 3.80 / 3.75,DC X2 @ 1.83 (Prob 61.4%),DC X2 @ 1.83 (Prob 61.4%),DC X2 @ 1.83 (Prob 61.4%),"H2H Friction (5 past meetings, draw prob 13.7%)",1-1
+2026-11-08,Arsenal vs Hull,Arsenal,Hull,2.9,0.75,3.65,3-0,9.6%,1.14 / 8.00 / 19.00,PASS,PASS,PASS,"H2H Friction (5 past meetings, draw prob 22.0%); Arsenal in Purple Patch (Mom Vel 0.75)",1-0
+2026-11-08,Nottingham vs Manchester City,Nottingham,Manchester City,1.02,1.87,2.9,1-1,11.2%,5.25 / 4.10 / 1.62,PASS,PASS,PASS,"H2H Friction (5 past meetings, draw prob 22.0%); Nottingham in Purple Patch (Mom Vel 0.87)",3-1
+2026-11-09,Crystal Palace vs Liverpool,Crystal Palace,Liverpool,1.17,1.86,3.04,1-1,11.0%,6.47 / 4.56 / 1.50,PASS,PASS,PASS,"H2H Friction (5 past meetings, draw prob 22.0%)",1-3
+2026-11-09,Sunderland vs Chelsea,Sunderland,Chelsea,1.19,1.62,2.8,1-1,12.4%,3.26 / 3.57 / 2.20,PASS,PASS,PASS,"H2H Friction (5 past meetings, draw prob 13.7%)",1-0
+2026-11-09,Ipswich vs Bournemouth,Ipswich,Bournemouth,1.04,1.95,3.0,1-1,11.3%,3.64 / 3.82 / 1.98,PASS,PASS,PASS,Standard league conditions,1-2
+2026-11-09,Brighton vs Brentford,Brighton,Brentford,1.68,1.03,2.71,1-1,12.4%,1.74 / 4.07 / 4.54,PASS,Under 2.5 @ 2.46 (MOV Defense),Under 2.5 @ 2.46 (MOV Defense),"H2H Friction (5 past meetings, draw prob 30.4%); Brentford in Purple Patch (Mom Vel 0.83)",2-0
+2026-11-09,Manchester Utd vs Aston Villa,Manchester Utd,Aston Villa,1.59,1.17,2.76,1-1,12.5%,1.95 / 4.10 / 3.30,PASS,PASS,DRAW @ 4.10 (Parity Value),"H2H Friction (5 past meetings, draw prob 22.0%); Aston Villa in Purple Patch (Mom Vel 1.29)",4-4

@@ -74,18 +74,22 @@ The NBA module provides end-to-end coverage: from 10-worker concurrent odds inge
    - **The Blend**: Combines both models 50/50 to eliminate anchoring bias while respecting sharp market consensus.
    $$\hat{y}_{\text{projected}} = \frac{1}{2} \hat{y}_{\text{pure}} + \frac{1}{2} \left(\text{Line}_{\text{market}} + \hat{r}_{\text{residual}}\right)$$
 
-3. **Strict Tie Filtering**:
+3. **Strict Tie Filtering & Full Time Moneyline Priority**:
    - Because derivative markets (1st Half, 1st Quarter) feature three outcomes (Home, Away, Tie), training data strictly eliminates tie games from binary logistic classifiers to prevent probability distortion.
+   - **Full Game ML Priority**: Prime Moneyline picks strictly require Full Time (`FT_ML`). Empirical backtesting across 12,840 matches proved that in **25.8% of matches where a team wins full-time, they were trailing or tied at halftime**. Banning 1H derivatives from prime picks protects against cold 1st-quarter start variance.
 
 4. **Quantitative Edge & Fractional Kelly Sizing**:
    - Computes Expected Value against bookmaker decimal odds:
    $$\text{EV}\% = \left(P_{\text{model}} \times \text{Odds}_{\text{decimal}}\right) - 1.0$$
    - Allocates risk according to a conservative quarter-Kelly criterion with a 2.0u–5.0u hard cap.
 
-5. **Guardrail Metrics**:
+5. **Guardrail Metrics & Execution Protocols**:
    - **`Min_Playable_Odds`**: Calculates the mathematical floor below which the bet must be passed to protect against margin erosion (ensures a minimum $+2.0\%$ edge buffer).
-   - **`Play_To_Line`**: Evaluates total distribution standard deviation ($\sigma \approx 13.5$ pts for FT, $8.5$ pts for 1H) and computes the exact total line cutoff maintaining a $53.0\%$ win rate threshold.
+   - **`Play_To_Line`**: Evaluates total distribution standard deviation ($\sigma \approx 17.5$ pts for FT, $11.2$ pts for 1H) and computes the exact total line cutoff maintaining a $53.0\%$ win rate threshold.
+   - **Totals Margin of Safety Floor**: Requires a minimum safety cushion of $\ge 5.5$ points on Full Game Totals (and $\ge 3.5$ points on derivatives) before recommending wagers. Refuses to gamble units on low-edge coin-flips.
+   - **Early-Season Bayesian Shrinkage**: Dampens volatile 5-game rolling pace projections toward the 15-game structural baseline ($0.65 \times L5 + 0.35 \times L15$), preventing single extreme shootouts from distorting models.
    - **Reverse Line Movement (Steam / Injury Alert)**: If an odds line drifts higher by $\ge +0.15$ on your betting app compared to opening/scraped lines, Desk triggers an immediate alert to pause betting until official starting lineups confirm.
+   - **Automated Incremental Synchronization**: `run_nba_predictions.py` features interactive Step 0 historical freshness verification, automatically calling `update_nba_history.py` to ingest yesterday's completed matches and closing odds.
 
 ---
 

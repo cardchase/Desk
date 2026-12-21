@@ -222,9 +222,9 @@ class OddsPortalBasketballScraper:
                         else:
                             current_season = season_match.group(1)
                     else:
-                        current_season = "2025/2026"
+                        current_season = None
 
-                    self.log(f"[Season {s_idx+1}/{len(season_urls)}] Active Season: {current_season} ({season_slug})")
+                    self.log(f"[Season {s_idx+1}/{len(season_urls)}] Active Season: {current_season or 'Auto-Inferred from Match Date'} ({season_slug})")
                     match_links = await self.extract_match_links(competition_page, season_url, scraped_urls)
                     
                     unscraped_links = [m for m in match_links if m not in scraped_urls]
@@ -549,19 +549,20 @@ class OddsPortalBasketballScraper:
             // Teams from H1
             let h1 = document.querySelector('h1');
             if (h1) {
-                let h1Text = clean(h1.innerText);
+                let h1Text = clean(h1.innerText).replace(/\s*-\s*(Odds|Predictions|H2H|Results|Basketball|Scores).*$/i, '').trim();
                 let parts = h1Text.includes(' vs ') ? h1Text.split(' vs ') : h1Text.split(' - ');
                 if (parts.length >= 2) {
                     res.HomeTeam = parts[0].trim();
-                    res.AwayTeam = parts[1].replace(/\s*(Odds|Scores|H2H|-).*$/i, '').trim();
+                    res.AwayTeam = parts[1].replace(/\s*(Odds|Predictions|Scores|H2H|OddsPortal|Basketball|-).*$/i, '').trim();
                 }
             }
             if (!res.HomeTeam || !res.AwayTeam) {
                 let title = document.title || '';
-                let parts = title.includes(' vs ') ? title.split(' vs ') : (title.includes(' - ') ? title.split(' - ') : []);
+                let cleanTitle = title.replace(/\s*-\s*(Odds|Predictions|H2H|Results|Basketball|Scores).*$/i, '').trim();
+                let parts = cleanTitle.includes(' vs ') ? cleanTitle.split(' vs ') : (cleanTitle.includes(' - ') ? cleanTitle.split(' - ') : []);
                 if (parts.length >= 2) {
                     if (!res.HomeTeam) res.HomeTeam = clean(parts[0]);
-                    if (!res.AwayTeam) res.AwayTeam = clean(parts[1].replace(/\s*(Odds|Scores|H2H|Basketball).*$/i, ''));
+                    if (!res.AwayTeam) res.AwayTeam = clean(parts[1].replace(/\s*(Odds|Predictions|Scores|H2H|OddsPortal|Basketball|-).*$/i, ''));
                 }
             }
 
@@ -645,6 +646,12 @@ class OddsPortalBasketballScraper:
                         res.FT_HomeScore = parseFloat(nodeScore[1]);
                         res.FT_AwayScore = parseFloat(nodeScore[2]);
                     }
+                } else {
+                    let mScore = bodyText.match(/([A-Za-z0-9 ]+?)\s+(\d{2,3})\s*-\s*([A-Za-z0-9 ]+?)\s+(\d{2,3})/);
+                    if (mScore && parseFloat(mScore[2]) >= 60 && parseFloat(mScore[4]) >= 60) {
+                        res.FT_HomeScore = parseFloat(mScore[2]);
+                        res.FT_AwayScore = parseFloat(mScore[4]);
+                    }
                 }
             }
 
@@ -659,7 +666,7 @@ class OddsPortalBasketballScraper:
 
         if season:
             extracted_row["Season"] = season
-        elif not extracted_row.get("Season") or extracted_row["Season"] in ["", "None", None]:
+        else:
             s_url_match = re.search(r'nba-(\d{4})-(\d{4})', url) or re.search(r'-(\d{4})-(\d{4})', url)
             if s_url_match:
                 extracted_row["Season"] = f"{s_url_match.group(1)}/{s_url_match.group(2)}"
@@ -670,10 +677,24 @@ class OddsPortalBasketballScraper:
                     if len(d_parts) == 3 and d_parts[2].isdigit():
                         month = d_parts[1].lower()
                         year = int(d_parts[2])
-                        if month in ["oct", "nov", "dec"]:
+                        if year == 2020 and month in ["jul", "aug", "sep", "oct"]:
+                            extracted_row["Season"] = "2019/2020"
+                        elif month in ["oct", "nov", "dec"]:
                             extracted_row["Season"] = f"{year}/{year + 1}"
                         else:
                             extracted_row["Season"] = f"{year - 1}/{year}"
+
+        # Filter out NBA Preseason Exhibition Games (Sep, Oct 1-19 in non-2020, Dec 1-20 in 2020)
+        date_str_chk = extracted_row.get("Date", "")
+        if date_str_chk:
+            d_parts = date_str_chk.split()
+            if len(d_parts) == 3 and d_parts[0].isdigit() and d_parts[2].isdigit():
+                day_i = int(d_parts[0])
+                mon_s = d_parts[1].lower()
+                yr_i = int(d_parts[2])
+                if (mon_s == "sep") or (mon_s == "oct" and day_i < 20 and yr_i != 2020) or (yr_i == 2020 and mon_s == "dec" and day_i < 21):
+                    self.log(f"Skipping NBA Preseason exhibition match ({date_str_chk}): {url}")
+                    return {"_skip": True, "URL": url}
 
         if not extracted_row.get("HomeTeam") or not extracted_row.get("AwayTeam"):
             return {"_skip": True, "URL": url}
@@ -856,9 +877,9 @@ class OddsPortalBasketballScraper:
                         let line = parseFloat(m[1]);
 
                         // Range validation per market period
-                        if (tabName.includes('Quarter') && (line < 25 || line > 90)) continue;
-                        if (tabName.includes('Half') && (line < 65 || line > 175)) continue;
-                        if ((tabName.includes('FT') || tabName.includes('Full Time')) && line < 130) continue;
+                        if (tabName.includes('Quarter') && (line < 38 || line > 75)) continue;
+                        if (tabName.includes('Half') && (line < 80 || line > 145)) continue;
+                        if ((tabName.includes('FT') || tabName.includes('Full Time')) && (line < 165 || line > 275)) continue;
 
                         if (!distinctHeaders.some(h => Math.abs(h.line - line) < 0.01)) {
                             let nums = [];

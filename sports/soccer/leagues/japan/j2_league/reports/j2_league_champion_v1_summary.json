@@ -1,0 +1,110 @@
+{
+  "league": "Japan J2 League",
+  "version": "Dual-Specialist Champion v1 (Totals + Factorized BTTS, Single-SSOT)",
+  "totals_panel": {
+    "models": [
+      "HistGB-X57-hl1.2",
+      "LGBBin-X57-hl3.5",
+      "RF-X75-hl2.0",
+      "XGBBin-X75-hl1.2"
+    ],
+    "tier": "Opt B (3+/4 + MW 1-4 Gate)"
+  },
+  "btts_panel": {
+    "models": [
+      "CatFact-X57-hl3.0",
+      "ETFact-X75-hl1.2",
+      "RFFact-X57-hl1.2",
+      "XGBFact-X57-hl4.5"
+    ],
+    "tier": "Opt B (3+/4 + MW 1-4 Gate)"
+  },
+  "display_calibration": {
+    "totals": "Pure StructDC(1X2+BTTS)",
+    "btts": "Pure StructDC(1X2+OU2.5)"
+  },
+  "map_thresholds": {
+    "fav_thr": 0.46,
+    "gap_thr": 0.14
+  },
+  "val_900": {
+    "bets": 183,
+    "wins": 97,
+    "strike_rate": 53.01,
+    "net_profit": 30.29,
+    "roi": 16.55,
+    "max_drawdown": 9.68
+  },
+  "test_300": {
+    "bets": 59,
+    "wins": 24,
+    "strike_rate": 40.68,
+    "net_profit": -5.78,
+    "roi": -9.8,
+    "max_drawdown": 13.28
+  },
+  "test_300_totals": {
+    "bets": 52,
+    "wins": 21,
+    "strike_rate": 40.38,
+    "net_profit": -4.82,
+    "roi": -9.27,
+    "max_drawdown": 11.21
+  },
+  "test_300_btts": {
+    "bets": 7,
+    "wins": 3,
+    "strike_rate": 42.86,
+    "net_profit": -0.96,
+    "roi": -13.71,
+    "max_drawdown": 2.07
+  },
+  "test_300_opt_a": {
+    "bets": 38,
+    "wins": 18,
+    "strike_rate": 47.37,
+    "net_profit": 2.71,
+    "roi": 7.13,
+    "max_drawdown": 7.52
+  },
+  "combined_1200_oos": {
+    "bets": 242,
+    "net_profit": 24.51,
+    "roi": 10.13
+  },
+  "calibration_test_300": {
+    "Totals Over 2.5 (StructDC 1X2+BTTS)": {
+      "n": 262,
+      "brier_mod": 0.24147,
+      "brier_mkt": 0.23927,
+      "diff_bps": 22.1,
+      "ll_mod": 0.67582,
+      "ll_mkt": 0.67129,
+      "beats": false,
+      "top20_yes": 65.0,
+      "top20_no": 75.0,
+      "mkt_top20_yes": 60.0,
+      "mkt_top20_no": 75.0
+    },
+    "BTTS Yes/No (StructDC 1X2+OU2.5)": {
+      "n": 248,
+      "brier_mod": 0.24661,
+      "brier_mkt": 0.24629,
+      "diff_bps": 3.1,
+      "ll_mod": 0.68633,
+      "ll_mkt": 0.68571,
+      "beats": false,
+      "top20_yes": 75.0,
+      "top20_no": 55.0,
+      "mkt_top20_yes": 75.0,
+      "mkt_top20_no": 50.0
+    }
+  },
+  "mls_audit": {
+    "unique_scores": 14,
+    "dc_contradictions": 0,
+    "flips": 40,
+    "exact_hits": 30,
+    "dir_hits": 113
+  }
+}

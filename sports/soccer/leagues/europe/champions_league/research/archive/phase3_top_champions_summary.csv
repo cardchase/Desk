@@ -1,0 +1,5 @@
+Section,Model,Param1_Name,Param1_Val,Param2_Name,Param2_Val,Param3_Name,Param3_Val,OptA_Bets,OptA_Wins,OptA_Losses,OptA_WinRate_%,OptA_Profit_u,OptA_ROI_%,OptA_MaxDD_u,OptB_Bets,OptB_Wins,OptB_Losses,OptB_WinRate_%,OptB_Profit_u,OptB_ROI_%,OptB_MaxDD_u
+1. Discrete Kalman Filter (DKF),Kalman_q_1e-04_R_0.5_phi_0.98,Q_ProcessNoise,0.0001,R_MeasNoise,0.5,Phi_Persistence,0.98,84,38,46,45.24,-7.0,-8.33,11.82,197,69,128,35.03,-36.82,-18.69,40.83
+2. Vector Autoregression (VAR),VAR_Lag_1,Lags,1.0,None,0.0,None,0.0,93,42,51,45.16,6.8,7.31,11.1,139,57,82,41.01,-12.91,-9.29,24.59
+3. ARIMA Error Correction,ARIMA_1_0_0,p,1.0,d,0.0,q,0.0,98,35,63,35.71,-18.79,-19.17,23.45,129,51,78,39.53,-19.77,-15.33,25.05
+4. Kalman + Tree Hybrid,Hybrid_Kalman_60%_Tree_40%,Kalman_Weight,0.6,Tree_Weight,0.4,None,0.0,100,37,63,37.0,-16.28,-16.28,24.73,138,52,86,37.68,-22.32,-16.17,30.84

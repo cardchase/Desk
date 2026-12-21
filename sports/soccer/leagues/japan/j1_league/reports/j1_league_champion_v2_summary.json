@@ -1,0 +1,88 @@
+{
+  "league": "Japan J1 League",
+  "version": "Dual-Specialist Champion v2 (Totals + Factorized Cross-Market BTTS)",
+  "totals_panel": {
+    "models": [
+      "LGB-Pois-X75",
+      "HistGBDT-X75",
+      "LGB-Bin-X75",
+      "LGB-Pois-X57"
+    ],
+    "tier": "Opt A (4/4 + Fav-Flipped)",
+    "hl": 2.0
+  },
+  "btts_panel": {
+    "models": [
+      "XGB-Fact-Cross",
+      "Cat-Fact-Cross",
+      "ET-Fact-Cross",
+      "RF-Fact-Cross"
+    ],
+    "tier": "Opt B (3+/4)",
+    "hl": 3.0,
+    "features": "X57_1X2 + Structural DC(1X2+OU2.5)"
+  },
+  "val_900": {
+    "bets": 92,
+    "wins": 55,
+    "strike_rate": 59.78,
+    "net_profit": 27.81,
+    "roi": 30.23,
+    "max_drawdown": 4.7
+  },
+  "test_300": {
+    "bets": 40,
+    "wins": 20,
+    "strike_rate": 50.0,
+    "net_profit": 3.0,
+    "roi": 7.5,
+    "max_drawdown": 3.78
+  },
+  "test_300_totals": {
+    "bets": 40,
+    "wins": 20,
+    "strike_rate": 50.0,
+    "net_profit": 3.0,
+    "roi": 7.5,
+    "max_drawdown": 3.78
+  },
+  "test_300_btts": {
+    "bets": 0,
+    "wins": 0,
+    "strike_rate": 0.0,
+    "net_profit": 0.0,
+    "roi": 0.0,
+    "max_drawdown": 0.0
+  },
+  "combined_1200_oos": {
+    "bets": 132,
+    "net_profit": 30.81,
+    "roi": 23.34
+  },
+  "calibration_test_300": {
+    "Totals Over 2.5 (K4_Tot_J1)": {
+      "n": 286,
+      "brier_mod": 0.2451,
+      "brier_mkt": 0.24675,
+      "diff_bps": -16.5,
+      "ll_mod": 0.68319,
+      "ll_mkt": 0.68658,
+      "beats": true
+    },
+    "BTTS Yes/No (K4_BTTS_Fact_Cross)": {
+      "n": 284,
+      "brier_mod": 0.24946,
+      "brier_mkt": 0.24249,
+      "diff_bps": 69.7,
+      "ll_mod": 0.69201,
+      "ll_mkt": 0.6779,
+      "beats": false
+    }
+  },
+  "mls_audit": {
+    "dc_contradictions": 0,
+    "flips": 40,
+    "exact_hits": 24,
+    "dir_hits": 129
+  }
+}

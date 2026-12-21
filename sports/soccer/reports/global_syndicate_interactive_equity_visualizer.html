@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Quantitative Soccer Syndicate — Oracle Unified Single-Brain Benchmark</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg: #070b14;
+            --surface: #0f172a;
+            --surface-border: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --cyan: #38bdf8;
+            --emerald: #10b981;
+            --amber: #f59e0b;
+            --purple: #a855f7;
+            --indigo: #6366f1;
+            --rose: #f43f5e;
+            --slate: #64748b;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 24px;
+        }
+        .container {
+            max-width: 1380px;
+            margin: 0 auto;
+        }
+        .header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            border: 1px solid var(--surface-border);
+            border-radius: 14px;
+            padding: 24px 28px;
+            margin-bottom: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .header-left h1 {
+            margin: 0 0 6px 0;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #ffffff;
+        }
+        .header-left p {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.12);
+            color: var(--cyan);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            padding: 6px 14px;
+            border-radius: 9999px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 12px;
+            padding: 20px;
+            transition: transform 0.15s ease, border-color 0.15s ease;
+        }
+        .card:hover { transform: translateY(-2px); }
+        .card-title {
+            font-size: 11px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            margin-bottom: 8px;
+        }
+        .card-val {
+            font-size: 26px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 6px;
+        }
+        .card-sub {
+            font-size: 11px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+        .chart-box {
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        .chart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .chart-header h3 {
+            margin: 0;
+            font-size: 16px;
+            color: #ffffff;
+        }
+        .table-box {
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            text-align: left;
+        }
+        th {
+            background: #1e293b;
+            color: var(--text-secondary);
+            font-weight: 600;
+            padding: 10px 14px;
+            border-bottom: 1px solid #334155;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 0.5px;
+        }
+        td {
+            padding: 12px 14px;
+            border-bottom: 1px solid #1e293b;
+            color: var(--text-primary);
+        }
+        tr:hover td { background: rgba(255, 255, 255, 0.02); }
+        .policy-callout {
+            background: rgba(56, 189, 248, 0.08);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            border-radius: 10px;
+            padding: 14px 18px;
+            font-size: 13px;
+            color: #bae6fd;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-left">
+                <h1>Global Quantitative Soccer Syndicate — Oracle Unified Single-Brain Benchmark</h1>
+                <p>12 Bleed-Free Competitions × 300 Blind Holdout Matches | Zero-FDUK SSOT | True Calendar-Interleaved Equity</p>
+            </div>
+            <div class="badge">ORACLE 12-LEAGUE PORTFOLIO (+0.32u | +0.25% ROI)</div>
+        </div>
+
+        <div class="grid">
+            
+        <div class="card" style="border-color: #10b981;">
+            <div class="card-title">Blind Holdout PnL</div>
+            <div class="card-val" style="color: #10b981;">+0.32u</div>
+            <div class="card-sub">+0.25% ROI | p=0.9793</div>
+        </div>
+        <div class="card" style="border-color: #38bdf8;">
+            <div class="card-title">Active Tickets</div>
+            <div class="card-val" style="color: #38bdf8;">128</div>
+            <div class="card-sub">60 Wins (46.9% SR)</div>
+        </div>
+        <div class="card" style="border-color: #f59e0b;">
+            <div class="card-title">Interleaved Max DD</div>
+            <div class="card-val" style="color: #f59e0b;">10.80u</div>
+            <div class="card-sub">True Calendar-Interleaved Risk</div>
+        </div>
+        <div class="card" style="border-color: #10b981;">
+            <div class="card-title">Onboarded Leagues</div>
+            <div class="card-val" style="color: #10b981;">12</div>
+            <div class="card-sub">Zero FDUK | Zero /h2h/ Bleed | EV >= 5%</div>
+        </div>
+        </div>
+
+        <div class="chart-box">
+            <div class="chart-header">
+                <h3>📈 Cumulative Equity Curve (300 Matches Rolling Out-of-Sample)</h3>
+                <span style="font-size: 12px; color: var(--text-secondary);">Click legend tags to toggle series</span>
+            </div>
+            <canvas id="equityChart" height="95"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <div class="chart-header">
+                <h3>📉 Underwater Drawdown Profile (Units from Equity Peak)</h3>
+                <span style="font-size: 12px; color: var(--text-secondary);">Dynamic Risk & Recovery Profiling</span>
+            </div>
+            <canvas id="drawdownChart" height="65"></canvas>
+        </div>
+
+        <div class="table-box">
+            <h3 style="margin-top:0; margin-bottom: 16px; font-size: 16px;">⚖️ Performance Audit & Stream Breakdown</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Execution Stream</th>
+                        <th>Quant Strategy Engine</th>
+                        <th>Bets</th>
+                        <th>Wins</th>
+                        <th>Strike Rate</th>
+                        <th>Staked</th>
+                        <th>Net Profit</th>
+                        <th>ROI %</th>
+                        <th>Max Drawdown</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr style="background: transparent;">
+            <td><strong style="color: #94a3b8; font-weight: normal;">English Premier League</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=-0.04, κ=0.11) | CAPITAL PROTECTED</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal; color: var(--emerald);">0.0%</td>
+            <td>0.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">0.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #94a3b8; font-weight: normal;">UEFA Champions League</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=+0.00, κ=0.06) | CAPITAL PROTECTED</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal; color: var(--emerald);">0.0%</td>
+            <td>0.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">0.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #10b981; font-weight: normal;">UEFA Conference League</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=-0.12, κ=0.14) | PAPER-TRACK CANDIDATE</td>
+            <td style="font-weight: normal;">45</td>
+            <td style="font-weight: normal;">20</td>
+            <td style="font-weight: normal; color: var(--emerald);">44.4%</td>
+            <td>45.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+2.68u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+5.96%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">10.29u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #ef4444; font-weight: normal;">UEFA Europa League</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=-0.08, κ=0.14) | RESEARCH / PAPER-TRACK HOLD</td>
+            <td style="font-weight: normal;">20</td>
+            <td style="font-weight: normal;">9</td>
+            <td style="font-weight: normal; color: var(--emerald);">45.0%</td>
+            <td>20.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-0.37u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-1.85%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">5.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #10b981; font-weight: normal;">France Ligue 1</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=+0.00, κ=0.00) | RESEARCH / PAPER-TRACK HOLD</td>
+            <td style="font-weight: normal;">17</td>
+            <td style="font-weight: normal;">10</td>
+            <td style="font-weight: normal; color: var(--emerald);">58.8%</td>
+            <td>17.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.25u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+1.47%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">3.17u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #94a3b8; font-weight: normal;">German Bundesliga</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=-0.04, κ=0.00) | CAPITAL PROTECTED</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal; color: var(--emerald);">0.0%</td>
+            <td>0.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">0.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #ef4444; font-weight: normal;">Italy Serie A</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=-0.12, κ=0.04) | RESEARCH / PAPER-TRACK HOLD</td>
+            <td style="font-weight: normal;">5</td>
+            <td style="font-weight: normal;">1</td>
+            <td style="font-weight: normal; color: var(--emerald);">20.0%</td>
+            <td>5.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-3.11u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-62.20%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">4.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #10b981; font-weight: normal;">Italy Serie B</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=-0.12, κ=0.00) | RESEARCH / PAPER-TRACK HOLD</td>
+            <td style="font-weight: normal;">40</td>
+            <td style="font-weight: normal;">20</td>
+            <td style="font-weight: normal; color: var(--emerald);">50.0%</td>
+            <td>40.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+1.87u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+4.68%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">4.58u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #94a3b8; font-weight: normal;">Japan J1 League</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=-0.12, κ=0.03) | CAPITAL PROTECTED</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal; color: var(--emerald);">0.0%</td>
+            <td>0.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">0.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #94a3b8; font-weight: normal;">Japan J2 League</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=-0.04, κ=0.03) | CAPITAL PROTECTED</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal; color: var(--emerald);">0.0%</td>
+            <td>0.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">0.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #94a3b8; font-weight: normal;">Netherlands Eredivisie</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=-0.12, κ=0.00) | CAPITAL PROTECTED</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal; color: var(--emerald);">0.0%</td>
+            <td>0.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00u</td>
+            <td style="font-weight: normal; color: var(--emerald);">+0.00%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">0.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #ef4444; font-weight: normal;">Norway Eliteserien</strong></td>
+            <td style="color: var(--text-secondary);">NB-DC (ρ=-0.12, κ=0.03) | RESEARCH / PAPER-TRACK HOLD</td>
+            <td style="font-weight: normal;">1</td>
+            <td style="font-weight: normal;">0</td>
+            <td style="font-weight: normal; color: var(--emerald);">0.0%</td>
+            <td>1.0u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-1.00u</td>
+            <td style="font-weight: normal; color: var(--emerald);">-100.00%</td>
+            <td style="font-weight: normal; color: var(--text-secondary);">1.00u</td>
+        </tr>
+        <tr style="background: transparent;">
+            <td><strong style="color: #10b981; font-weight: bold;">GLOBAL 12-LEAGUE INTERLEAVED PORTFOLIO</strong></td>
+            <td style="color: var(--text-secondary);">Zero-FDUK Bleed-Free SSOT | Unified Single-Brain | EV >= 5% | 3/3 Val Fold Gate</td>
+            <td style="font-weight: bold;">128</td>
+            <td style="font-weight: bold;">60</td>
+            <td style="font-weight: bold; color: var(--emerald);">46.9%</td>
+            <td>128.0u</td>
+            <td style="font-weight: bold; color: var(--emerald);">+0.32u</td>
+            <td style="font-weight: bold; color: var(--emerald);">+0.25%</td>
+            <td style="font-weight: bold; color: var(--text-secondary);">10.80u</td>
+        </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="policy-callout">
+            100% Zero-FDUK Bleed-Free SSOT | Unified Single-Brain | Hard Odds >= 1.50 & EV >= 1.05 | Programmatic 3/3 Val Fold Gate
+        </div>
+    </div>
+
+    <script>
+        const labels = ["B1", "B2", "B3", "B4", "B5", "B6", "B7", "B8", "B9", "B10", "B11", "B12", "B13", "B14", "B15", "B16", "B17", "B18", "B19", "B20", "B21", "B22", "B23", "B24", "B25", "B26", "B27", "B28", "B29", "B30", "B31", "B32", "B33", "B34", "B35", "B36", "B37", "B38", "B39", "B40", "B41", "B42", "B43", "B44", "B45", "B46", "B47", "B48", "B49", "B50", "B51", "B52", "B53", "B54", "B55", "B56", "B57", "B58", "B59", "B60", "B61", "B62", "B63", "B64", "B65", "B66", "B67", "B68", "B69", "B70", "B71", "B72", "B73", "B74", "B75", "B76", "B77", "B78", "B79", "B80", "B81", "B82", "B83", "B84", "B85", "B86", "B87", "B88", "B89", "B90", "B91", "B92", "B93", "B94", "B95", "B96", "B97", "B98", "B99", "B100", "B101", "B102", "B103", "B104", "B105", "B106", "B107", "B108", "B109", "B110", "B111", "B112", "B113", "B114", "B115", "B116", "B117", "B118", "B119", "B120", "B121", "B122", "B123", "B124", "B125", "B126", "B127", "B128"];
+        
+        // Equity Chart
+        const ctxEq = document.getElementById('equityChart').getContext('2d');
+        new Chart(ctxEq, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{"label": "Global Interleaved Equity (u)", "data": [-1.0, -2.0, -1.37, -0.57, -1.57, -0.68, 0.03, -0.97, -1.97, -2.97, -3.97, -3.35, -2.55, -1.88, -0.88, -1.88, -0.77, 0.2, -0.8, -1.8, -2.8, -3.8, -3.07, -4.07, -3.5, -4.5, -3.61, -2.5, -3.5, -4.5, -3.39, -2.13, -3.13, -1.93, -0.61, 0.38, -0.62, -1.62, -0.57, -1.57, -2.57, -3.57, -4.57, -3.46, -2.55, -3.55, -4.55, -3.54, -4.54, -5.54, -6.54, -5.49, -6.49, -7.49, -6.39, -7.39, -8.39, -9.39, -8.09, -6.84, -7.84, -8.84, -7.74, -8.74, -9.74, -8.54, -7.46, -6.26, -5.21, -3.82, -2.59, -1.35, -0.05, -1.05, -2.05, -0.81, 0.57, 2.07, 1.07, 2.51, 4.01, 3.01, 4.35, 5.65, 4.65, 3.65, 2.65, 4.12, 5.36, 4.36, 3.36, 2.36, 1.36, 2.7, 1.7, 0.7, -0.3, -1.3, -0.06, -1.06, 0.22, -0.78, -1.78, -2.78, -3.78, -4.78, -3.64, -4.64, -3.59, -2.76, -3.76, -4.76, -3.15, -4.15, -5.15, -3.4, -1.96, -0.41, -1.41, -2.41, -1.36, -0.26, 1.12, 0.12, 1.22, 0.22, 1.32, 0.32], "borderColor": "#10b981", "backgroundColor": "rgba(16,185,129,0.10)", "borderWidth": 2.5, "fill": true, "tension": 0.15}]
+            },
+            options: {
+                responsive: true,
+                interaction: { mode: 'index', intersect: false },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: { color: '#cbd5e1', font: { size: 12, weight: 600 }, padding: 14, usePointStyle: true }
+                    },
+                    tooltip: {
+                        backgroundColor: '#1e293b',
+                        titleColor: '#f8fafc',
+                        bodyColor: '#cbd5e1',
+                        borderColor: '#334155',
+                        borderWidth: 1,
+                        padding: 10,
+                        callbacks: {
+                            label: function(ctx) {
+                                return ctx.dataset.label + ': ' + (ctx.parsed.y >= 0 ? '+' : '') + ctx.parsed.y.toFixed(2) + 'u';
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', maxTicksLimit: 15 } },
+                    y: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', callback: v => (v >= 0 ? '+' : '') + v + 'u' } }
+                }
+            }
+        });
+
+        // Drawdown Chart
+        const ctxDd = document.getElementById('drawdownChart').getContext('2d');
+        new Chart(ctxDd, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{"label": "Interleaved Drawdown (u)", "data": [-1.0, -2.0, -1.37, -0.57, -1.57, -0.68, -0.0, -1.0, -2.0, -3.0, -4.0, -3.38, -2.58, -1.91, -0.91, -1.91, -0.8, -0.0, -1.0, -2.0, -3.0, -4.0, -3.27, -4.27, -3.7, -4.7, -3.81, -2.7, -3.7, -4.7, -3.59, -2.33, -3.33, -2.13, -0.81, -0.0, -1.0, -2.0, -0.95, -1.95, -2.95, -3.95, -4.95, -3.84, -2.93, -3.93, -4.93, -3.92, -4.92, -5.92, -6.92, -5.87, -6.87, -7.87, -6.77, -7.77, -8.77, -9.77, -8.47, -7.22, -8.22, -9.22, -8.12, -9.12, -10.12, -8.92, -7.84, -6.64, -5.59, -4.2, -2.97, -1.73, -0.43, -1.43, -2.43, -1.19, -0.0, -0.0, -1.0, -0.0, -0.0, -1.0, -0.0, -0.0, -1.0, -2.0, -3.0, -1.53, -0.29, -1.29, -2.29, -3.29, -4.29, -2.95, -3.95, -4.95, -5.95, -6.95, -5.71, -6.71, -5.43, -6.43, -7.43, -8.43, -9.43, -10.43, -9.29, -10.29, -9.24, -8.41, -9.41, -10.41, -8.8, -9.8, -10.8, -9.05, -7.61, -6.06, -7.06, -8.06, -7.01, -5.91, -4.53, -5.53, -4.43, -5.43, -4.33, -5.33], "borderColor": "#ef4444", "backgroundColor": "rgba(239,68,68,0.22)", "borderWidth": 2.0, "fill": true, "tension": 0.15}]
+            },
+            options: {
+                responsive: true,
+                interaction: { mode: 'index', intersect: false },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: { color: '#cbd5e1', font: { size: 12, weight: 600 }, padding: 14, usePointStyle: true }
+                    },
+                    tooltip: {
+                        backgroundColor: '#1e293b',
+                        titleColor: '#f8fafc',
+                        bodyColor: '#cbd5e1',
+                        borderColor: '#334155',
+                        borderWidth: 1,
+                        padding: 10,
+                        callbacks: {
+                            label: function(ctx) {
+                                return ctx.dataset.label + ': ' + ctx.parsed.y.toFixed(2) + 'u';
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', maxTicksLimit: 15 } },
+                    y: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', callback: v => v + 'u' }, max: 0 }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

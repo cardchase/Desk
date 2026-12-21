@@ -1,0 +1,171 @@
+League,Date,Match,Stream,Pick,Odds,Model_Prob,EV_Ratio,Stake_Units,Result,PnL
+English Premier League,2025-12-31,Nottingham vs Everton,Double Chance,DC X2 @ 1.91,1.91,0.5769,1.102,1.0,WON,0.91
+English Premier League,2025-12-31,Nottingham vs Everton,BTTS,BTTS Yes @ 2.00,2.0,0.5306,1.061,1.0,LOST,-1.0
+English Premier League,2025-12-31,Arsenal vs Aston Villa,Totals,Under 2.5 @ 2.20,2.2,0.4956,1.09,1.0,LOST,-1.0
+English Premier League,2025-12-31,Manchester Utd vs Wolves,Totals,Under 2.5 @ 2.50,2.5,0.4596,1.149,1.0,WON,1.5
+English Premier League,2026-01-02,Liverpool vs Leeds,Totals,Over 2.5 @ 1.73,1.73,0.6653,1.151,1.0,LOST,-1.0
+English Premier League,2026-01-02,Brentford vs Tottenham,Totals,Over 2.5 @ 1.98,1.98,0.5907,1.17,1.0,LOST,-1.0
+English Premier League,2026-01-02,Sunderland vs Manchester City,Double Chance,DC 1X @ 2.75,2.75,0.5062,1.392,1.0,WON,1.75
+English Premier League,2026-01-02,Sunderland vs Manchester City,Totals,Under 2.5 @ 2.30,2.3,0.5756,1.324,1.0,WON,1.3
+English Premier League,2026-01-04,Bournemouth vs Arsenal,Totals,Under 2.5 @ 2.30,2.3,0.4837,1.112,1.0,LOST,-1.0
+English Premier League,2026-01-04,Leeds vs Manchester Utd,Totals,Over 2.5 @ 2.00,2.0,0.5807,1.161,1.0,LOST,-1.0
+English Premier League,2026-01-07,West Ham vs Nottingham,Double Chance,DC 1X @ 1.57,1.57,0.6681,1.049,1.0,LOST,-1.0
+English Premier League,2026-01-08,Brentford vs Sunderland,Double Chance,DC X2 @ 1.80,1.8,0.594,1.069,1.0,LOST,-1.0
+English Premier League,2026-01-08,Brentford vs Sunderland,BTTS,BTTS Yes @ 2.05,2.05,0.5311,1.089,1.0,LOST,-1.0
+English Premier League,2026-01-08,Everton vs Wolves,Totals,Under 2.5 @ 1.80,1.8,0.5933,1.068,1.0,WON,0.8
+English Premier League,2026-01-08,Fulham vs Chelsea,Double Chance,DC 1X @ 1.80,1.8,0.5997,1.079,1.0,WON,0.8
+English Premier League,2026-01-08,Newcastle vs Leeds,Totals,Over 2.5 @ 1.80,1.8,0.6178,1.112,1.0,WON,0.8
+English Premier League,2026-01-18,Leeds vs Fulham,Totals,Over 2.5 @ 1.93,1.93,0.5691,1.098,1.0,LOST,-1.0
+English Premier League,2026-01-18,Liverpool vs Burnley,BTTS,BTTS Yes @ 2.05,2.05,0.5324,1.091,1.0,WON,1.05
+English Premier League,2026-01-18,Sunderland vs Crystal Palace,Totals,Under 2.5 @ 1.67,1.67,0.669,1.117,1.0,LOST,-1.0
+English Premier League,2026-01-18,Nottingham vs Arsenal,BTTS,BTTS Yes @ 2.00,2.0,0.5314,1.063,1.0,LOST,-1.0
+English Premier League,2026-01-19,Aston Villa vs Everton,Totals,Under 2.5 @ 2.00,2.0,0.5447,1.089,1.0,WON,1.0
+English Premier League,2026-01-24,West Ham vs Sunderland,Double Chance,DC X2 @ 1.67,1.67,0.6809,1.137,1.0,LOST,-1.0
+English Premier League,2026-01-24,West Ham vs Sunderland,Totals,Under 2.5 @ 1.80,1.8,0.6132,1.104,1.0,LOST,-1.0
+English Premier League,2026-01-25,Burnley vs Tottenham,Totals,Over 2.5 @ 2.10,2.1,0.5505,1.156,1.0,WON,1.1
+English Premier League,2026-01-26,Brentford vs Nottingham,Totals,Over 2.5 @ 2.00,2.0,0.5345,1.069,1.0,LOST,-1.0
+English Premier League,2026-01-26,Crystal Palace vs Chelsea,Totals,Under 2.5 @ 2.00,2.0,0.5407,1.081,1.0,LOST,-1.0
+English Premier League,2026-01-26,Arsenal vs Manchester Utd,Totals,Under 2.5 @ 2.20,2.2,0.4781,1.052,1.0,LOST,-1.0
+English Premier League,2026-02-01,Leeds vs Arsenal,Totals,Over 2.5 @ 1.91,1.91,0.5622,1.074,1.0,WON,0.91
+English Premier League,2026-02-02,Aston Villa vs Brentford,Totals,Over 2.5 @ 1.88,1.88,0.5671,1.066,1.0,LOST,-1.0
+English Premier League,2026-02-02,Manchester Utd vs Fulham,Totals,Under 2.5 @ 2.63,2.63,0.4652,1.223,1.0,LOST,-1.0
+English Premier League,2026-02-03,Sunderland vs Burnley,BTTS,BTTS Yes @ 2.20,2.2,0.5294,1.165,1.0,LOST,-1.0
+English Premier League,2026-02-08,Arsenal vs Sunderland,Totals,Under 2.5 @ 2.00,2.0,0.581,1.162,1.0,LOST,-1.0
+English Premier League,2026-02-08,Arsenal vs Sunderland,BTTS,BTTS Yes @ 2.50,2.5,0.5293,1.323,1.0,LOST,-1.0
+English Premier League,2026-02-08,Fulham vs Everton,Totals,Under 2.5 @ 1.91,1.91,0.5795,1.107,1.0,LOST,-1.0
+English Premier League,2026-02-08,Wolves vs Chelsea,Totals,Under 2.5 @ 2.30,2.3,0.4889,1.125,1.0,LOST,-1.0
+English Premier League,2026-02-11,Everton vs Bournemouth,Totals,Under 2.5 @ 2.10,2.1,0.5442,1.143,1.0,LOST,-1.0
+English Premier League,2026-02-11,Tottenham vs Newcastle,Double Chance,DC 1X @ 1.62,1.62,0.6461,1.047,1.0,LOST,-1.0
+English Premier League,2026-02-11,West Ham vs Manchester Utd,Double Chance,DC 1X @ 2.10,2.1,0.537,1.128,1.0,WON,1.1
+English Premier League,2026-02-12,Aston Villa vs Brighton,Totals,Under 2.5 @ 2.30,2.3,0.4714,1.084,1.0,WON,1.3
+English Premier League,2026-02-12,Crystal Palace vs Burnley,Totals,Under 2.5 @ 2.10,2.1,0.5223,1.097,1.0,LOST,-1.0
+English Premier League,2026-02-12,Nottingham vs Wolves,Totals,Under 2.5 @ 2.00,2.0,0.5385,1.077,1.0,WON,1.0
+English Premier League,2026-02-12,Sunderland vs Liverpool,Double Chance,DC 1X @ 2.00,2.0,0.58,1.16,1.0,LOST,-1.0
+English Premier League,2026-02-12,Sunderland vs Liverpool,Totals,Under 2.5 @ 2.00,2.0,0.5589,1.118,1.0,WON,1.0
+English Premier League,2026-02-19,Wolves vs Arsenal,BTTS,BTTS Yes @ 2.38,2.38,0.5307,1.263,1.0,WON,1.38
+English Premier League,2026-02-23,Crystal Palace vs Wolves,Totals,Under 2.5 @ 1.91,1.91,0.5534,1.057,1.0,WON,0.91
+English Premier League,2026-02-23,Sunderland vs Fulham,Double Chance,DC 1X @ 1.50,1.5,0.7387,1.108,1.0,LOST,-1.0
+English Premier League,2026-02-23,Sunderland vs Fulham,Totals,Under 2.5 @ 1.80,1.8,0.5915,1.065,1.0,LOST,-1.0
+English Premier League,2026-02-23,Tottenham vs Arsenal,BTTS,BTTS Yes @ 2.05,2.05,0.5335,1.094,1.0,WON,1.05
+English Premier League,2026-02-24,Everton vs Manchester Utd,Double Chance,DC 1X @ 1.73,1.73,0.6282,1.087,1.0,LOST,-1.0
+English Premier League,2026-02-24,Everton vs Manchester Utd,Totals,Under 2.5 @ 2.10,2.1,0.5621,1.18,1.0,WON,1.1
+English Premier League,2026-02-28,Bournemouth vs Sunderland,Totals,Under 2.5 @ 1.95,1.95,0.5602,1.092,1.0,WON,0.95
+English Premier League,2026-03-01,Newcastle vs Everton,Totals,Under 2.5 @ 2.00,2.0,0.5381,1.076,1.0,LOST,-1.0
+English Premier League,2026-03-01,Leeds vs Manchester City,Totals,Over 2.5 @ 1.83,1.83,0.6,1.098,1.0,LOST,-1.0
+English Premier League,2026-03-02,Manchester Utd vs Crystal Palace,Totals,Under 2.5 @ 2.10,2.1,0.5083,1.068,1.0,LOST,-1.0
+English Premier League,2026-03-02,Arsenal vs Chelsea,Totals,Under 2.5 @ 2.20,2.2,0.4804,1.057,1.0,LOST,-1.0
+English Premier League,2026-03-04,Everton vs Burnley,BTTS,BTTS Yes @ 2.05,2.05,0.5309,1.088,1.0,LOST,-1.0
+English Premier League,2026-03-04,Leeds vs Sunderland,Double Chance,DC X2 @ 1.95,1.95,0.5595,1.091,1.0,WON,0.95
+English Premier League,2026-03-04,Wolves vs Liverpool,Totals,Under 2.5 @ 2.38,2.38,0.4571,1.088,1.0,LOST,-1.0
+English Premier League,2026-03-05,Manchester City vs Nottingham,Totals,Under 2.5 @ 2.30,2.3,0.4567,1.051,1.0,LOST,-1.0
+English Premier League,2026-03-05,Newcastle vs Manchester Utd,Double Chance,DC 1X @ 1.50,1.5,0.6948,1.042,1.0,WON,0.5
+English Premier League,2026-03-15,Sunderland vs Brighton,Double Chance,DC 1X @ 1.73,1.73,0.6806,1.178,1.0,LOST,-1.0
+English Premier League,2026-03-15,Sunderland vs Brighton,Totals,Under 2.5 @ 1.80,1.8,0.5894,1.061,1.0,WON,0.8
+English Premier League,2026-03-15,Arsenal vs Everton,Totals,Under 2.5 @ 1.98,1.98,0.5504,1.09,1.0,WON,0.98
+English Premier League,2026-03-15,Arsenal vs Everton,BTTS,BTTS Yes @ 2.20,2.2,0.5296,1.165,1.0,LOST,-1.0
+English Premier League,2026-03-16,Crystal Palace vs Leeds,Totals,Over 2.5 @ 2.10,2.1,0.5136,1.078,1.0,LOST,-1.0
+English Premier League,2026-03-16,Manchester Utd vs Aston Villa,Double Chance,DC X2 @ 2.10,2.1,0.5159,1.083,1.0,LOST,-1.0
+English Premier League,2026-03-16,Manchester Utd vs Aston Villa,Totals,Under 2.5 @ 2.30,2.3,0.4805,1.105,1.0,LOST,-1.0
+English Premier League,2026-03-17,Brentford vs Wolves,Totals,Under 2.5 @ 2.20,2.2,0.4774,1.05,1.0,LOST,-1.0
+English Premier League,2026-03-21,Manchester Utd vs Bournemouth,Double Chance,DC 1X @ 1.67,1.67,0.7962,1.33,1.0,WON,0.67
+English Premier League,2026-03-22,Everton vs Chelsea,Totals,Under 2.5 @ 2.00,2.0,0.5614,1.123,1.0,LOST,-1.0
+English Premier League,2026-03-22,Leeds vs Brentford,Totals,Over 2.5 @ 1.91,1.91,0.5598,1.069,1.0,LOST,-1.0
+English Premier League,2026-03-22,Newcastle vs Sunderland,Totals,Under 2.5 @ 2.20,2.2,0.5712,1.257,1.0,LOST,-1.0
+English Premier League,2026-03-23,Tottenham vs Nottingham,Totals,Over 2.5 @ 2.10,2.1,0.5224,1.097,1.0,WON,1.1
+English Premier League,2026-04-11,Arsenal vs Bournemouth,Totals,Under 2.5 @ 2.38,2.38,0.4544,1.081,1.0,LOST,-1.0
+English Premier League,2026-04-12,Brentford vs Everton,Totals,Under 2.5 @ 1.91,1.91,0.5498,1.05,1.0,LOST,-1.0
+English Premier League,2026-04-12,Nottingham vs Aston Villa,Totals,Under 2.5 @ 2.00,2.0,0.533,1.066,1.0,WON,1.0
+English Premier League,2026-04-12,Sunderland vs Tottenham,Double Chance,DC 1X @ 1.50,1.5,0.7107,1.066,1.0,WON,0.5
+English Premier League,2026-04-12,Sunderland vs Tottenham,Totals,Under 2.5 @ 2.00,2.0,0.5625,1.125,1.0,WON,1.0
+English Premier League,2026-04-13,Chelsea vs Manchester City,Double Chance,DC 1X @ 1.83,1.83,0.5914,1.082,1.0,LOST,-1.0
+English Premier League,2026-04-13,Chelsea vs Manchester City,Totals,Under 2.5 @ 2.50,2.5,0.4737,1.184,1.0,LOST,-1.0
+English Premier League,2026-04-18,Brentford vs Fulham,Totals,Under 2.5 @ 2.30,2.3,0.4636,1.066,1.0,WON,1.3
+English Premier League,2026-04-19,Tottenham vs Brighton,Double Chance,DC 1X @ 1.67,1.67,0.6677,1.115,1.0,WON,0.67
+English Premier League,2026-04-19,Chelsea vs Manchester Utd,Totals,Under 2.5 @ 2.63,2.63,0.4593,1.208,1.0,WON,1.63
+English Premier League,2026-04-19,Aston Villa vs Sunderland,Totals,Under 2.5 @ 1.88,1.88,0.6094,1.146,1.0,LOST,-1.0
+English Premier League,2026-04-19,Everton vs Liverpool,Totals,Under 2.5 @ 2.03,2.03,0.5225,1.061,1.0,LOST,-1.0
+English Premier League,2026-04-19,Nottingham vs Burnley,Totals,Under 2.5 @ 2.10,2.1,0.5193,1.091,1.0,LOST,-1.0
+English Premier League,2026-04-20,Manchester City vs Arsenal,Double Chance,DC X2 @ 1.91,1.91,0.5746,1.098,1.0,LOST,-1.0
+English Premier League,2026-04-23,Bournemouth vs Leeds,Totals,Under 2.5 @ 2.38,2.38,0.466,1.109,1.0,LOST,-1.0
+English Premier League,2026-04-23,Burnley vs Manchester City,BTTS,BTTS Yes @ 2.00,2.0,0.532,1.064,1.0,LOST,-1.0
+English Premier League,2026-04-26,Liverpool vs Crystal Palace,Totals,Under 2.5 @ 2.63,2.63,0.4821,1.268,1.0,LOST,-1.0
+English Premier League,2026-04-26,West Ham vs Everton,Totals,Under 2.5 @ 2.03,2.03,0.559,1.135,1.0,LOST,-1.0
+English Premier League,2026-04-26,Wolves vs Tottenham,Double Chance,DC 1X @ 2.15,2.15,0.5792,1.245,1.0,LOST,-1.0
+English Premier League,2026-04-28,Manchester Utd vs Brentford,Totals,Under 2.5 @ 2.38,2.38,0.4512,1.074,1.0,LOST,-1.0
+English Premier League,2026-05-02,Leeds vs Burnley,BTTS,BTTS Yes @ 2.00,2.0,0.5332,1.066,1.0,WON,1.0
+English Premier League,2026-05-03,Brentford vs West Ham,Totals,Under 2.5 @ 2.38,2.38,0.4505,1.072,1.0,LOST,-1.0
+English Premier League,2026-05-03,Newcastle vs Brighton,Double Chance,DC 1X @ 1.53,1.53,0.7013,1.073,1.0,WON,0.53
+English Premier League,2026-05-03,Wolves vs Sunderland,Double Chance,DC 1X @ 1.80,1.8,0.6029,1.085,1.0,WON,0.8
+English Premier League,2026-05-03,Wolves vs Sunderland,Totals,Under 2.5 @ 1.80,1.8,0.5948,1.071,1.0,WON,0.8
+English Premier League,2026-05-03,Arsenal vs Fulham,BTTS,BTTS Yes @ 2.00,2.0,0.5314,1.063,1.0,LOST,-1.0
+English Premier League,2026-05-03,Bournemouth vs Crystal Palace,Double Chance,DC X2 @ 2.38,2.38,0.5189,1.235,1.0,LOST,-1.0
+English Premier League,2026-05-03,Bournemouth vs Crystal Palace,Totals,Under 2.5 @ 2.30,2.3,0.521,1.198,1.0,LOST,-1.0
+English Premier League,2026-05-05,Chelsea vs Nottingham,Totals,Under 2.5 @ 2.30,2.3,0.5008,1.152,1.0,LOST,-1.0
+English Premier League,2026-05-05,Everton vs Manchester City,Totals,Under 2.5 @ 2.38,2.38,0.542,1.29,1.0,LOST,-1.0
+English Premier League,2026-05-10,Brighton vs Wolves,Totals,Under 2.5 @ 2.50,2.5,0.4864,1.216,1.0,LOST,-1.0
+English Premier League,2026-05-10,Fulham vs Bournemouth,Totals,Under 2.5 @ 2.30,2.3,0.4772,1.098,1.0,WON,1.3
+English Premier League,2026-05-10,Sunderland vs Manchester Utd,Totals,Under 2.5 @ 2.10,2.1,0.561,1.178,1.0,WON,1.1
+English Premier League,2026-05-10,Crystal Palace vs Everton,Double Chance,DC 1X @ 1.50,1.5,0.7207,1.081,1.0,WON,0.5
+English Premier League,2026-05-10,Crystal Palace vs Everton,Totals,Under 2.5 @ 1.80,1.8,0.6119,1.101,1.0,LOST,-1.0
+English Premier League,2026-05-10,Nottingham vs Newcastle,Double Chance,DC 1X @ 1.70,1.7,0.6509,1.107,1.0,WON,0.7
+English Premier League,2026-05-14,Manchester City vs Crystal Palace,Totals,Under 2.5 @ 2.75,2.75,0.4816,1.324,1.0,LOST,-1.0
+English Premier League,2026-05-17,Manchester Utd vs Nottingham,Totals,Under 2.5 @ 2.63,2.63,0.4917,1.293,1.0,LOST,-1.0
+English Premier League,2026-05-18,Brentford vs Crystal Palace,Totals,Under 2.5 @ 2.10,2.1,0.5123,1.076,1.0,LOST,-1.0
+English Premier League,2026-05-18,Everton vs Sunderland,Totals,Under 2.5 @ 1.91,1.91,0.6218,1.188,1.0,LOST,-1.0
+English Premier League,2026-05-18,Leeds vs Brighton,Double Chance,DC 1X @ 1.73,1.73,0.634,1.097,1.0,WON,0.73
+English Premier League,2026-05-18,Wolves vs Fulham,Double Chance,DC 1X @ 1.95,1.95,0.5744,1.12,1.0,WON,0.95
+English Premier League,2026-05-18,Wolves vs Fulham,Totals,Under 2.5 @ 2.00,2.0,0.5461,1.092,1.0,WON,1.0
+English Premier League,2026-05-19,Arsenal vs Burnley,BTTS,BTTS Yes @ 2.63,2.63,0.5302,1.394,1.0,LOST,-1.0
+English Premier League,2026-05-20,Bournemouth vs Manchester City,Totals,Under 2.5 @ 2.50,2.5,0.4553,1.138,1.0,WON,1.5
+English Premier League,2026-05-20,Chelsea vs Tottenham,Totals,Over 2.5 @ 1.91,1.91,0.5698,1.088,1.0,WON,0.91
+English Premier League,2026-05-25,Brighton vs Manchester Utd,Double Chance,DC X2 @ 1.91,1.91,0.5651,1.079,1.0,WON,0.91
+English Premier League,2026-05-25,Brighton vs Manchester Utd,Totals,Under 2.5 @ 2.75,2.75,0.468,1.287,1.0,LOST,-1.0
+English Premier League,2026-05-25,Burnley vs Wolves,Totals,Under 2.5 @ 2.10,2.1,0.5281,1.109,1.0,WON,1.1
+English Premier League,2026-05-25,Crystal Palace vs Arsenal,Totals,Under 2.5 @ 2.00,2.0,0.5457,1.091,1.0,LOST,-1.0
+English Premier League,2026-05-25,Fulham vs Newcastle,Totals,Under 2.5 @ 2.63,2.63,0.4827,1.269,1.0,WON,1.63
+English Premier League,2026-05-25,Nottingham vs Bournemouth,Double Chance,DC 1X @ 1.83,1.83,0.6977,1.277,1.0,WON,0.83
+English Premier League,2026-05-25,Nottingham vs Bournemouth,Totals,Under 2.5 @ 2.30,2.3,0.4942,1.137,1.0,WON,1.3
+English Premier League,2026-05-25,Sunderland vs Chelsea,Double Chance,DC 1X @ 1.73,1.73,0.6151,1.064,1.0,WON,0.73
+English Premier League,2026-05-25,Sunderland vs Chelsea,Totals,Under 2.5 @ 2.10,2.1,0.5709,1.199,1.0,LOST,-1.0
+English Premier League,2026-05-25,West Ham vs Leeds,Double Chance,DC X2 @ 2.10,2.1,0.6002,1.26,1.0,LOST,-1.0
+English Premier League,2026-05-25,West Ham vs Leeds,Totals,Under 2.5 @ 2.38,2.38,0.471,1.121,1.0,LOST,-1.0
+English Premier League,2026-08-17,Arsenal vs Manchester City,Double Chance,DC 1X @ 1.50,1.5,0.7513,1.127,1.0,WON,0.5
+English Premier League,2026-08-22,Hull vs Manchester Utd,Totals,Under 2.5 @ 2.53,2.53,0.4657,1.178,1.0,WON,1.53
+English Premier League,2026-08-24,Newcastle vs Liverpool,Double Chance,DC 1X @ 1.91,1.91,0.5939,1.134,1.0,WON,0.91
+English Premier League,2026-08-25,Fulham vs Chelsea,Double Chance,DC 1X @ 1.73,1.73,0.6416,1.11,1.0,LOST,-1.0
+English Premier League,2026-08-31,Chelsea vs Brighton,Totals,Under 2.5 @ 2.47,2.47,0.4649,1.148,1.0,LOST,-1.0
+English Premier League,2026-09-06,Nottingham vs Tottenham,Double Chance,DC 1X @ 1.55,1.55,0.7404,1.148,1.0,WON,0.55
+English Premier League,2026-09-06,Hull vs Aston Villa,Double Chance,DC 1X @ 1.95,1.95,0.9306,1.815,1.0,WON,0.95
+English Premier League,2026-09-07,Everton vs Manchester Utd,Double Chance,DC 1X @ 1.91,1.91,0.6257,1.195,1.0,WON,0.91
+English Premier League,2026-09-09,Sunderland vs Hull,Double Chance,DC X2 @ 2.10,2.1,0.8777,1.843,1.0,LOST,-1.0
+English Premier League,2026-09-13,Bournemouth vs Brentford,Totals,Under 2.5 @ 2.39,2.39,0.4606,1.101,1.0,LOST,-1.0
+English Premier League,2026-09-13,Chelsea vs Hull,Double Chance,DC X2 @ 4.20,4.2,0.8249,3.465,1.0,WON,3.2
+English Premier League,2026-09-13,Chelsea vs Hull,Totals,Under 2.5 @ 2.97,2.97,0.6072,1.803,1.0,LOST,-1.0
+English Premier League,2026-09-13,Crystal Palace vs Ipswich,Totals,Under 2.5 @ 2.30,2.3,0.4789,1.102,1.0,LOST,-1.0
+English Premier League,2026-09-13,Sunderland vs Arsenal,BTTS,BTTS Yes @ 2.10,2.1,0.5302,1.113,1.0,LOST,-1.0
+English Premier League,2026-09-19,Tottenham vs Aston Villa,Double Chance,DC X2 @ 1.91,1.91,0.6006,1.147,1.0,WON,0.91
+English Premier League,2026-09-20,Newcastle vs Hull,Double Chance,DC X2 @ 2.30,2.3,0.5885,1.353,1.0,LOST,-1.0
+English Premier League,2026-09-21,Manchester City vs Sunderland,Totals,Under 2.5 @ 2.35,2.35,0.518,1.217,1.0,LOST,-1.0
+English Premier League,2026-09-21,Manchester City vs Sunderland,BTTS,BTTS Yes @ 1.98,1.98,0.5306,1.051,1.0,WON,0.98
+English Premier League,2026-09-21,Fulham vs Manchester Utd,Double Chance,DC 1X @ 1.89,1.89,0.6029,1.139,1.0,WON,0.89
+English Premier League,2026-09-21,Fulham vs Manchester Utd,Totals,Under 2.5 @ 2.45,2.45,0.4837,1.185,1.0,WON,1.45
+English Premier League,2026-10-12,Hull vs Everton,Double Chance,DC 1X @ 1.80,1.8,0.7897,1.422,1.0,WON,0.8
+English Premier League,2026-10-12,Liverpool vs Manchester City,Double Chance,DC 1X @ 1.85,1.85,0.6021,1.114,1.0,LOST,-1.0
+English Premier League,2026-10-18,Fulham vs Hull,Double Chance,DC X2 @ 2.25,2.25,0.6694,1.506,1.0,LOST,-1.0
+English Premier League,2026-10-19,Bournemouth vs Sunderland,BTTS,BTTS Yes @ 2.05,2.05,0.5318,1.09,1.0,LOST,-1.0
+English Premier League,2026-10-19,Brighton vs Crystal Palace,Totals,Under 2.5 @ 2.63,2.63,0.4767,1.254,1.0,LOST,-1.0
+English Premier League,2026-10-19,Nottingham vs Arsenal,BTTS,BTTS Yes @ 2.00,2.0,0.5309,1.062,1.0,LOST,-1.0
+English Premier League,2026-10-24,Aston Villa vs Manchester City,Totals,Under 2.5 @ 3.40,3.4,0.4522,1.537,1.0,LOST,-1.0
+English Premier League,2026-10-25,Arsenal vs Everton,BTTS,BTTS Yes @ 2.05,2.05,0.5294,1.085,1.0,LOST,-1.0
+English Premier League,2026-10-26,Hull vs Brentford,Double Chance,DC 1X @ 2.17,2.17,0.6618,1.436,1.0,WON,1.17
+English Premier League,2026-10-26,Hull vs Brentford,Totals,Under 2.5 @ 2.35,2.35,0.5826,1.369,1.0,WON,1.35
+English Premier League,2026-10-29,Fulham vs Crystal Palace,Double Chance,DC X2 @ 2.15,2.15,0.5035,1.082,1.0,WON,1.15
+English Premier League,2026-10-29,Fulham vs Crystal Palace,Totals,Under 2.5 @ 2.30,2.3,0.5314,1.222,1.0,WON,1.3
+English Premier League,2026-10-29,Sunderland vs Brentford,Double Chance,DC 1X @ 2.25,2.25,0.6327,1.424,1.0,WON,1.25
+English Premier League,2026-11-01,Hull vs Ipswich,Double Chance,DC 1X @ 1.53,1.53,0.8299,1.27,1.0,WON,0.53
+English Premier League,2026-11-01,Tottenham vs Crystal Palace,Double Chance,DC X2 @ 2.20,2.2,0.5096,1.121,1.0,LOST,-1.0
+English Premier League,2026-11-03,Newcastle vs Everton,Totals,Under 2.5 @ 2.16,2.16,0.5257,1.136,1.0,WON,1.16
+English Premier League,2026-11-07,Leeds vs Tottenham,Double Chance,DC 1X @ 1.50,1.5,0.7405,1.111,1.0,WON,0.5
+English Premier League,2026-11-08,Arsenal vs Hull,BTTS,BTTS Yes @ 2.10,2.1,0.5289,1.111,1.0,LOST,-1.0
+English Premier League,2026-11-08,Fulham vs Newcastle,Double Chance,DC X2 @ 1.83,1.83,0.6123,1.121,1.0,WON,0.83
+English Premier League,2026-11-09,Crystal Palace vs Liverpool,Totals,Under 2.5 @ 2.76,2.76,0.4608,1.272,1.0,LOST,-1.0

@@ -77,9 +77,17 @@ def parse_clean_date(date_raw: str, current_year: int = 2026) -> str:
     m_day_month = re.search(r'(\d{1,2})\s+([A-Za-z]{3})', d)
     m_year = re.search(r'\b(20\d{2})\b', d)
     
+    month_map = {
+        "jan": "Jan", "feb": "Feb", "mar": "Mar", "apr": "Apr",
+        "may": "May", "jun": "Jun", "jul": "Jul", "aug": "Aug",
+        "sep": "Sep", "oct": "Oct", "nov": "Nov", "dec": "Dec",
+        "pho": "Nov" # OddsPortal localized abbreviation for November
+    }
+
     if m_day_month:
         day = int(m_day_month.group(1))
-        month = m_day_month.group(2).capitalize()
+        raw_month = m_day_month.group(2).lower()
+        month = month_map.get(raw_month, raw_month.capitalize())
         year = int(m_year.group(1)) if m_year else current_year
         return f"{day:02d} {month} {year}"
     elif "today" in d.lower():
@@ -686,9 +694,15 @@ async def scrape_nba_upcoming(
             for f in formatted_fixtures:
                 d_str = f["date"].lower()
                 d_raw = f["date_raw"].lower()
-                if (target_str in d_str or target_str in d_raw or
-                    ("24" in target_str and "24" in d_str and "oct" in d_str)):
+                if target_str in d_str or target_str in d_raw:
                     target_fixtures.append(f)
+
+            # If no fixtures matched tomorrow/today (e.g. NBA off-day or Election Day), fall back to next available upcoming slate
+            if not target_fixtures and norm_target in ["tomorrow", "today"] and formatted_fixtures:
+                first_date = formatted_fixtures[0]["date"]
+                log(f"Notice: No games scheduled for '{filter_date}' ({target_str}). Automatically targeting next available upcoming slate: {first_date} ({len([f for f in formatted_fixtures if f['date'].lower() == first_date.lower()])} games).")
+                target_fixtures = [f for f in formatted_fixtures if f["date"].lower() == first_date.lower()]
+
             log(f"Filtered {len(formatted_fixtures)} fixtures down to {len(target_fixtures)} for target date '{filter_date}'.")
             fixtures_to_scrape = target_fixtures
         else:

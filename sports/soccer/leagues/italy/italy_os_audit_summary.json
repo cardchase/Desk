@@ -1,0 +1,194 @@
+{
+  "serie_a": {
+    "league_key": "serie_a",
+    "display": "Italy Serie A",
+    "tier": "Tier 1 Core Marquee (Rank #17)",
+    "clean_rows": 7412,
+    "test_start": "11 Jan 2026",
+    "test_end": "29 Nov 2026",
+    "champion_dc_cfg": {
+      "xi": 0.003,
+      "l2": 1.8,
+      "rho": 0.0469
+    },
+    "champion_blend": {
+      "w_dc": 0.45,
+      "w_gbdt": 0.5,
+      "w_logit": 0.05
+    },
+    "mae_h": 0.907,
+    "mae_a": 0.9,
+    "streams": {
+      "dc": {
+        "bets": 35,
+        "wins": 13,
+        "strike_rate": 37.14,
+        "staked": 35.0,
+        "net_profit": -12.47,
+        "roi": -35.64,
+        "max_drawdown": 12.49
+      },
+      "totals": {
+        "bets": 124,
+        "wins": 62,
+        "strike_rate": 50.0,
+        "staked": 124.0,
+        "net_profit": 10.66,
+        "roi": 8.6,
+        "max_drawdown": 12.05
+      },
+      "btts": {
+        "bets": 23,
+        "wins": 12,
+        "strike_rate": 52.17,
+        "staked": 23.0,
+        "net_profit": 1.0,
+        "roi": 4.35,
+        "max_drawdown": 4.0
+      }
+    },
+    "total": {
+      "bets": 182,
+      "wins": 87,
+      "strike_rate": 47.8,
+      "net_profit": -0.81,
+      "roi": -0.45,
+      "max_drawdown": 17.45,
+      "t_stat": -0.057,
+      "p_value": 0.9543
+    },
+    "calibration": {
+      "Double Chance 1X": {
+        "n": 295,
+        "brier_mod": 0.2079,
+        "brier_mkt": 0.1944,
+        "ll_mod": 0.6046,
+        "ll_mkt": 0.5715,
+        "beats": false
+      },
+      "Double Chance X2": {
+        "n": 295,
+        "brier_mod": 0.2091,
+        "brier_mkt": 0.1959,
+        "ll_mod": 0.6047,
+        "ll_mkt": 0.5747,
+        "beats": false
+      },
+      "Totals Over 2.5": {
+        "n": 279,
+        "brier_mod": 0.2514,
+        "brier_mkt": 0.2514,
+        "ll_mod": 0.6961,
+        "ll_mkt": 0.6963,
+        "beats": true
+      },
+      "BTTS Yes": {
+        "n": 278,
+        "brier_mod": 0.2497,
+        "brier_mkt": 0.2444,
+        "ll_mod": 0.6925,
+        "ll_mkt": 0.682,
+        "beats": false
+      }
+    },
+    "beats_market_count": "1/4",
+    "workbook": "d:\\Project\\Desk\\sports\\soccer\\leagues\\italy\\serie_a\\reports\\serie_a_season_audit_300_matches.xlsx",
+    "visualizer": "d:\\Project\\Desk\\sports\\soccer\\leagues\\italy\\serie_a\\reports\\serie_a_interactive_equity_visualizer.html"
+  },
+  "serie_b": {
+    "league_key": "serie_b",
+    "display": "Italy Serie B",
+    "tier": "Tier 2 High-Integrity Secondary (Rank #46)",
+    "clean_rows": 8414,
+    "test_start": "26 Jan 2026",
+    "test_end": "26 Nov 2026",
+    "champion_dc_cfg": {
+      "xi": 0.0018,
+      "l2": 3.0,
+      "rho": -0.1083
+    },
+    "champion_blend": {
+      "w_dc": 0.45,
+      "w_gbdt": 0.0,
+      "w_logit": 0.55
+    },
+    "mae_h": 0.872,
+    "mae_a": 0.824,
+    "streams": {
+      "dc": {
+        "bets": 100,
+        "wins": 52,
+        "strike_rate": 52.0,
+        "staked": 100.0,
+        "net_profit": -9.0,
+        "roi": -9.0,
+        "max_drawdown": 10.88
+      },
+      "totals": {
+        "bets": 84,
+        "wins": 38,
+        "strike_rate": 45.24,
+        "staked": 84.0,
+        "net_profit": -0.75,
+        "roi": -0.89,
+        "max_drawdown": 11.19
+      },
+      "btts": {
+        "bets": 16,
+        "wins": 6,
+        "strike_rate": 37.5,
+        "staked": 16.0,
+        "net_profit": -4.06,
+        "roi": -25.38,
+        "max_drawdown": 7.01
+      }
+    },
+    "total": {
+      "bets": 200,
+      "wins": 96,
+      "strike_rate": 48.0,
+      "net_profit": -13.81,
+      "roi": -6.91,
+      "max_drawdown": 19.21,
+      "t_stat": -0.981,
+      "p_value": 0.3279
+    },
+    "calibration": {
+      "Double Chance 1X": {
+        "n": 300,
+        "brier_mod": 0.1855,
+        "brier_mkt": 0.1814,
+        "ll_mod": 0.5551,
+        "ll_mkt": 0.5447,
+        "beats": false
+      },
+      "Double Chance X2": {
+        "n": 300,
+        "brier_mod": 0.2328,
+        "brier_mkt": 0.2217,
+        "ll_mod": 0.6581,
+        "ll_mkt": 0.6345,
+        "beats": false
+      },
+      "Totals Over 2.5": {
+        "n": 293,
+        "brier_mod": 0.249,
+        "brier_mkt": 0.2485,
+        "ll_mod": 0.6912,
+        "ll_mkt": 0.6903,
+        "beats": false
+      },
+      "BTTS Yes": {
+        "n": 289,
+        "brier_mod": 0.2496,
+        "brier_mkt": 0.2478,
+        "ll_mod": 0.6924,
+        "ll_mkt": 0.6886,
+        "beats": false
+      }
+    },
+    "beats_market_count": "0/4",
+    "workbook": "d:\\Project\\Desk\\sports\\soccer\\leagues\\italy\\serie_b\\reports\\serie_b_season_audit_300_matches.xlsx",
+    "visualizer": "d:\\Project\\Desk\\sports\\soccer\\leagues\\italy\\serie_b\\reports\\serie_b_interactive_equity_visualizer.html"
+  }
+}

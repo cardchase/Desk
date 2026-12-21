@@ -19,3 +19,19 @@ When iterating backward through historical seasons, pagination states (like coun
 
 ### 6. Terminal Telemetry & Timestamps
 Because the nodes run asynchronously in background ThreadPools or Pools, `sys.stdout` logging is easily lost. The root runner (e.g., `run_batch_scraping.py`) must explicitly configure `logging.basicConfig` pointing to `sys.stdout`. Furthermore, the base logger (`BaseNode.log`) must explicitly generate and inject its own `[{timestamp}]` tag into the string, as the background multiprocessing can strip standard log formats.
+
+### 7. Dual-Resolution Catalog & State Fallbacks
+Scrapers extracting competition URLs (`extract_competition_links`) MUST first scan active candidate files in `sports/soccer/data/` (`competitions_catalog.json`, `competitions_catalog.csv`, `competition list.csv`) and automatically fall back to `sports/soccer/data/archive/`. Never trigger a 45-second live web crawl fallback when local catalog files exist on disk.
+
+### 8. Atomic CSV Flushes & Background Scraper Protection
+Background workers (PIDs tracked via `tasklist`) may be actively hydrating `soccer_historical.csv` and `soccer_historical_state.json`. Never delete, lock, or overwrite central files non-atomically. Always write to `.tmp` files first and use atomic file replacement (`os.replace`) or flush through intermediate patch files (`soccer_historical_healed_patches.csv` or `soccer_historical_corrupt_healed_patches.csv`).
+
+### 9. Mandatory Expanded Over/Under Extraction & Active-Tab DOM Verification
+Never extract Over/Under odds from collapsed accordion summary headers (which contain aggregate average/best odds and produce negative-vig arbitrage corruption). Always expand each target line (prioritizing `2.5`) and extract from an active single-bookmaker row (`Bet365` priority, skipping `Average` / `Highest` summary rows). For `BTTS`, `Double Chance`, and `Draw No Bet`, explicitly verify the active tab / column header labels in the DOM (`Yes`/`No`, `1X`/`12`/`X2`, exact column count) before extracting odds so slow tab switches never cause cross-market bleed (`BTTS == DNB` or `BTTS == 1X2`).
+
+### 10. Hard Scrape-Time Overround Sanity Validation & Concurrent Healing
+Every scraped match row MUST pass `validate_and_sanitize_odds()` before disk persistence:
+- 2-way markets (`OU`, `BTTS`, `DNB`): overround strictly in `[1.0%, 18.0%]`, zero cross-market equality (`BTTS != DNB`, `BTTS != 1X2`), FT `BTTS <= 6.50`.
+- 3-way `1X2`: overround strictly in `[1.0%, 22.0%]`.
+- 3-way `Double Chance`: `sum(1/odds)` strictly in `[2.01, 2.38]`.
+To heal legacy corrupted rows concurrently while `soccer_historical.py` is running, use `sports/soccer/scripts/heal_corrupt_odds.py` (writes strictly to `soccer_historical_corrupt_healed_patches.csv`; run `--merge` only when `soccer_historical.py` is idle).

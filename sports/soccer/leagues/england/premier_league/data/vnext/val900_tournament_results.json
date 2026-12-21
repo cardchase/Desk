@@ -1,0 +1,142 @@
+{
+  "market_val900": {
+    "ou25_n": 878,
+    "ou25_brier": 0.23717,
+    "ou25_ll": 0.667,
+    "btts_n": 885,
+    "btts_brier": 0.24208,
+    "btts_ll": 0.67722
+  },
+  "best_rho_tot": 0.04,
+  "best_rho_bt": -0.18,
+  "top4_tot_ml": [
+    "LGBPois-X109-hl3.5",
+    "LGBPois-X85-hl3.5",
+    "CatBin-X109-hl3.5",
+    "XGBPois-X109-hl3.5"
+  ],
+  "top4_bt_ml": [
+    "XGBFact-X109-hl3.5",
+    "LGBFact-X85-hl3.5",
+    "LGBFact-X85-hl2.0",
+    "XGBFact-X85-hl1.2"
+  ],
+  "top_totals_configs": [
+    {
+      "panel": "LGBPois-X85-hl3.5+CatBin-X109-hl3.5+XGBPois-X109-hl3.5+XGBPois-X85-hl3.5",
+      "min_votes": 3,
+      "gate": "None",
+      "min_ev": 1.04,
+      "max_ev": 1.25,
+      "max_odds": 2.3,
+      "min_prob": 0.46,
+      "metrics": {
+        "bets": 147,
+        "wins": 83,
+        "sr": 56.5,
+        "pnl": 17.97,
+        "roi": 12.22,
+        "dd": 11.51,
+        "folds": [
+          7.93,
+          3.23,
+          6.81
+        ],
+        "pos_folds": 3
+      }
+    },
+    {
+      "panel": "LGBPois-X85-hl3.5+CatBin-X109-hl3.5+XGBPois-X109-hl3.5+XGBPois-X85-hl3.5",
+      "min_votes": 3,
+      "gate": "None",
+      "min_ev": 1.04,
+      "max_ev": 1.25,
+      "max_odds": 2.5,
+      "min_prob": 0.46,
+      "metrics": {
+        "bets": 159,
+        "wins": 88,
+        "sr": 55.3,
+        "pnl": 17.82,
+        "roi": 11.21,
+        "dd": 13.61,
+        "folds": [
+          13.46,
+          1.23,
+          3.13
+        ],
+        "pos_folds": 3
+      }
+    },
+    {
+      "panel": "LGBPois-X109-hl3.5+LGBPois-X85-hl3.5+CatBin-X109-hl3.5+XGBPois-X85-hl3.5",
+      "min_votes": 3,
+      "gate": "None",
+      "min_ev": 1.04,
+      "max_ev": 1.25,
+      "max_odds": 2.3,
+      "min_prob": 0.5,
+      "metrics": {
+        "bets": 122,
+        "wins": 71,
+        "sr": 58.2,
+        "pnl": 15.66,
+        "roi": 12.84,
+        "dd": 9.51,
+        "folds": [
+          6.9,
+          4.93,
+          3.83
+        ],
+        "pos_folds": 3
+      }
+    },
+    {
+      "panel": "LGBPois-X109-hl3.5+LGBPois-X85-hl3.5+CatBin-X109-hl3.5+XGBPois-X85-hl3.5",
+      "min_votes": 3,
+      "gate": "None",
+      "min_ev": 1.04,
+      "max_ev": 1.25,
+      "max_odds": 2.5,
+      "min_prob": 0.5,
+      "metrics": {
+        "bets": 122,
+        "wins": 71,
+        "sr": 58.2,
+        "pnl": 15.66,
+        "roi": 12.84,
+        "dd": 9.51,
+        "folds": [
+          6.9,
+          4.93,
+          3.83
+        ],
+        "pos_folds": 3
+      }
+    },
+    {
+      "panel": "LGBPois-X85-hl3.5+CatBin-X109-hl3.5+XGBPois-X109-hl3.5+XGBPois-X85-hl3.5",
+      "min_votes": 3,
+      "gate": "None",
+      "min_ev": 1.03,
+      "max_ev": 1.25,
+      "max_odds": 2.3,
+      "min_prob": 0.46,
+      "metrics": {
+        "bets": 166,
+        "wins": 92,
+        "sr": 55.4,
+        "pnl": 16.44,
+        "roi": 9.9,
+        "dd": 11.88,
+        "folds": [
+          6.97,
+          1.08,
+          8.39
+        ],
+        "pos_folds": 3
+      }
+    }
+  ],
+  "top_btts_configs": []
+}

@@ -40,10 +40,10 @@ def create_backup(source_dir: str = '.', dest_dir: str = r'D:\Project') -> str:
     os.makedirs(dest_dir, exist_ok=True)
 
     timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
-    zip_filename = f"LoomFlow-Sports-Backup-{timestamp}.zip"
+    zip_filename = f"Desk-Sports-Backup-{timestamp}.zip"
     zip_path = os.path.join(dest_dir, zip_filename)
 
-    base_folder_in_zip = "LoomFlow - Sports"
+    base_folder_in_zip = "Desk - Sports"
 
     print(f"==================================================")
     print(f"Creating project backup: {zip_path}")

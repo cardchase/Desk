@@ -1,0 +1,198 @@
+Date,HomeTeam,AwayTeam,Market_Type,Bet_Selection,Strategy,Odds_Bet,Won_Bet,True_Score,PnL,Cumulative_PnL,Drawdown
+08 Mar 2026,Sheffield Utd,West Brom,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.73,0,1-1,-1.0,-1.0,0.0
+08 Mar 2026,Swansea,Stoke,1X2: Draw,Draw (X),Tactical Parity Lock,3.54,0,2-0,-1.0,-2.0,1.0
+11 Mar 2026,Stoke,Ipswich,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,6.0,1,3-3,5.0,3.0,0.0
+11 Mar 2026,Wrexham,Hull,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.83,1,1-2,0.8300000000000001,3.83,0.0
+11 Mar 2026,Wrexham,Hull,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,1-2,1.2999999999999998,5.13,0.0
+12 Mar 2026,Birmingham,QPR,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,1.89,0,1-0,-1.0,4.13,1.0
+12 Mar 2026,Coventry,Preston,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.76,1,3-0,0.76,4.89,0.2400000000000002
+12 Mar 2026,Coventry,Preston,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.55,1,3-0,0.55,5.4399999999999995,0.0
+12 Mar 2026,Coventry,Preston,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,3-0,-1.0,4.4399999999999995,1.0
+14 Mar 2026,Coventry,Southampton,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.86,1,1-2,0.8600000000000001,5.3,0.13999999999999968
+14 Mar 2026,Coventry,Southampton,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.93,0,1-2,-1.0,4.3,1.1399999999999997
+14 Mar 2026,Coventry,Southampton,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,1-2,1.2999999999999998,5.6,0.0
+15 Mar 2026,Birmingham,Sheffield Utd,1X2: Draw,Draw (X),Tactical Parity Lock,3.61,1,1-1,2.61,8.209999999999999,0.0
+15 Mar 2026,Leicester,QPR,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.95,1,1-3,0.95,9.159999999999998,0.0
+15 Mar 2026,Leicester,QPR,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,1-3,1.2999999999999998,10.459999999999997,0.0
+15 Mar 2026,Millwall,Blackburn,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.93,0,1-2,-1.0,9.459999999999997,1.0
+15 Mar 2026,Sheffield Wed,Ipswich,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,2.38,0,0-2,-1.0,8.459999999999997,2.0
+15 Mar 2026,Sheffield Wed,Ipswich,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.78,0,0-2,-1.0,7.459999999999997,3.0
+15 Mar 2026,Sheffield Wed,Ipswich,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-2,-1.0,6.459999999999997,4.0
+15 Mar 2026,Stoke,Watford,1X2: Draw,Draw (X),Tactical Parity Lock,3.42,0,3-1,-1.0,5.459999999999997,5.0
+19 Mar 2026,Southampton,Norwich,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.78,0,1-0,-1.0,4.459999999999997,6.0
+19 Mar 2026,Southampton,Norwich,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,1-0,-1.0,3.4599999999999973,7.0
+22 Mar 2026,Hull,Sheffield Wed,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.67,1,3-1,0.6699999999999999,4.129999999999997,6.33
+22 Mar 2026,Hull,Sheffield Wed,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,3-1,1.2999999999999998,5.429999999999997,5.03
+22 Mar 2026,Southampton,Oxford Utd,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.95,0,2-0,-1.0,4.429999999999997,6.03
+22 Mar 2026,Southampton,Oxford Utd,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.65,1,2-0,0.6499999999999999,5.0799999999999965,5.380000000000001
+22 Mar 2026,Southampton,Oxford Utd,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,2-0,-1.0,4.0799999999999965,6.380000000000001
+03 Apr 2026,Middlesbrough,Millwall,1X2: Draw,Draw (X),Tactical Parity Lock,3.93,0,1-2,-1.0,3.0799999999999965,7.380000000000001
+04 Apr 2026,Coventry,Derby,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.78,1,3-2,0.78,3.8599999999999968,6.6000000000000005
+04 Apr 2026,Coventry,Derby,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.63,1,3-2,0.6299999999999999,4.489999999999997,5.970000000000001
+04 Apr 2026,Coventry,Derby,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,3-2,1.2999999999999998,5.7899999999999965,4.670000000000001
+04 Apr 2026,Norwich,Portsmouth,1X2: Home Win,Home Win (1),Class Dominance Favorite,2.05,0,1-1,-1.0,4.7899999999999965,5.670000000000001
+04 Apr 2026,Sheffield Utd,Swansea,1X2: Draw,Draw (X),Tactical Parity Lock,3.9,1,3-3,2.9,7.689999999999996,2.7700000000000014
+06 Apr 2026,Portsmouth,Oxford Utd,1X2: Draw,Draw (X),Tactical Parity Lock,3.43,1,2-2,2.43,10.119999999999996,0.34000000000000163
+07 Apr 2026,Ipswich,Birmingham,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.91,1,2-1,0.9099999999999999,11.029999999999996,0.0
+07 Apr 2026,Ipswich,Birmingham,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.59,1,2-1,0.5900000000000001,11.619999999999996,0.0
+07 Apr 2026,Ipswich,Birmingham,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,2-1,1.2999999999999998,12.919999999999995,0.0
+11 Apr 2026,Cardiff,Bolton,1X2: Draw,Draw (X),Tactical Parity Lock,3.97,0,2-0,-1.0,11.919999999999995,1.0
+11 Apr 2026,Coventry,Sheffield Wed,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.39,0,0-0,-1.0,10.919999999999995,2.0
+11 Apr 2026,Coventry,Sheffield Wed,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-0,-1.0,9.919999999999995,3.0
+12 Apr 2026,Leicester,Swansea,1X2: Draw,Draw (X),Tactical Parity Lock,3.78,0,0-1,-1.0,8.919999999999995,4.0
+12 Apr 2026,Southampton,Derby,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.56,1,2-1,0.56,9.479999999999995,3.4399999999999995
+12 Apr 2026,Stoke,Blackburn,1X2: Draw,Draw (X),Tactical Parity Lock,3.34,1,1-1,2.34,11.819999999999995,1.0999999999999996
+15 Apr 2026,Southampton,Blackburn,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.54,1,3-0,0.54,12.359999999999996,0.5599999999999987
+18 Apr 2026,Derby,Oxford Utd,1X2: Home Win,Home Win (1),Class Dominance Favorite,2.01,1,1-0,1.0099999999999998,13.369999999999996,0.0
+18 Apr 2026,Millwall,QPR,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.75,1,2-0,0.75,14.119999999999996,0.0
+19 Apr 2026,Wrexham,Stoke,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.81,1,2-0,0.81,14.929999999999996,0.0
+22 Apr 2026,Coventry,Portsmouth,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.82,1,5-1,0.8200000000000001,15.749999999999996,0.0
+22 Apr 2026,Coventry,Portsmouth,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,5-1,1.2999999999999998,17.049999999999997,0.0
+22 Apr 2026,Southampton,Bristol City,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.66,1,2-2,0.6599999999999999,17.709999999999997,0.0
+22 Apr 2026,Southampton,Bristol City,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,2-2,1.2999999999999998,19.009999999999998,0.0
+22 Apr 2026,West Brom,Watford,1X2: Draw,Draw (X),Tactical Parity Lock,3.8,0,3-0,-1.0,18.009999999999998,1.0
+23 Apr 2026,Middlesbrough,Sheffield Wed,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.36,0,1-0,-1.0,17.009999999999998,2.0
+23 Apr 2026,Middlesbrough,Sheffield Wed,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,1-0,-1.0,16.009999999999998,3.0
+25 Apr 2026,Middlesbrough,Watford,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.62,1,5-1,0.6200000000000001,16.63,2.379999999999999
+26 Apr 2026,Coventry,Wrexham,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.69,1,3-1,0.69,17.32,1.6899999999999977
+26 Apr 2026,Coventry,Wrexham,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.9,1,3-1,0.8999999999999999,18.22,0.7899999999999991
+26 Apr 2026,Coventry,Wrexham,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,3-1,1.2999999999999998,19.52,0.0
+26 Apr 2026,Sheffield Utd,Preston,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.51,0,2-3,-1.0,18.52,1.0
+26 Apr 2026,Stoke,Portsmouth,1X2: Draw,Draw (X),Tactical Parity Lock,3.5,0,1-3,-1.0,17.52,2.0
+02 May 2026,Blackburn,Leicester,1X2: Draw,Draw (X),Tactical Parity Lock,3.72,0,0-1,-1.0,16.52,3.0
+02 May 2026,Ipswich,QPR,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.54,1,3-0,0.54,17.06,2.460000000000001
+02 May 2026,Ipswich,QPR,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,3-0,-1.0,16.06,3.460000000000001
+02 May 2026,Portsmouth,Birmingham,1X2: Draw,Draw (X),Tactical Parity Lock,3.64,1,1-1,2.64,18.7,0.8200000000000003
+02 May 2026,Swansea,Charlton,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.86,1,3-1,0.8600000000000001,19.56,0.0
+02 May 2026,Watford,Coventry,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.76,1,0-4,0.76,20.32,0.0
+02 May 2026,Watford,Coventry,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-4,-1.0,19.32,1.0
+02 May 2026,Wrexham,Middlesbrough,1X2: Draw,Draw (X),Tactical Parity Lock,3.8,1,2-2,2.8,22.12,0.0
+12 May 2026,Millwall,Hull,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,1.94,0,0-2,-1.0,21.12,1.0
+12 May 2026,Millwall,Hull,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.86,0,0-2,-1.0,20.12,2.0
+08 Aug 2026,Middlesbrough,Wrexham,1X2: Draw,Draw (X),Tactical Parity Lock,3.9,0,1-0,-1.0,19.12,3.0
+09 Aug 2026,Derby,Lincoln,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.91,0,1-2,-1.0,18.12,4.0
+15 Aug 2026,Wolves,Blackburn,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.93,1,2-2,0.9299999999999999,19.05,3.0700000000000003
+15 Aug 2026,Wolves,Blackburn,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,2-2,1.2999999999999998,20.35,1.7699999999999996
+16 Aug 2026,Middlesbrough,Lincoln,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.53,1,2-1,0.53,20.880000000000003,1.2399999999999984
+16 Aug 2026,Norwich,West Brom,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.91,0,1-2,-1.0,19.880000000000003,2.2399999999999984
+16 Aug 2026,Watford,Southampton,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.78,1,2-1,0.78,20.660000000000004,1.4599999999999973
+16 Aug 2026,Watford,Southampton,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,2-1,1.2999999999999998,21.960000000000004,0.1599999999999966
+23 Aug 2026,Preston,Wolves,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),2.08,1,1-3,1.08,23.040000000000006,0.0
+23 Aug 2026,Preston,Wolves,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,1-3,1.2999999999999998,24.340000000000007,0.0
+23 Aug 2026,Southampton,Stoke,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.72,1,3-1,0.72,25.060000000000006,0.0
+23 Aug 2026,Southampton,Stoke,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.56,1,3-1,0.56,25.620000000000005,0.0
+23 Aug 2026,Southampton,Stoke,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,3-1,1.2999999999999998,26.920000000000005,0.0
+23 Aug 2026,Wrexham,Watford,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.82,0,1-1,-1.0,25.920000000000005,1.0
+26 Aug 2026,Southampton,West Ham,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.66,1,1-4,0.6599999999999999,26.580000000000005,0.33999999999999986
+26 Aug 2026,Southampton,West Ham,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,1-4,1.2999999999999998,27.880000000000006,0.0
+29 Aug 2026,Middlesbrough,West Brom,1X2: Draw,Draw (X),Tactical Parity Lock,3.89,0,3-1,-1.0,26.880000000000006,1.0
+29 Aug 2026,Wolves,Stoke,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.89,1,4-1,0.8899999999999999,27.770000000000007,0.10999999999999943
+29 Aug 2026,Wolves,Stoke,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.62,1,4-1,0.6200000000000001,28.390000000000008,0.0
+29 Aug 2026,Wolves,Stoke,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,4-1,1.2999999999999998,29.69000000000001,0.0
+02 Sep 2026,Sheffield Utd,Bolton,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.66,1,3-2,0.6599999999999999,30.35000000000001,0.0
+02 Sep 2026,Swansea,Watford,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.88,1,2-0,0.8799999999999999,31.230000000000008,0.0
+02 Sep 2026,West Ham,Wolves,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.69,1,4-2,0.69,31.92000000000001,0.0
+02 Sep 2026,West Ham,Wolves,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,4-2,1.2999999999999998,33.220000000000006,0.0
+03 Sep 2026,QPR,Cardiff,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.53,1,2-1,0.53,33.75000000000001,0.0
+03 Sep 2026,QPR,Cardiff,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,2-1,1.2999999999999998,35.050000000000004,0.0
+06 Sep 2026,Birmingham,Wolves,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.96,1,2-2,0.96,36.010000000000005,0.0
+06 Sep 2026,Birmingham,Wolves,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,2-2,1.2999999999999998,37.31,0.0
+06 Sep 2026,Burnley,Bristol City,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.91,1,1-2,0.9099999999999999,38.22,0.0
+06 Sep 2026,Burnley,Bristol City,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.91,0,1-2,-1.0,37.22,1.0
+06 Sep 2026,Burnley,Bristol City,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,1-2,1.2999999999999998,38.519999999999996,0.0
+06 Sep 2026,Millwall,Bolton,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.91,1,4-0,0.9099999999999999,39.42999999999999,0.0
+06 Sep 2026,Sheffield Utd,Norwich,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,2.72,1,1-3,1.7200000000000002,41.14999999999999,0.0
+06 Sep 2026,West Brom,Watford,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.75,1,1-0,0.75,41.89999999999999,0.0
+06 Sep 2026,West Ham,Derby,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,1.83,0,3-0,-1.0,40.89999999999999,1.0
+06 Sep 2026,West Ham,Derby,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.61,1,3-0,0.6100000000000001,41.50999999999999,0.39000000000000057
+06 Sep 2026,West Ham,Derby,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,3-0,-1.0,40.50999999999999,1.3900000000000006
+09 Sep 2026,Bolton,West Ham,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.63,1,2-3,0.6299999999999999,41.13999999999999,0.759999999999998
+09 Sep 2026,Bolton,West Ham,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,2-3,1.2999999999999998,42.43999999999999,0.0
+09 Sep 2026,Cardiff,Stoke,1X2: Draw,Draw (X),Tactical Parity Lock,3.6,1,1-1,2.6,45.03999999999999,0.0
+09 Sep 2026,Southampton,Swansea,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.79,1,3-1,0.79,45.82999999999999,0.0
+09 Sep 2026,Wrexham,Burnley,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,1.83,1,1-1,0.8300000000000001,46.65999999999999,0.0
+12 Sep 2026,West Ham,Wrexham,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.69,1,6-0,0.69,47.34999999999999,0.0
+12 Sep 2026,West Ham,Wrexham,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,6-0,-1.0,46.34999999999999,1.0
+13 Sep 2026,Middlesbrough,Norwich,1X2: Draw,Draw (X),Tactical Parity Lock,4.0,0,4-3,-1.0,45.34999999999999,2.0
+13 Sep 2026,Sheffield Utd,Wolves,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.89,0,0-1,-1.0,44.34999999999999,3.0
+13 Sep 2026,Sheffield Utd,Wolves,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-1,-1.0,43.34999999999999,4.0
+13 Sep 2026,Southampton,Bristol City,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.62,1,4-1,0.6200000000000001,43.969999999999985,3.3800000000000026
+13 Sep 2026,Southampton,Bristol City,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.7,1,4-1,0.7,44.66999999999999,2.6799999999999997
+13 Sep 2026,Southampton,Bristol City,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,4-1,1.2999999999999998,45.969999999999985,1.3800000000000026
+13 Sep 2026,Swansea,Burnley,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,2.14,1,3-1,1.1400000000000001,47.109999999999985,0.240000000000002
+16 Sep 2026,Middlesbrough,Millwall,1X2: Draw,Draw (X),Tactical Parity Lock,5.0,1,2-2,4.0,51.109999999999985,0.0
+19 Sep 2026,Bristol City,Watford,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.78,1,1-0,0.78,51.889999999999986,0.0
+19 Sep 2026,Stoke,Sheffield Utd,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,2.38,1,2-1,1.38,53.26999999999999,0.0
+20 Sep 2026,Birmingham,Middlesbrough,1X2: Draw,Draw (X),Tactical Parity Lock,3.6,1,2-2,2.6,55.86999999999999,0.0
+20 Sep 2026,Burnley,Derby,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.87,0,1-1,-1.0,54.86999999999999,1.0
+20 Sep 2026,Burnley,Derby,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.76,0,1-1,-1.0,53.86999999999999,2.0
+20 Sep 2026,Burnley,Derby,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,1-1,-1.0,52.86999999999999,3.0
+20 Sep 2026,Norwich,Bolton,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.51,1,3-4,0.51,53.37999999999999,2.490000000000002
+20 Sep 2026,Norwich,Bolton,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,3-4,1.2999999999999998,54.679999999999986,1.1900000000000048
+20 Sep 2026,QPR,Preston,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.68,0,2-2,-1.0,53.679999999999986,2.190000000000005
+20 Sep 2026,Wolves,West Brom,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),2.08,0,1-0,-1.0,52.679999999999986,3.190000000000005
+20 Sep 2026,Wolves,West Brom,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.81,1,1-0,0.81,53.48999999999999,2.3800000000000026
+20 Sep 2026,Wolves,West Brom,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,1-0,-1.0,52.48999999999999,3.3800000000000026
+20 Sep 2026,Wrexham,Southampton,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.78,1,2-1,0.78,53.26999999999999,2.6000000000000014
+20 Sep 2026,Wrexham,Southampton,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,2-1,1.2999999999999998,54.569999999999986,1.3000000000000043
+10 Oct 2026,West Ham,QPR,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.56,0,1-1,-1.0,53.569999999999986,2.3000000000000043
+10 Oct 2026,West Ham,QPR,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,1-1,-1.0,52.569999999999986,3.3000000000000043
+11 Oct 2026,Middlesbrough,Wolves,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.68,0,1-0,-1.0,51.569999999999986,4.300000000000004
+11 Oct 2026,Middlesbrough,Wolves,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,1-0,-1.0,50.569999999999986,5.300000000000004
+11 Oct 2026,Southampton,Portsmouth,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.67,0,1-0,-1.0,49.569999999999986,6.300000000000004
+11 Oct 2026,Southampton,Portsmouth,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,1-0,-1.0,48.569999999999986,7.300000000000004
+14 Oct 2026,Burnley,Charlton,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.56,0,2-2,-1.0,47.569999999999986,8.300000000000004
+14 Oct 2026,Cardiff,Watford,1X2: Draw,Draw (X),Tactical Parity Lock,4.18,0,5-1,-1.0,46.569999999999986,9.300000000000004
+14 Oct 2026,Stoke,Middlesbrough,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,4.1,1,2-3,3.0999999999999996,49.66999999999999,6.200000000000003
+14 Oct 2026,Wolves,Bolton,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.7,1,1-3,0.7,50.36999999999999,5.5
+14 Oct 2026,Wolves,Bolton,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,1-3,1.2999999999999998,51.66999999999999,4.200000000000003
+14 Oct 2026,Wrexham,West Brom,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,2.28,1,1-2,1.2799999999999998,52.94999999999999,2.9200000000000017
+15 Oct 2026,Lincoln,West Ham,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.95,1,0-6,0.95,53.89999999999999,1.9699999999999989
+15 Oct 2026,Lincoln,West Ham,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-6,-1.0,52.89999999999999,2.969999999999999
+15 Oct 2026,Norwich,Southampton,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.62,0,0-1,-1.0,51.89999999999999,3.969999999999999
+15 Oct 2026,Norwich,Southampton,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-1,-1.0,50.89999999999999,4.969999999999999
+17 Oct 2026,Middlesbrough,Cardiff,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.38,1,2-2,0.3799999999999999,51.279999999999994,4.589999999999996
+17 Oct 2026,Middlesbrough,Cardiff,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,2-2,1.2999999999999998,52.57999999999999,3.289999999999999
+17 Oct 2026,Millwall,Lincoln,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.68,0,2-2,-1.0,51.57999999999999,4.289999999999999
+18 Oct 2026,Birmingham,QPR,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.91,1,3-0,0.9099999999999999,52.48999999999999,3.3800000000000026
+18 Oct 2026,Norwich,Portsmouth,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.78,0,0-1,-1.0,51.48999999999999,4.380000000000003
+18 Oct 2026,Norwich,Portsmouth,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-1,-1.0,50.48999999999999,5.380000000000003
+18 Oct 2026,Southampton,Bolton,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.52,0,0-0,-1.0,49.48999999999999,6.380000000000003
+18 Oct 2026,Southampton,Bolton,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-0,-1.0,48.48999999999999,7.380000000000003
+18 Oct 2026,Swansea,West Ham,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.78,0,0-1,-1.0,47.48999999999999,8.380000000000003
+18 Oct 2026,Swansea,West Ham,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-1,-1.0,46.48999999999999,9.380000000000003
+18 Oct 2026,Wrexham,Preston,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.95,1,4-1,0.95,47.43999999999999,8.43
+18 Oct 2026,Wrexham,Preston,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.51,1,4-1,0.51,47.94999999999999,7.920000000000002
+18 Oct 2026,Wrexham,Preston,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,4-1,1.2999999999999998,49.249999999999986,6.6200000000000045
+21 Oct 2026,Wolves,Portsmouth,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.88,0,1-1,-1.0,48.249999999999986,7.6200000000000045
+21 Oct 2026,Wolves,Portsmouth,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.59,0,1-1,-1.0,47.249999999999986,8.620000000000005
+21 Oct 2026,Wolves,Portsmouth,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,1-1,-1.0,46.249999999999986,9.620000000000005
+24 Oct 2026,Bolton,Middlesbrough,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.45,1,1-5,0.44999999999999996,46.69999999999999,9.170000000000002
+24 Oct 2026,Bolton,Middlesbrough,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,1-5,1.2999999999999998,47.999999999999986,7.8700000000000045
+24 Oct 2026,Portsmouth,Millwall,BTTS: Yes,BTTS: YES,High-Odds Neural Alpha,2.56,1,2-1,1.56,49.55999999999999,6.310000000000002
+24 Oct 2026,Sheffield Utd,Derby,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.71,0,1-1,-1.0,48.55999999999999,7.310000000000002
+25 Oct 2026,Lincoln,Burnley,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.97,1,4-1,0.97,49.52999999999999,6.340000000000003
+25 Oct 2026,Lincoln,Burnley,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,4-1,1.2999999999999998,50.829999999999984,5.040000000000006
+25 Oct 2026,West Ham,Southampton,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.53,1,2-3,0.53,51.359999999999985,4.510000000000005
+25 Oct 2026,West Ham,Southampton,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,2-3,1.2999999999999998,52.65999999999998,3.210000000000008
+31 Oct 2026,Norwich,Watford,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.62,1,3-2,0.6200000000000001,53.27999999999998,2.5900000000000105
+31 Oct 2026,Norwich,Watford,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.63,1,3-2,0.6299999999999999,53.90999999999998,1.960000000000008
+31 Oct 2026,Norwich,Watford,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,3-2,1.2999999999999998,55.20999999999998,0.6600000000000108
+31 Oct 2026,Stoke,Preston,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.62,1,2-0,0.6200000000000001,55.82999999999998,0.04000000000001336
+01 Nov 2026,Burnley,Portsmouth,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.95,0,0-0,-1.0,54.82999999999998,1.0400000000000134
+01 Nov 2026,Burnley,Portsmouth,1X2: Home Win,Home Win (1),Class Dominance Favorite,2.01,0,0-0,-1.0,53.82999999999998,2.0400000000000134
+01 Nov 2026,Burnley,Portsmouth,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-0,-1.0,52.82999999999998,3.0400000000000134
+01 Nov 2026,Middlesbrough,Charlton,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.39,1,3-0,0.3899999999999999,53.21999999999998,2.650000000000013
+01 Nov 2026,Middlesbrough,Charlton,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,3-0,-1.0,52.21999999999998,3.650000000000013
+01 Nov 2026,Millwall,Derby,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.56,1,4-1,0.56,52.77999999999998,3.0900000000000105
+01 Nov 2026,Southampton,QPR,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.64,1,4-1,0.6399999999999999,53.41999999999998,2.45000000000001
+01 Nov 2026,Southampton,QPR,1X2: Home Win,Home Win (1),Class Dominance Favorite,2.0,1,4-1,1.0,54.41999999999998,1.45000000000001
+01 Nov 2026,Southampton,QPR,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,1,4-1,1.2999999999999998,55.71999999999998,0.1500000000000128
+01 Nov 2026,West Ham,West Brom,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.84,0,1-3,-1.0,54.71999999999998,1.1500000000000128
+01 Nov 2026,Wolves,Cardiff,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.46,1,3-0,0.45999999999999996,55.17999999999998,0.6900000000000119
+01 Nov 2026,Wolves,Cardiff,1X2: Home Win,Home Win (1),Class Dominance Favorite,1.55,1,3-0,0.55,55.729999999999976,0.14000000000001478
+01 Nov 2026,Wolves,Cardiff,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,3-0,-1.0,54.729999999999976,1.1400000000000148
+04 Nov 2026,Derby,Norwich,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.71,1,0-4,0.71,55.439999999999976,0.4300000000000139
+04 Nov 2026,Derby,Norwich,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,0-4,-1.0,54.439999999999976,1.430000000000014
+04 Nov 2026,QPR,Burnley,Totals: Over 2.5,Over 2.5 Goals,Generative Goals Expansion (>=2.95),1.86,0,1-1,-1.0,53.439999999999976,2.430000000000014
+04 Nov 2026,QPR,Burnley,Same-Game Combo,BTTS Yes + Over 2.5,Correlated High-Tempo Combo,2.3,0,1-1,-1.0,52.439999999999976,3.430000000000014

@@ -1,0 +1,225 @@
+{
+  "serie_a": {
+    "league": "Italy Serie A",
+    "champion": {
+      "panel": "K4_Core",
+      "models": [
+        "Dixon-Coles MLE",
+        "XGBoost",
+        "ExtraTrees",
+        "ElasticNet"
+      ],
+      "tier": "Opt C",
+      "scope": "Totals Only",
+      "val_900_metrics": {
+        "bets": 271,
+        "wins": 121,
+        "strike_rate": 44.65,
+        "staked": 271.0,
+        "net_profit": -5.95,
+        "roi": -2.2,
+        "max_drawdown": 30.25,
+        "avg_odds": 2.21
+      },
+      "test_300_metrics": {
+        "bets": 129,
+        "wins": 62,
+        "strike_rate": 48.06,
+        "staked": 129.0,
+        "net_profit": 13.42,
+        "roi": 10.4,
+        "max_drawdown": 10.99,
+        "avg_odds": 2.3
+      }
+    },
+    "calibration_val_900": {
+      "Double Chance 1X": {
+        "n": 877,
+        "brier_mod": 0.1826,
+        "brier_mkt": 0.1764,
+        "brier_diff_bps": 62.6,
+        "ll_mod": 0.5456,
+        "ll_mkt": 0.5294,
+        "beats": false
+      },
+      "Double Chance X2": {
+        "n": 877,
+        "brier_mod": 0.2107,
+        "brier_mkt": 0.2036,
+        "brier_diff_bps": 71.0,
+        "ll_mod": 0.6085,
+        "ll_mkt": 0.5922,
+        "beats": false
+      },
+      "Totals Over 2.5": {
+        "n": 787,
+        "brier_mod": 0.2452,
+        "brier_mkt": 0.241,
+        "brier_diff_bps": 42.7,
+        "ll_mod": 0.6836,
+        "ll_mkt": 0.675,
+        "beats": false
+      },
+      "BTTS Yes": {
+        "n": 760,
+        "brier_mod": 0.2507,
+        "brier_mkt": 0.2505,
+        "brier_diff_bps": 1.5,
+        "ll_mod": 0.6945,
+        "ll_mkt": 0.6942,
+        "beats": false
+      }
+    },
+    "calibration_test_300": {
+      "Double Chance 1X": {
+        "n": 295,
+        "brier_mod": 0.2028,
+        "brier_mkt": 0.1944,
+        "brier_diff_bps": 83.1,
+        "ll_mod": 0.5911,
+        "ll_mkt": 0.5715,
+        "beats": false
+      },
+      "Double Chance X2": {
+        "n": 295,
+        "brier_mod": 0.2046,
+        "brier_mkt": 0.1959,
+        "brier_diff_bps": 87.5,
+        "ll_mod": 0.5945,
+        "ll_mkt": 0.5747,
+        "beats": false
+      },
+      "Totals Over 2.5": {
+        "n": 279,
+        "brier_mod": 0.2516,
+        "brier_mkt": 0.2514,
+        "brier_diff_bps": 1.9,
+        "ll_mod": 0.6965,
+        "ll_mkt": 0.6963,
+        "beats": false
+      },
+      "BTTS Yes": {
+        "n": 278,
+        "brier_mod": 0.2489,
+        "brier_mkt": 0.2444,
+        "brier_diff_bps": 45.2,
+        "ll_mod": 0.6909,
+        "ll_mkt": 0.682,
+        "beats": false
+      }
+    },
+    "elapsed_sec": 104.1
+  },
+  "serie_b": {
+    "league": "Italy Serie B",
+    "champion": {
+      "panel": "K5_MLP",
+      "models": [
+        "Dixon-Coles MLE",
+        "XGBoost",
+        "ExtraTrees",
+        "ElasticNet",
+        "MLP"
+      ],
+      "tier": "Opt A",
+      "scope": "Totals+BTTS",
+      "val_900_metrics": {
+        "bets": 244,
+        "wins": 121,
+        "strike_rate": 49.59,
+        "staked": 244.0,
+        "net_profit": 32.59,
+        "roi": 13.36,
+        "max_drawdown": 11.23,
+        "avg_odds": 2.31
+      },
+      "test_300_metrics": {
+        "bets": 61,
+        "wins": 24,
+        "strike_rate": 39.34,
+        "staked": 61.0,
+        "net_profit": -8.94,
+        "roi": -14.66,
+        "max_drawdown": 17.21,
+        "avg_odds": 2.22
+      }
+    },
+    "calibration_val_900": {
+      "Double Chance 1X": {
+        "n": 893,
+        "brier_mod": 0.1954,
+        "brier_mkt": 0.1869,
+        "brier_diff_bps": 85.2,
+        "ll_mod": 0.5789,
+        "ll_mkt": 0.559,
+        "beats": false
+      },
+      "Double Chance X2": {
+        "n": 893,
+        "brier_mod": 0.2328,
+        "brier_mkt": 0.2236,
+        "brier_diff_bps": 92.7,
+        "ll_mod": 0.6579,
+        "ll_mkt": 0.6381,
+        "beats": false
+      },
+      "Totals Over 2.5": {
+        "n": 794,
+        "brier_mod": 0.2497,
+        "brier_mkt": 0.2505,
+        "brier_diff_bps": -7.7,
+        "ll_mod": 0.6926,
+        "ll_mkt": 0.6946,
+        "beats": true
+      },
+      "BTTS Yes": {
+        "n": 777,
+        "brier_mod": 0.2495,
+        "brier_mkt": 0.254,
+        "brier_diff_bps": -44.3,
+        "ll_mod": 0.6922,
+        "ll_mkt": 0.7012,
+        "beats": true
+      }
+    },
+    "calibration_test_300": {
+      "Double Chance 1X": {
+        "n": 300,
+        "brier_mod": 0.1851,
+        "brier_mkt": 0.1814,
+        "brier_diff_bps": 36.6,
+        "ll_mod": 0.555,
+        "ll_mkt": 0.5447,
+        "beats": false
+      },
+      "Double Chance X2": {
+        "n": 300,
+        "brier_mod": 0.2299,
+        "brier_mkt": 0.2217,
+        "brier_diff_bps": 81.7,
+        "ll_mod": 0.6511,
+        "ll_mkt": 0.6345,
+        "beats": false
+      },
+      "Totals Over 2.5": {
+        "n": 293,
+        "brier_mod": 0.2511,
+        "brier_mkt": 0.2485,
+        "brier_diff_bps": 26.3,
+        "ll_mod": 0.6955,
+        "ll_mkt": 0.6903,
+        "beats": false
+      },
+      "BTTS Yes": {
+        "n": 289,
+        "brier_mod": 0.2479,
+        "brier_mkt": 0.2478,
+        "brier_diff_bps": 1.6,
+        "ll_mod": 0.6889,
+        "ll_mkt": 0.6886,
+        "beats": false
+      }
+    },
+    "elapsed_sec": 87.6
+  }
+}

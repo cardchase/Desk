@@ -1,0 +1,24 @@
+{
+  "totals_display": {
+    "rho": 0.04,
+    "w_struct": 0.85,
+    "val900_brier": 0.22653,
+    "val900_mkt_brier": 0.22713,
+    "delta_bps": -6.1
+  },
+  "btts_display": {
+    "rho": -0.16,
+    "w_struct": 0.7,
+    "val900_brier": 0.23858,
+    "val900_mkt_brier": 0.23931,
+    "delta_bps": -7.4
+  },
+  "map_params": {
+    "fav_thr": 0.54,
+    "gap_thr": 0.12,
+    "ws_guard": 5.5,
+    "val900_exact": 67,
+    "val900_opp_flips": 57,
+    "val900_dc_contra": 0
+  }
+}

@@ -1,0 +1,46 @@
+League,Date,Match,Market,Side,Pick,Tier,Odds,Model_Prob,EV_Ratio,Stake_Units,Result,PnL
+UEFA Conference League,2026-07-10,Petrovac vs Zalgiris,Totals,Over 2.5,Over 2.5 @ 2.24 [Unified | Mod 49% vs Mkt 42% | +9% EV],Unified Single-Brain,2.24,0.4884,1.0941,1.0,WON,1.24
+UEFA Conference League,2026-07-17,Pyunik Yerevan vs Marsaxlokk,Totals,Under 2.5,Under 2.5 @ 2.38 [Unified | Mod 49% vs Mkt 40% | +16% EV],Unified Single-Brain,2.38,0.4875,1.1602,1.0,WON,1.38
+UEFA Conference League,2026-07-17,Levadia vs Caernarfon,Totals,Under 2.5,Under 2.5 @ 2.50 [Unified | Mod 46% vs Mkt 36% | +15% EV],Unified Single-Brain,2.5,0.4608,1.1519,1.0,LOST,-1.0
+UEFA Conference League,2026-07-17,RFS vs Glentoran,Totals,Under 2.5,Under 2.5 @ 2.50 [Unified | Mod 49% vs Mkt 37% | +22% EV],Unified Single-Brain,2.5,0.489,1.2225,1.0,WON,1.5
+UEFA Conference League,2026-07-17,FC Santa Coloma vs Penybont,Totals,Over 2.5,Over 2.5 @ 2.30 [Unified | Mod 47% vs Mkt 40% | +8% EV],Unified Single-Brain,2.3,0.4717,1.0849,1.0,WON,1.3
+UEFA Conference League,2026-07-17,Milsami vs Velez Mostar,Totals,Over 2.5,Over 2.5 @ 2.63 [Unified | Mod 47% vs Mkt 36% | +24% EV],Unified Single-Brain,2.63,0.4712,1.2393,1.0,LOST,-1.0
+UEFA Conference League,2026-07-17,Zalgiris vs Petrovac,Totals,Under 2.5,Under 2.5 @ 2.16 [Unified | Mod 51% vs Mkt 44% | +11% EV],Unified Single-Brain,2.16,0.5118,1.1054,1.0,LOST,-1.0
+UEFA Conference League,2026-07-17,Mornar Bar vs Atletic Escaldes,Totals,Over 2.5,Over 2.5 @ 2.24 [Unified | Mod 49% vs Mkt 43% | +10% EV],Unified Single-Brain,2.24,0.489,1.0953,1.0,WON,1.24
+UEFA Conference League,2026-07-23,Neftci Baku vs Din. Minsk,Totals,Over 2.5,Over 2.5 @ 2.44 [Unified | Mod 48% vs Mkt 39% | +17% EV],Unified Single-Brain,2.44,0.4789,1.1686,1.0,WON,1.44
+UEFA Conference League,2026-07-23,Zeleznicar Pancevo vs Braga,Totals,Under 2.5,Under 2.5 @ 2.50 [Unified | Mod 48% vs Mkt 36% | +19% EV],Unified Single-Brain,2.5,0.4753,1.1882,1.0,WON,1.5
+UEFA Conference League,2026-07-24,Debrecen vs Pyunik Yerevan,Totals,Over 2.5,Over 2.5 @ 2.24 [Unified | Mod 49% vs Mkt 42% | +9% EV],Unified Single-Brain,2.24,0.4858,1.0883,1.0,LOST,-1.0
+UEFA Conference League,2026-07-24,Dila Gori vs Apollon,Totals,Over 2.5,Over 2.5 @ 2.34 [Unified | Mod 46% vs Mkt 41% | +9% EV],Unified Single-Brain,2.34,0.4649,1.0879,1.0,WON,1.34
+UEFA Conference League,2026-07-24,HJK vs Coleraine,Totals,Under 2.5,Under 2.5 @ 2.30 [Unified | Mod 48% vs Mkt 40% | +10% EV],Unified Single-Brain,2.3,0.4767,1.0964,1.0,LOST,-1.0
+UEFA Conference League,2026-07-24,Dinamo Tbilisi vs Zalgiris,Totals,Over 2.5,Over 2.5 @ 2.30 [Unified | Mod 49% vs Mkt 40% | +13% EV],Unified Single-Brain,2.3,0.4915,1.1305,1.0,WON,1.3
+UEFA Conference League,2026-07-24,FC Santa Coloma vs SK Rapid,Totals,Under 2.5,Under 2.5 @ 2.35 [Unified | Mod 47% vs Mkt 39% | +12% EV],Unified Single-Brain,2.35,0.4747,1.1154,1.0,LOST,-1.0
+UEFA Conference League,2026-07-24,Vaduz vs Atletic Escaldes,Totals,Under 2.5,Under 2.5 @ 2.37 [Unified | Mod 46% vs Mkt 41% | +9% EV],Unified Single-Brain,2.37,0.4605,1.0914,1.0,LOST,-1.0
+UEFA Conference League,2026-07-24,LNZ Cherkasy vs Gent,Totals,Over 2.5,Over 2.5 @ 2.34 [Unified | Mod 49% vs Mkt 41% | +16% EV],Unified Single-Brain,2.34,0.4936,1.1551,1.0,LOST,-1.0
+UEFA Conference League,2026-07-24,Motherwell vs HB Torshavn,Totals,Under 2.5,Under 2.5 @ 2.47 [Unified | Mod 47% vs Mkt 39% | +17% EV],Unified Single-Brain,2.47,0.4748,1.1727,1.0,WON,1.47
+UEFA Conference League,2026-07-24,Shelbourne vs Kalju,Totals,Over 2.5,Over 2.5 @ 2.24 [Unified | Mod 50% vs Mkt 42% | +12% EV],Unified Single-Brain,2.24,0.5018,1.124,1.0,WON,1.24
+UEFA Conference League,2026-07-30,FC Copenhagen vs Polissya Zhytomyr,Totals,Under 2.5,Under 2.5 @ 2.38 [Unified | Mod 46% vs Mkt 40% | +10% EV],Unified Single-Brain,2.38,0.4603,1.0956,1.0,LOST,-1.0
+UEFA Conference League,2026-07-31,Auda vs FCSB,Totals,Under 2.5,Under 2.5 @ 2.32 [Unified | Mod 47% vs Mkt 41% | +9% EV],Unified Single-Brain,2.32,0.4701,1.0907,1.0,LOST,-1.0
+UEFA Conference League,2026-07-31,Velez Mostar vs Dun. Streda,Totals,Over 2.5,Over 2.5 @ 2.34 [Unified | Mod 47% vs Mkt 40% | +11% EV],Unified Single-Brain,2.34,0.4733,1.1076,1.0,WON,1.34
+UEFA Conference League,2026-07-31,Panathinaikos vs Paks,Totals,Under 2.5,Under 2.5 @ 2.63 [Unified | Mod 46% vs Mkt 34% | +21% EV],Unified Single-Brain,2.63,0.4601,1.21,1.0,LOST,-1.0
+UEFA Conference League,2026-08-07,Jablonec vs RFS,Totals,Over 2.5,Over 2.5 @ 2.30 [Unified | Mod 50% vs Mkt 40% | +14% EV],Unified Single-Brain,2.3,0.4954,1.1394,1.0,LOST,-1.0
+UEFA Conference League,2026-08-14,St. Gallen vs Sheriff Tiraspol,Totals,Under 2.5,Under 2.5 @ 2.63 [Unified | Mod 49% vs Mkt 35% | +28% EV],Unified Single-Brain,2.63,0.4859,1.278,1.0,LOST,-1.0
+UEFA Conference League,2026-08-14,Hajduk Split vs Zalgiris,Totals,Under 2.5,Under 2.5 @ 2.52 [Unified | Mod 47% vs Mkt 38% | +19% EV],Unified Single-Brain,2.52,0.4736,1.1936,1.0,LOST,-1.0
+UEFA Conference League,2026-08-21,Tromso vs Brighton,Totals,Under 2.5,Under 2.5 @ 2.28 [Unified | Mod 49% vs Mkt 42% | +11% EV],Unified Single-Brain,2.28,0.4876,1.1117,1.0,WON,1.28
+UEFA Conference League,2026-08-21,Dinamo City vs Pafos,Totals,Over 2.5,Over 2.5 @ 2.34 [Unified | Mod 48% vs Mkt 40% | +13% EV],Unified Single-Brain,2.34,0.4821,1.128,1.0,LOST,-1.0
+UEFA Conference League,2026-08-21,Getafe vs Partizan,Totals,Over 2.5,Over 2.5 @ 2.24 [Unified | Mod 51% vs Mkt 43% | +14% EV],Unified Single-Brain,2.24,0.5085,1.139,1.0,WON,1.24
+UEFA Conference League,2026-08-21,Shamrock Rovers vs KuPS,Totals,Over 2.5,Over 2.5 @ 2.34 [Unified | Mod 49% vs Mkt 42% | +14% EV],Unified Single-Brain,2.34,0.4881,1.1423,1.0,LOST,-1.0
+UEFA Conference League,2026-08-27,SK Rapid vs Hearts,Totals,Under 2.5,Under 2.5 @ 2.39 [Unified | Mod 50% vs Mkt 39% | +20% EV],Unified Single-Brain,2.39,0.5008,1.1969,1.0,LOST,-1.0
+UEFA Conference League,2026-08-28,Monaco vs Gornik Zabrze,Totals,Under 2.5,Under 2.5 @ 2.50 [Unified | Mod 50% vs Mkt 36% | +25% EV],Unified Single-Brain,2.5,0.4989,1.2472,1.0,LOST,-1.0
+UEFA Conference League,2026-08-28,Brann vs PAOK,Totals,Under 2.5,Under 2.5 @ 2.30 [Unified | Mod 49% vs Mkt 42% | +13% EV],Unified Single-Brain,2.3,0.4926,1.133,1.0,LOST,-1.0
+UEFA Conference League,2026-08-28,Pafos vs Dinamo City,Totals,Under 2.5,Under 2.5 @ 2.35 [Unified | Mod 47% vs Mkt 39% | +10% EV],Unified Single-Brain,2.35,0.467,1.0973,1.0,LOST,-1.0
+UEFA Conference League,2026-08-28,Partizan vs Getafe,Totals,Over 2.5,Over 2.5 @ 2.14 [Unified | Mod 51% vs Mkt 46% | +9% EV],Unified Single-Brain,2.14,0.5082,1.0875,1.0,WON,1.14
+UEFA Conference League,2026-10-16,CSKA Sofia vs Monaco,Totals,Under 2.5,Under 2.5 @ 2.40 [Unified | Mod 47% vs Mkt 38% | +12% EV],Unified Single-Brain,2.4,0.4654,1.1169,1.0,LOST,-1.0
+UEFA Conference League,2026-10-16,Panathinaikos vs Borac Banja Luka,Totals,Under 2.5,Under 2.5 @ 2.50 [Unified | Mod 47% vs Mkt 36% | +17% EV],Unified Single-Brain,2.5,0.4683,1.1708,1.0,LOST,-1.0
+UEFA Conference League,2026-10-16,Univ. Craiova vs Getafe,Totals,Over 2.5,Over 2.5 @ 2.50 [Unified | Mod 46% vs Mkt 36% | +16% EV],Unified Single-Brain,2.5,0.4624,1.1561,1.0,LOST,-1.0
+UEFA Conference League,2026-10-16,Hearts vs Nordsjaelland,Totals,Under 2.5,Under 2.5 @ 2.61 [Unified | Mod 46% vs Mkt 36% | +21% EV],Unified Single-Brain,2.61,0.464,1.211,1.0,WON,1.61
+UEFA Conference League,2026-10-23,Getafe vs Lugano,Totals,Over 2.5,Over 2.5 @ 2.44 [Unified | Mod 49% vs Mkt 38% | +19% EV],Unified Single-Brain,2.44,0.4891,1.1934,1.0,WON,1.44
+UEFA Conference League,2026-10-23,Ajax vs Atalanta,Totals,Under 2.5,Under 2.5 @ 2.75 [Unified | Mod 47% vs Mkt 34% | +28% EV],Unified Single-Brain,2.75,0.4658,1.281,1.0,WON,1.75
+UEFA Conference League,2026-10-23,Midtjylland vs St. Truiden,Totals,Under 2.5,Under 2.5 @ 2.55 [Unified | Mod 49% vs Mkt 37% | +25% EV],Unified Single-Brain,2.55,0.4904,1.2505,1.0,WON,1.55
+UEFA Conference League,2026-10-23,Monaco vs Freiburg,Totals,Under 2.5,Under 2.5 @ 2.34 [Unified | Mod 48% vs Mkt 40% | +13% EV],Unified Single-Brain,2.34,0.482,1.1278,1.0,LOST,-1.0
+UEFA Conference League,2026-11-06,Lincoln Red Imps vs Hajduk Split,Totals,Under 2.5,Under 2.5 @ 2.38 [Unified | Mod 47% vs Mkt 40% | +12% EV],Unified Single-Brain,2.38,0.472,1.1235,1.0,WON,1.38
+UEFA Conference League,2026-11-06,Lugano vs Kauno Zalgiris,Totals,Under 2.5,Under 2.5 @ 2.67 [Unified | Mod 47% vs Mkt 35% | +25% EV],Unified Single-Brain,2.67,0.4669,1.2467,1.0,LOST,-1.0

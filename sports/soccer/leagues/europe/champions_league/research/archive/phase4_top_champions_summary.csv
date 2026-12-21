@@ -1,0 +1,5 @@
+Section,Model,Architecture,Hidden_Dim,Layers_Blocks,Loss_Function,OptA_Bets,OptA_Wins,OptA_Losses,OptA_WinRate_%,OptA_Profit_u,OptA_ROI_%,OptA_MaxDD_u,OptB_Bets,OptB_Wins,OptB_Losses,OptB_WinRate_%,OptB_Profit_u,OptB_ROI_%,OptB_MaxDD_u
+1. TabNet Regressor,TabNet_d32_s5_g1.5,TabNet,32,5,MSE_Sparsemax,55,30,25,54.55,8.79,15.98,7.42,89,44,45,49.44,1.51,1.7,15.16
+2. FT-Transformer,FTTrans_tok16_h2_L2,FT-Transformer,16,2,Poisson_NLL,66,33,33,50.0,8.34,12.64,9.69,93,45,48,48.39,0.87,0.94,17.15
+3. Deep Tabular ResNet,ResNet_h128_b3_mse,Tabular_ResNet,128,3,mse,62,32,30,51.61,5.84,9.42,8.62,95,47,48,49.47,-2.43,-2.56,16.47
+4. Deep Tabular MLP,MLP_h128_L3,Tabular_MLP,128,3,Poisson_NLL,56,30,26,53.57,8.23,14.7,7.25,90,46,44,51.11,1.74,1.93,10.77

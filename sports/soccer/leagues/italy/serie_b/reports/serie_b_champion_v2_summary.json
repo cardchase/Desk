@@ -1,0 +1,91 @@
+{
+  "league": "Italy Serie B",
+  "version": "Champion v2 (Ground-Up 7-Step R&D)",
+  "totals_panel": {
+    "models": [
+      "XGB-Poisson",
+      "LGB-Poisson",
+      "CatBoost-Poisson",
+      "XGB-Binary",
+      "ExtraTrees"
+    ],
+    "features": "X79_FDUK_1X2",
+    "half_life_years": 3.5,
+    "tier": "Opt B (3+/5)",
+    "gates": [
+      "Fav-Flipped"
+    ]
+  },
+  "btts_panel": {
+    "models": [
+      "Calibrated-SVM",
+      "ExtraTrees",
+      "RandomForest",
+      "Ridge-Logit",
+      "ElasticNet"
+    ],
+    "features": "X69_FDUK",
+    "half_life_years": 2.0,
+    "tier": "Opt A (4+/5)"
+  },
+  "val_900": {
+    "bets": 301,
+    "wins": 164,
+    "strike_rate": 54.49,
+    "net_profit": 57.93,
+    "roi": 19.25,
+    "max_drawdown": 8.18
+  },
+  "test_300": {
+    "bets": 89,
+    "wins": 48,
+    "strike_rate": 53.93,
+    "net_profit": 12.73,
+    "roi": 14.3,
+    "max_drawdown": 13.56
+  },
+  "test_300_totals": {
+    "bets": 66,
+    "wins": 35,
+    "strike_rate": 53.03,
+    "net_profit": 9.03,
+    "roi": 13.68,
+    "max_drawdown": 8.56
+  },
+  "test_300_btts": {
+    "bets": 23,
+    "wins": 13,
+    "strike_rate": 56.52,
+    "staked": 23.0,
+    "net_profit": 3.7,
+    "roi": 16.09,
+    "max_drawdown": 7.0,
+    "avg_odds": 2.07
+  },
+  "combined_1200_oos": {
+    "bets": 390,
+    "net_profit": 70.66,
+    "roi": 18.12
+  },
+  "calibration_test_300": {
+    "Totals Over 2.5 (K5_Tot_X79_hl3.5)": {
+      "n": 293,
+      "brier_mod": 0.25002,
+      "brier_mkt": 0.24851,
+      "diff_bps": 15.0,
+      "ll_mod": 0.69324,
+      "ll_mkt": 0.69026,
+      "beats": false
+    },
+    "BTTS Yes/No (K5_BTTS_X69_hl2.0)": {
+      "n": 289,
+      "brier_mod": 0.24691,
+      "brier_mkt": 0.24775,
+      "diff_bps": -8.5,
+      "ll_mod": 0.68695,
+      "ll_mkt": 0.68859,
+      "beats": true
+    }
+  },
+  "dc_mls_contradictions": 0
+}

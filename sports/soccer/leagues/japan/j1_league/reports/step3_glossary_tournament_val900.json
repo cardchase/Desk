@@ -1,0 +1,1428 @@
+{
+  "totals": {
+    "Dixon-Coles-MLE": {
+      "brier": 0.24902,
+      "mkt_brier": 0.24341,
+      "bps": 56.1,
+      "ll": 0.69124,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 234,
+      "sr": 45.7,
+      "pnl": -13.97,
+      "roi": -5.97,
+      "dd": 23.98,
+      "folds": [
+        -9.52,
+        -6.76,
+        2.31
+      ],
+      "pos_folds": 1
+    },
+    "Biv-Poisson-Karlis": {
+      "brier": 0.24913,
+      "mkt_brier": 0.24341,
+      "bps": 57.2,
+      "ll": 0.69146,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 233,
+      "sr": 45.1,
+      "pnl": -17.34,
+      "roi": -7.44,
+      "dd": 26.4,
+      "folds": [
+        -7.52,
+        -9.61,
+        -0.21
+      ],
+      "pos_folds": 0
+    },
+    "Structural-DC-1X2": {
+      "brier": 0.24892,
+      "mkt_brier": 0.24341,
+      "bps": 55.0,
+      "ll": 0.69096,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 0.725,
+      "bets": 174,
+      "sr": 36.2,
+      "pnl": -38.04,
+      "roi": -21.86,
+      "dd": 41.91,
+      "folds": [
+        -14.73,
+        -3.63,
+        -19.68
+      ],
+      "pos_folds": 0
+    },
+    "Poisson-GLM": {
+      "brier": 0.24711,
+      "mkt_brier": 0.24341,
+      "bps": 36.9,
+      "ll": 0.68729,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 185,
+      "sr": 41.1,
+      "pnl": -25.15,
+      "roi": -13.59,
+      "dd": 34.97,
+      "folds": [
+        -3.25,
+        -8.95,
+        -12.95
+      ],
+      "pos_folds": 0
+    },
+    "Huber-Goals": {
+      "brier": 0.25289,
+      "mkt_brier": 0.24341,
+      "bps": 94.8,
+      "ll": 0.69953,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 301,
+      "sr": 46.2,
+      "pnl": -34.39,
+      "roi": -11.43,
+      "dd": 40.22,
+      "folds": [
+        -3.22,
+        -13.77,
+        -17.4
+      ],
+      "pos_folds": 0
+    },
+    "XGB-Poisson": {
+      "brier": 0.2449,
+      "mkt_brier": 0.24341,
+      "bps": 14.9,
+      "ll": 0.68283,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.05,
+      "bets": 236,
+      "sr": 47.5,
+      "pnl": -9.06,
+      "roi": -3.84,
+      "dd": 20.78,
+      "folds": [
+        0.31,
+        0.77,
+        -10.14
+      ],
+      "pos_folds": 2
+    },
+    "LGB-Poisson": {
+      "brier": 0.24427,
+      "mkt_brier": 0.24341,
+      "bps": 8.5,
+      "ll": 0.68138,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 243,
+      "sr": 51.4,
+      "pnl": 6.6,
+      "roi": 2.72,
+      "dd": 14.56,
+      "folds": [
+        -0.12,
+        11.65,
+        -4.93
+      ],
+      "pos_folds": 1
+    },
+    "CatBoost-Poisson": {
+      "brier": 0.24571,
+      "mkt_brier": 0.24341,
+      "bps": 23.0,
+      "ll": 0.68442,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.175,
+      "bets": 219,
+      "sr": 45.7,
+      "pnl": -16.16,
+      "roi": -7.38,
+      "dd": 25.57,
+      "folds": [
+        -7.34,
+        1.98,
+        -10.8
+      ],
+      "pos_folds": 1
+    },
+    "Ridge-Logit": {
+      "brier": 0.24634,
+      "mkt_brier": 0.24341,
+      "bps": 29.3,
+      "ll": 0.68581,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.35,
+      "bets": 255,
+      "sr": 45.5,
+      "pnl": -9.32,
+      "roi": -3.65,
+      "dd": 21.94,
+      "folds": [
+        -1.05,
+        4.62,
+        -12.89
+      ],
+      "pos_folds": 1
+    },
+    "Lasso-Logit": {
+      "brier": 0.2457,
+      "mkt_brier": 0.24341,
+      "bps": 22.8,
+      "ll": 0.68442,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 0.775,
+      "bets": 210,
+      "sr": 46.2,
+      "pnl": -12.27,
+      "roi": -5.84,
+      "dd": 29.97,
+      "folds": [
+        -5.71,
+        -3.82,
+        -2.74
+      ],
+      "pos_folds": 0
+    },
+    "ElasticNet-Logit": {
+      "brier": 0.24544,
+      "mkt_brier": 0.24341,
+      "bps": 20.2,
+      "ll": 0.68393,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 216,
+      "sr": 47.2,
+      "pnl": -4.34,
+      "roi": -2.01,
+      "dd": 28.22,
+      "folds": [
+        -5.75,
+        3.71,
+        -2.3
+      ],
+      "pos_folds": 1
+    },
+    "GAM-Spline-Logit": {
+      "brier": 0.24771,
+      "mkt_brier": 0.24341,
+      "bps": 43.0,
+      "ll": 0.68851,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 0.775,
+      "bets": 275,
+      "sr": 45.1,
+      "pnl": -13.76,
+      "roi": -5.0,
+      "dd": 27.02,
+      "folds": [
+        -6.08,
+        -0.03,
+        -7.65
+      ],
+      "pos_folds": 0
+    },
+    "RandomForest": {
+      "brier": 0.24682,
+      "mkt_brier": 0.24341,
+      "bps": 34.1,
+      "ll": 0.68682,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 256,
+      "sr": 47.3,
+      "pnl": -5.54,
+      "roi": -2.16,
+      "dd": 15.88,
+      "folds": [
+        -7.01,
+        8.29,
+        -6.82
+      ],
+      "pos_folds": 1
+    },
+    "ExtraTrees": {
+      "brier": 0.24796,
+      "mkt_brier": 0.24341,
+      "bps": 45.5,
+      "ll": 0.68903,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 0.7,
+      "bets": 251,
+      "sr": 44.2,
+      "pnl": -19.91,
+      "roi": -7.93,
+      "dd": 28.47,
+      "folds": [
+        -10.18,
+        -1.17,
+        -8.56
+      ],
+      "pos_folds": 0
+    },
+    "XGB-Binary": {
+      "brier": 0.2473,
+      "mkt_brier": 0.24341,
+      "bps": 38.9,
+      "ll": 0.68782,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.425,
+      "bets": 289,
+      "sr": 46.7,
+      "pnl": -5.1,
+      "roi": -1.76,
+      "dd": 21.25,
+      "folds": [
+        -2.31,
+        9.17,
+        -11.96
+      ],
+      "pos_folds": 1
+    },
+    "LGB-Binary": {
+      "brier": 0.24661,
+      "mkt_brier": 0.24341,
+      "bps": 31.9,
+      "ll": 0.68638,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.35,
+      "bets": 311,
+      "sr": 48.6,
+      "pnl": 3.76,
+      "roi": 1.21,
+      "dd": 18.17,
+      "folds": [
+        -10.32,
+        14.38,
+        -0.3
+      ],
+      "pos_folds": 1
+    },
+    "CatBoost-Binary": {
+      "brier": 0.24772,
+      "mkt_brier": 0.24341,
+      "bps": 43.1,
+      "ll": 0.68858,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 284,
+      "sr": 44.7,
+      "pnl": -12.96,
+      "roi": -4.56,
+      "dd": 22.51,
+      "folds": [
+        -4.74,
+        3.51,
+        -11.73
+      ],
+      "pos_folds": 1
+    },
+    "HistGBDT": {
+      "brier": 0.24698,
+      "mkt_brier": 0.24341,
+      "bps": 35.6,
+      "ll": 0.68715,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.375,
+      "bets": 318,
+      "sr": 46.5,
+      "pnl": -6.66,
+      "roi": -2.09,
+      "dd": 24.86,
+      "folds": [
+        -13.66,
+        12.1,
+        -5.1
+      ],
+      "pos_folds": 1
+    },
+    "Calibrated-SVM": {
+      "brier": 0.24724,
+      "mkt_brier": 0.24341,
+      "bps": 38.3,
+      "ll": 0.68759,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 0.65,
+      "bets": 238,
+      "sr": 43.7,
+      "pnl": -21.12,
+      "roi": -8.87,
+      "dd": 30.57,
+      "folds": [
+        -7.2,
+        -9.04,
+        -4.88
+      ],
+      "pos_folds": 0
+    },
+    "KNN-Distance": {
+      "brier": 0.25015,
+      "mkt_brier": 0.24341,
+      "bps": 67.4,
+      "ll": 0.69343,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 277,
+      "sr": 39.7,
+      "pnl": -40.33,
+      "roi": -14.56,
+      "dd": 52.56,
+      "folds": [
+        -13.97,
+        -11.33,
+        -15.03
+      ],
+      "pos_folds": 0
+    },
+    "Gaussian-NB": {
+      "brier": 0.30926,
+      "mkt_brier": 0.24341,
+      "bps": 658.5,
+      "ll": 0.88878,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 583,
+      "sr": 52.1,
+      "pnl": -36.88,
+      "roi": -6.33,
+      "dd": 55.04,
+      "folds": [
+        -10.06,
+        -19.49,
+        -7.33
+      ],
+      "pos_folds": 0
+    },
+    "MLP-Neural": {
+      "brier": 0.24707,
+      "mkt_brier": 0.24341,
+      "bps": 36.5,
+      "ll": 0.6874,
+      "mkt_ll": 0.67988,
+      "law11": false,
+      "t_opt": 1.2,
+      "bets": 333,
+      "sr": 47.4,
+      "pnl": 9.55,
+      "roi": 2.87,
+      "dd": 23.85,
+      "folds": [
+        -7.24,
+        18.45,
+        -1.66
+      ],
+      "pos_folds": 1
+    }
+  },
+  "btts": {
+    "Dixon-Coles-MLE": {
+      "brier": 0.25119,
+      "mkt_brier": 0.24521,
+      "bps": 59.8,
+      "ll": 0.69559,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 165,
+      "sr": 42.4,
+      "pnl": -21.57,
+      "roi": -13.07,
+      "dd": 33.91,
+      "folds": [
+        -11.09,
+        -18.82,
+        8.34
+      ],
+      "pos_folds": 1
+    },
+    "Biv-Poisson-Karlis": {
+      "brier": 0.25095,
+      "mkt_brier": 0.24521,
+      "bps": 57.3,
+      "ll": 0.69508,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 147,
+      "sr": 44.2,
+      "pnl": -13.46,
+      "roi": -9.16,
+      "dd": 28.3,
+      "folds": [
+        -8.99,
+        -14.82,
+        10.35
+      ],
+      "pos_folds": 1
+    },
+    "Structural-DC-1X2": {
+      "brier": 0.25021,
+      "mkt_brier": 0.24521,
+      "bps": 50.0,
+      "ll": 0.69358,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 239,
+      "sr": 38.5,
+      "pnl": -32.25,
+      "roi": -13.49,
+      "dd": 39.75,
+      "folds": [
+        -10.98,
+        -15.91,
+        -5.36
+      ],
+      "pos_folds": 0
+    },
+    "Poisson-GLM": {
+      "brier": 0.24836,
+      "mkt_brier": 0.24521,
+      "bps": 31.5,
+      "ll": 0.68985,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 129,
+      "sr": 39.5,
+      "pnl": -21.91,
+      "roi": -16.98,
+      "dd": 29.07,
+      "folds": [
+        3.65,
+        -25.1,
+        -0.46
+      ],
+      "pos_folds": 1
+    },
+    "Huber-Goals": {
+      "brier": 0.2539,
+      "mkt_brier": 0.24521,
+      "bps": 86.8,
+      "ll": 0.70125,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 378,
+      "sr": 47.6,
+      "pnl": -18.88,
+      "roi": -4.99,
+      "dd": 34.58,
+      "folds": [
+        -0.68,
+        -18.34,
+        0.14
+      ],
+      "pos_folds": 1
+    },
+    "XGB-Poisson": {
+      "brier": 0.2477,
+      "mkt_brier": 0.24521,
+      "bps": 24.9,
+      "ll": 0.68853,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 198,
+      "sr": 46.0,
+      "pnl": -12.41,
+      "roi": -6.27,
+      "dd": 28.27,
+      "folds": [
+        -0.92,
+        -20.3,
+        8.81
+      ],
+      "pos_folds": 1
+    },
+    "LGB-Poisson": {
+      "brier": 0.24849,
+      "mkt_brier": 0.24521,
+      "bps": 32.8,
+      "ll": 0.69006,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.075,
+      "bets": 211,
+      "sr": 43.6,
+      "pnl": -25.94,
+      "roi": -12.29,
+      "dd": 35.71,
+      "folds": [
+        -2.56,
+        -18.45,
+        -4.93
+      ],
+      "pos_folds": 0
+    },
+    "CatBoost-Poisson": {
+      "brier": 0.2487,
+      "mkt_brier": 0.24521,
+      "bps": 34.9,
+      "ll": 0.69054,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.075,
+      "bets": 228,
+      "sr": 46.1,
+      "pnl": -12.15,
+      "roi": -5.33,
+      "dd": 30.46,
+      "folds": [
+        0.76,
+        -17.47,
+        4.56
+      ],
+      "pos_folds": 2
+    },
+    "Ridge-Logit": {
+      "brier": 0.25121,
+      "mkt_brier": 0.24521,
+      "bps": 60.0,
+      "ll": 0.69567,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 239,
+      "sr": 43.1,
+      "pnl": -28.41,
+      "roi": -11.89,
+      "dd": 38.32,
+      "folds": [
+        6.96,
+        -7.19,
+        -28.18
+      ],
+      "pos_folds": 1
+    },
+    "Lasso-Logit": {
+      "brier": 0.2501,
+      "mkt_brier": 0.24521,
+      "bps": 48.9,
+      "ll": 0.69335,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.125,
+      "bets": 175,
+      "sr": 38.9,
+      "pnl": -27.2,
+      "roi": -15.54,
+      "dd": 34.37,
+      "folds": [
+        -1.83,
+        -17.96,
+        -7.41
+      ],
+      "pos_folds": 0
+    },
+    "ElasticNet-Logit": {
+      "brier": 0.25036,
+      "mkt_brier": 0.24521,
+      "bps": 51.5,
+      "ll": 0.69389,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.4,
+      "bets": 190,
+      "sr": 37.9,
+      "pnl": -37.1,
+      "roi": -19.53,
+      "dd": 43.3,
+      "folds": [
+        0.92,
+        -15.18,
+        -22.84
+      ],
+      "pos_folds": 1
+    },
+    "GAM-Spline-Logit": {
+      "brier": 0.24957,
+      "mkt_brier": 0.24521,
+      "bps": 43.5,
+      "ll": 0.6923,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 228,
+      "sr": 43.0,
+      "pnl": -18.56,
+      "roi": -8.14,
+      "dd": 30.9,
+      "folds": [
+        1.56,
+        -16.05,
+        -4.07
+      ],
+      "pos_folds": 1
+    },
+    "RandomForest": {
+      "brier": 0.24819,
+      "mkt_brier": 0.24521,
+      "bps": 29.8,
+      "ll": 0.68955,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 221,
+      "sr": 48.0,
+      "pnl": 1.78,
+      "roi": 0.81,
+      "dd": 11.74,
+      "folds": [
+        2.66,
+        4.77,
+        -5.65
+      ],
+      "pos_folds": 2
+    },
+    "ExtraTrees": {
+      "brier": 0.24907,
+      "mkt_brier": 0.24521,
+      "bps": 38.5,
+      "ll": 0.69128,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 193,
+      "sr": 46.6,
+      "pnl": 0.91,
+      "roi": 0.47,
+      "dd": 15.11,
+      "folds": [
+        5.05,
+        -7.33,
+        3.19
+      ],
+      "pos_folds": 2
+    },
+    "XGB-Binary": {
+      "brier": 0.24825,
+      "mkt_brier": 0.24521,
+      "bps": 30.4,
+      "ll": 0.68977,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.425,
+      "bets": 303,
+      "sr": 46.5,
+      "pnl": -12.78,
+      "roi": -4.22,
+      "dd": 38.62,
+      "folds": [
+        10.73,
+        -8.7,
+        -14.81
+      ],
+      "pos_folds": 1
+    },
+    "LGB-Binary": {
+      "brier": 0.24745,
+      "mkt_brier": 0.24521,
+      "bps": 22.4,
+      "ll": 0.68807,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 293,
+      "sr": 48.8,
+      "pnl": 1.79,
+      "roi": 0.61,
+      "dd": 22.01,
+      "folds": [
+        0.15,
+        9.6,
+        -7.96
+      ],
+      "pos_folds": 2
+    },
+    "CatBoost-Binary": {
+      "brier": 0.25021,
+      "mkt_brier": 0.24521,
+      "bps": 50.0,
+      "ll": 0.69369,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 285,
+      "sr": 46.0,
+      "pnl": -13.91,
+      "roi": -4.88,
+      "dd": 29.79,
+      "folds": [
+        7.67,
+        -5.66,
+        -15.92
+      ],
+      "pos_folds": 1
+    },
+    "HistGBDT": {
+      "brier": 0.24787,
+      "mkt_brier": 0.24521,
+      "bps": 26.6,
+      "ll": 0.68896,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.425,
+      "bets": 287,
+      "sr": 49.5,
+      "pnl": 7.97,
+      "roi": 2.78,
+      "dd": 17.91,
+      "folds": [
+        4.17,
+        8.09,
+        -4.29
+      ],
+      "pos_folds": 2
+    },
+    "Calibrated-SVM": {
+      "brier": 0.24936,
+      "mkt_brier": 0.24521,
+      "bps": 41.5,
+      "ll": 0.69187,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 167,
+      "sr": 44.9,
+      "pnl": -3.11,
+      "roi": -1.86,
+      "dd": 18.15,
+      "folds": [
+        4.95,
+        -7.09,
+        -0.97
+      ],
+      "pos_folds": 1
+    },
+    "KNN-Distance": {
+      "brier": 0.25013,
+      "mkt_brier": 0.24521,
+      "bps": 49.2,
+      "ll": 0.69348,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 312,
+      "sr": 44.9,
+      "pnl": -20.57,
+      "roi": -6.59,
+      "dd": 33.41,
+      "folds": [
+        -6.98,
+        -13.34,
+        -0.25
+      ],
+      "pos_folds": 0
+    },
+    "Gaussian-NB": {
+      "brier": 0.2911,
+      "mkt_brier": 0.24521,
+      "bps": 458.9,
+      "ll": 0.81449,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 579,
+      "sr": 50.9,
+      "pnl": -24.01,
+      "roi": -4.15,
+      "dd": 46.89,
+      "folds": [
+        5.07,
+        -25.54,
+        -3.54
+      ],
+      "pos_folds": 1
+    },
+    "MLP-Neural": {
+      "brier": 0.25379,
+      "mkt_brier": 0.24521,
+      "bps": 85.8,
+      "ll": 0.70086,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 278,
+      "sr": 40.3,
+      "pnl": -46.5,
+      "roi": -16.73,
+      "dd": 54.57,
+      "folds": [
+        -11.54,
+        -15.08,
+        -19.88
+      ],
+      "pos_folds": 0
+    },
+    "XGB-Fact-BTTS": {
+      "brier": 0.24848,
+      "mkt_brier": 0.24521,
+      "bps": 32.7,
+      "ll": 0.69015,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.425,
+      "bets": 269,
+      "sr": 47.6,
+      "pnl": -5.58,
+      "roi": -2.07,
+      "dd": 22.5,
+      "folds": [
+        3.33,
+        -4.65,
+        -4.26
+      ],
+      "pos_folds": 1
+    },
+    "LGB-Fact-BTTS": {
+      "brier": 0.24813,
+      "mkt_brier": 0.24521,
+      "bps": 29.1,
+      "ll": 0.68941,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.425,
+      "bets": 272,
+      "sr": 48.5,
+      "pnl": 0.92,
+      "roi": 0.34,
+      "dd": 20.78,
+      "folds": [
+        7.07,
+        -6.99,
+        0.84
+      ],
+      "pos_folds": 2
+    },
+    "CatBoost-Fact-BTTS": {
+      "brier": 0.24766,
+      "mkt_brier": 0.24521,
+      "bps": 24.5,
+      "ll": 0.68841,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.375,
+      "bets": 247,
+      "sr": 47.0,
+      "pnl": -8.35,
+      "roi": -3.38,
+      "dd": 22.92,
+      "folds": [
+        0.68,
+        -11.68,
+        2.65
+      ],
+      "pos_folds": 2
+    },
+    "Ridge-Fact-BTTS": {
+      "brier": 0.24949,
+      "mkt_brier": 0.24521,
+      "bps": 42.8,
+      "ll": 0.69218,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 201,
+      "sr": 47.3,
+      "pnl": -4.53,
+      "roi": -2.25,
+      "dd": 17.45,
+      "folds": [
+        1.96,
+        -0.28,
+        -6.21
+      ],
+      "pos_folds": 1
+    },
+    "ExtraTrees-Fact-BTTS": {
+      "brier": 0.24758,
+      "mkt_brier": 0.24521,
+      "bps": 23.7,
+      "ll": 0.6883,
+      "mkt_ll": 0.68342,
+      "law11": false,
+      "t_opt": 0.65,
+      "bets": 189,
+      "sr": 45.5,
+      "pnl": -6.27,
+      "roi": -3.32,
+      "dd": 23.54,
+      "folds": [
+        8.97,
+        -13.13,
+        -2.11
+      ],
+      "pos_folds": 1
+    }
+  },
+  "dc_1x": {
+    "Dixon-Coles-MLE": {
+      "brier": 0.2113,
+      "mkt_brier": 0.20542,
+      "bps": 58.8,
+      "ll": 0.61247,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.025,
+      "bets": 117,
+      "sr": 53.0,
+      "pnl": -6.71,
+      "roi": -5.73,
+      "dd": 10.09,
+      "folds": [
+        -0.44,
+        2.9,
+        -9.17
+      ],
+      "pos_folds": 1
+    },
+    "Biv-Poisson-Karlis": {
+      "brier": 0.21135,
+      "mkt_brier": 0.20542,
+      "bps": 59.4,
+      "ll": 0.61244,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.1,
+      "bets": 112,
+      "sr": 55.4,
+      "pnl": -1.27,
+      "roi": -1.14,
+      "dd": 10.09,
+      "folds": [
+        1.56,
+        5.34,
+        -8.18
+      ],
+      "pos_folds": 2
+    },
+    "Structural-DC-1X2": {
+      "brier": 0.2063,
+      "mkt_brier": 0.20542,
+      "bps": 8.8,
+      "ll": 0.60091,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.05,
+      "bets": 0,
+      "sr": 0.0,
+      "pnl": 0.0,
+      "roi": 0.0,
+      "dd": 0.0,
+      "folds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pos_folds": 0
+    },
+    "Poisson-GLM": {
+      "brier": 0.20598,
+      "mkt_brier": 0.20542,
+      "bps": 5.6,
+      "ll": 0.59959,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 0.875,
+      "bets": 88,
+      "sr": 53.4,
+      "pnl": -1.66,
+      "roi": -1.89,
+      "dd": 6.5,
+      "folds": [
+        1.45,
+        1.29,
+        -4.41
+      ],
+      "pos_folds": 2
+    },
+    "Huber-Goals": {
+      "brier": 0.2069,
+      "mkt_brier": 0.20542,
+      "bps": 14.8,
+      "ll": 0.60189,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.05,
+      "bets": 27,
+      "sr": 55.6,
+      "pnl": -0.92,
+      "roi": -3.4,
+      "dd": 5.6,
+      "folds": [
+        1.84,
+        -2.91,
+        0.14
+      ],
+      "pos_folds": 2
+    },
+    "XGB-Poisson": {
+      "brier": 0.20641,
+      "mkt_brier": 0.20542,
+      "bps": 9.9,
+      "ll": 0.60076,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 0.95,
+      "bets": 64,
+      "sr": 54.7,
+      "pnl": -1.06,
+      "roi": -1.66,
+      "dd": 7.12,
+      "folds": [
+        2.63,
+        0.65,
+        -4.34
+      ],
+      "pos_folds": 2
+    },
+    "LGB-Poisson": {
+      "brier": 0.20714,
+      "mkt_brier": 0.20542,
+      "bps": 17.3,
+      "ll": 0.60316,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 72,
+      "sr": 56.9,
+      "pnl": 1.36,
+      "roi": 1.89,
+      "dd": 8.94,
+      "folds": [
+        2.78,
+        4.74,
+        -6.17
+      ],
+      "pos_folds": 2
+    },
+    "CatBoost-Poisson": {
+      "brier": 0.20617,
+      "mkt_brier": 0.20542,
+      "bps": 7.5,
+      "ll": 0.60015,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 72,
+      "sr": 58.3,
+      "pnl": 2.83,
+      "roi": 3.93,
+      "dd": 7.01,
+      "folds": [
+        1.68,
+        7.06,
+        -5.91
+      ],
+      "pos_folds": 2
+    },
+    "Ridge-Logit": {
+      "brier": 0.20541,
+      "mkt_brier": 0.20542,
+      "bps": -0.0,
+      "ll": 0.59847,
+      "mkt_ll": 0.5987,
+      "law11": true,
+      "t_opt": 0.925,
+      "bets": 50,
+      "sr": 60.0,
+      "pnl": 1.39,
+      "roi": 2.79,
+      "dd": 6.64,
+      "folds": [
+        1.9,
+        0.59,
+        -1.09
+      ],
+      "pos_folds": 2
+    },
+    "Lasso-Logit": {
+      "brier": 0.20546,
+      "mkt_brier": 0.20542,
+      "bps": 0.4,
+      "ll": 0.59869,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 0.9,
+      "bets": 16,
+      "sr": 56.2,
+      "pnl": 0.04,
+      "roi": 0.23,
+      "dd": 4.0,
+      "folds": [
+        0.61,
+        0.64,
+        -1.21
+      ],
+      "pos_folds": 2
+    },
+    "ElasticNet-Logit": {
+      "brier": 0.20471,
+      "mkt_brier": 0.20542,
+      "bps": -7.0,
+      "ll": 0.59663,
+      "mkt_ll": 0.5987,
+      "law11": true,
+      "t_opt": 0.875,
+      "bets": 34,
+      "sr": 52.9,
+      "pnl": -1.98,
+      "roi": -5.82,
+      "dd": 8.04,
+      "folds": [
+        -0.39,
+        -1.42,
+        -0.17
+      ],
+      "pos_folds": 0
+    },
+    "GAM-Spline-Logit": {
+      "brier": 0.20566,
+      "mkt_brier": 0.20542,
+      "bps": 2.4,
+      "ll": 0.59874,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 0.825,
+      "bets": 120,
+      "sr": 50.8,
+      "pnl": -8.35,
+      "roi": -6.96,
+      "dd": 12.43,
+      "folds": [
+        0.93,
+        2.07,
+        -11.35
+      ],
+      "pos_folds": 2
+    },
+    "RandomForest": {
+      "brier": 0.20764,
+      "mkt_brier": 0.20542,
+      "bps": 22.2,
+      "ll": 0.6039,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 58,
+      "sr": 56.9,
+      "pnl": 0.3,
+      "roi": 0.52,
+      "dd": 6.42,
+      "folds": [
+        -0.85,
+        2.91,
+        -1.75
+      ],
+      "pos_folds": 1
+    },
+    "ExtraTrees": {
+      "brier": 0.20681,
+      "mkt_brier": 0.20542,
+      "bps": 13.9,
+      "ll": 0.60164,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 0.85,
+      "bets": 133,
+      "sr": 50.4,
+      "pnl": -11.44,
+      "roi": -8.6,
+      "dd": 13.8,
+      "folds": [
+        -0.59,
+        2.46,
+        -13.31
+      ],
+      "pos_folds": 1
+    },
+    "XGB-Binary": {
+      "brier": 0.20834,
+      "mkt_brier": 0.20542,
+      "bps": 29.2,
+      "ll": 0.60474,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.025,
+      "bets": 80,
+      "sr": 57.5,
+      "pnl": -0.31,
+      "roi": -0.39,
+      "dd": 7.02,
+      "folds": [
+        3.84,
+        2.25,
+        -6.4
+      ],
+      "pos_folds": 2
+    },
+    "LGB-Binary": {
+      "brier": 0.2084,
+      "mkt_brier": 0.20542,
+      "bps": 29.8,
+      "ll": 0.60501,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.05,
+      "bets": 79,
+      "sr": 57.0,
+      "pnl": 0.49,
+      "roi": 0.62,
+      "dd": 9.68,
+      "folds": [
+        4.02,
+        4.24,
+        -7.77
+      ],
+      "pos_folds": 2
+    },
+    "CatBoost-Binary": {
+      "brier": 0.20897,
+      "mkt_brier": 0.20542,
+      "bps": 35.6,
+      "ll": 0.60668,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.025,
+      "bets": 76,
+      "sr": 53.9,
+      "pnl": -4.23,
+      "roi": -5.56,
+      "dd": 9.43,
+      "folds": [
+        3.61,
+        0.54,
+        -8.38
+      ],
+      "pos_folds": 2
+    },
+    "HistGBDT": {
+      "brier": 0.20786,
+      "mkt_brier": 0.20542,
+      "bps": 24.4,
+      "ll": 0.60368,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 89,
+      "sr": 55.1,
+      "pnl": -2.53,
+      "roi": -2.84,
+      "dd": 9.54,
+      "folds": [
+        1.5,
+        3.5,
+        -7.53
+      ],
+      "pos_folds": 2
+    },
+    "Calibrated-SVM": {
+      "brier": 0.21013,
+      "mkt_brier": 0.20542,
+      "bps": 47.1,
+      "ll": 0.61043,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 0.925,
+      "bets": 142,
+      "sr": 54.9,
+      "pnl": -13.65,
+      "roi": -9.62,
+      "dd": 16.89,
+      "folds": [
+        -6.9,
+        5.87,
+        -12.62
+      ],
+      "pos_folds": 1
+    },
+    "KNN-Distance": {
+      "brier": 0.20995,
+      "mkt_brier": 0.20542,
+      "bps": 45.4,
+      "ll": 0.60892,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.0,
+      "bets": 80,
+      "sr": 52.5,
+      "pnl": -7.77,
+      "roi": -9.72,
+      "dd": 10.03,
+      "folds": [
+        -0.2,
+        -0.01,
+        -7.56
+      ],
+      "pos_folds": 0
+    },
+    "Gaussian-NB": {
+      "brier": 0.31869,
+      "mkt_brier": 0.20542,
+      "bps": 1132.8,
+      "ll": 1.10534,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 1.45,
+      "bets": 14,
+      "sr": 57.1,
+      "pnl": -0.76,
+      "roi": -5.44,
+      "dd": 2.59,
+      "folds": [
+        -1.98,
+        1.05,
+        0.17
+      ],
+      "pos_folds": 2
+    },
+    "MLP-Neural": {
+      "brier": 0.20627,
+      "mkt_brier": 0.20542,
+      "bps": 8.5,
+      "ll": 0.6011,
+      "mkt_ll": 0.5987,
+      "law11": false,
+      "t_opt": 0.925,
+      "bets": 64,
+      "sr": 53.1,
+      "pnl": -5.74,
+      "roi": -8.96,
+      "dd": 8.67,
+      "folds": [
+        -2.13,
+        1.33,
+        -4.93
+      ],
+      "pos_folds": 1
+    }
+  }
+}

@@ -1,0 +1,132 @@
+Match_Index,Date,Match,Stream,Pick,Stake_Units,Result,PnL_Units
+1,2025-11-30,Union Berlin vs Heidenheim,Stream 3: BTTS,BTTS Yes @ 2.15,1.0,WON,1.15
+3,2025-11-30,Bayer Leverkusen vs Dortmund,Stream 2: Totals,Over 2.5 @ 1.57,1.0,WON,0.57
+4,2025-12-01,Hamburger SV vs Stuttgart,Stream 2: Totals,Over 2.5 @ 1.67,1.0,WON,0.67
+6,2025-12-01,Freiburg vs Mainz,Stream 1: Double Chance,DC X2 (Sniper) @ 2.05,1.0,LOST,-1.0
+7,2025-12-03,Dortmund vs Bayer Leverkusen,Stream 1: Double Chance,DC X2 (Sniper) @ 2.10,1.0,WON,1.1
+8,2025-12-04,Union Berlin vs Bayern Munich,Stream 2: Totals,Over 2.5 @ 1.62,1.0,WON,0.62
+8,2025-12-04,Union Berlin vs Bayern Munich,Stream 3: BTTS,BTTS Yes @ 1.91,1.0,WON,0.91
+9,2025-12-06,Mainz vs B. Monchengladbach,Stream 2: Totals,Over 2.5 @ 1.83,1.0,LOST,-1.0
+12,2025-12-07,FC Koln vs St. Pauli,Stream 3: BTTS,BTTS No @ 2.12,1.0,LOST,-1.0
+13,2025-12-07,Heidenheim vs Freiburg,Stream 1: Double Chance,DC 1X (Sniper) @ 2.00,1.0,WON,1.0
+13,2025-12-07,Heidenheim vs Freiburg,Stream 3: BTTS,BTTS Yes @ 2.00,1.0,WON,1.0
+16,2025-12-07,RB Leipzig vs Eintracht Frankfurt,Stream 1: Double Chance,DC X2 (Sniper) @ 2.10,1.0,LOST,-1.0
+19,2025-12-13,Union Berlin vs RB Leipzig,Stream 2: Totals,Over 2.5 @ 2.04,1.0,WON,1.04
+19,2025-12-13,Union Berlin vs RB Leipzig,Stream 3: BTTS,BTTS Yes @ 1.72,1.0,WON,0.72
+23,2025-12-14,St. Pauli vs Heidenheim,Stream 1: Double Chance,DC X2 (Sniper) @ 1.91,1.0,LOST,-1.0
+23,2025-12-14,St. Pauli vs Heidenheim,Stream 3: BTTS,BTTS Yes @ 1.95,1.0,WON,0.95
+24,2025-12-14,Bayer Leverkusen vs FC Koln,Stream 2: Totals,Over 2.5 @ 1.54,1.0,LOST,-1.0
+26,2025-12-15,Bayern Munich vs Mainz,Stream 3: BTTS,BTTS No @ 1.98,1.0,LOST,-1.0
+28,2025-12-20,Dortmund vs B. Monchengladbach,Stream 2: Totals,Over 2.5 @ 1.52,1.0,LOST,-1.0
+29,2025-12-21,Augsburg vs Werder Bremen,Stream 2: Totals,Under 2.5 @ 2.00,1.0,WON,1.0
+30,2025-12-21,FC Koln vs Union Berlin,Stream 3: BTTS,BTTS Yes @ 1.80,1.0,LOST,-1.0
+32,2025-12-21,Stuttgart vs Hoffenheim,Stream 2: Totals,Over 2.5 @ 1.55,1.0,LOST,-1.0
+33,2025-12-21,Wolfsburg vs Freiburg,Stream 3: BTTS,BTTS Yes @ 1.70,1.0,WON,0.7
+35,2025-12-22,Mainz vs St. Pauli,Stream 3: BTTS,BTTS Yes @ 1.95,1.0,LOST,-1.0
+36,2025-12-22,Heidenheim vs Bayern Munich,Stream 3: BTTS,BTTS No @ 2.05,1.0,WON,1.05
+37,2026-01-10,Eintracht Frankfurt vs Dortmund,Stream 2: Totals,Over 2.5 @ 1.62,1.0,WON,0.62
+40,2026-01-11,Union Berlin vs Mainz,Stream 3: BTTS,BTTS Yes @ 1.96,1.0,WON,0.96
+48,2026-01-15,FC Koln vs Bayern Munich,Stream 3: BTTS,BTTS No @ 2.50,1.0,LOST,-1.0
+50,2026-01-15,RB Leipzig vs Freiburg,Stream 2: Totals,Over 2.5 @ 1.67,1.0,LOST,-1.0
+51,2026-01-16,Augsburg vs Union Berlin,Stream 3: BTTS,BTTS Yes @ 1.91,1.0,WON,0.91
+53,2026-01-18,Dortmund vs St. Pauli,Stream 2: Totals,Over 2.5 @ 1.90,1.0,WON,0.9
+53,2026-01-18,Dortmund vs St. Pauli,Stream 3: BTTS,BTTS Yes @ 2.20,1.0,WON,1.2
+54,2026-01-18,FC Koln vs Mainz,Stream 3: BTTS,BTTS Yes @ 1.67,1.0,WON,0.67
+56,2026-01-18,Hoffenheim vs Bayer Leverkusen,Stream 2: Totals,Over 2.5 @ 1.57,1.0,LOST,-1.0
+60,2026-01-19,Augsburg vs Freiburg,Stream 3: BTTS,BTTS Yes @ 1.72,1.0,WON,0.72
+61,2026-01-24,St. Pauli vs Hamburger SV,Stream 3: BTTS,BTTS Yes @ 2.05,1.0,LOST,-1.0
+64,2026-01-25,Eintracht Frankfurt vs Hoffenheim,Stream 2: Totals,Over 2.5 @ 1.72,1.0,WON,0.72
+64,2026-01-25,Eintracht Frankfurt vs Hoffenheim,Stream 3: BTTS,BTTS Yes @ 1.53,1.0,WON,0.53
+67,2026-01-25,Union Berlin vs Dortmund,Stream 3: BTTS,BTTS Yes @ 1.80,1.0,LOST,-1.0
+68,2026-01-26,B. Monchengladbach vs Stuttgart,Stream 2: Totals,Over 2.5 @ 1.64,1.0,WON,0.64
+70,2026-01-28,St. Pauli vs RB Leipzig,Stream 2: Totals,Over 2.5 @ 2.13,1.0,LOST,-1.0
+70,2026-01-28,St. Pauli vs RB Leipzig,Stream 3: BTTS,BTTS Yes @ 1.90,1.0,WON,0.9
+73,2026-02-01,Augsburg vs St. Pauli,Stream 3: BTTS,BTTS Yes @ 1.95,1.0,WON,0.95
+74,2026-02-01,Eintracht Frankfurt vs Bayer Leverkusen,Stream 2: Totals,Over 2.5 @ 1.76,1.0,WON,0.76
+74,2026-02-01,Eintracht Frankfurt vs Bayer Leverkusen,Stream 3: BTTS,BTTS Yes @ 1.57,1.0,WON,0.57
+77,2026-02-01,Werder Bremen vs B. Monchengladbach,Stream 3: BTTS,BTTS Yes @ 1.65,1.0,WON,0.65
+79,2026-02-02,Stuttgart vs Freiburg,Stream 2: Totals,Over 2.5 @ 1.62,1.0,LOST,-1.0
+82,2026-02-07,Union Berlin vs Eintracht Frankfurt,Stream 3: BTTS,BTTS Yes @ 1.80,1.0,WON,0.8
+84,2026-02-08,Heidenheim vs Hamburger SV,Stream 2: Totals,Under 2.5 @ 1.98,1.0,WON,0.98
+86,2026-02-08,St. Pauli vs Stuttgart,Stream 2: Totals,Over 2.5 @ 1.91,1.0,WON,0.91
+91,2026-02-12,Bayern Munich vs RB Leipzig,Stream 3: BTTS,BTTS No @ 2.75,1.0,WON,1.75
+94,2026-02-15,Eintracht Frankfurt vs B. Monchengladbach,Stream 2: Totals,Over 2.5 @ 1.67,1.0,WON,0.67
+95,2026-02-15,Hamburger SV vs Union Berlin,Stream 3: BTTS,BTTS Yes @ 1.91,1.0,WON,0.91
+96,2026-02-15,Hoffenheim vs Freiburg,Stream 1: Double Chance,DC X2 (Sniper) @ 2.05,1.0,LOST,-1.0
+96,2026-02-15,Hoffenheim vs Freiburg,Stream 2: Totals,Over 2.5 @ 1.80,1.0,WON,0.8
+96,2026-02-15,Hoffenheim vs Freiburg,Stream 3: BTTS,PASS (Exposure Cap),1.0,PASS,0.0
+102,2026-02-22,Bayern Munich vs Eintracht Frankfurt,Stream 3: BTTS,BTTS Yes @ 1.80,1.0,WON,0.8
+103,2026-02-22,FC Koln vs Hoffenheim,Stream 2: Totals,Over 2.5 @ 1.57,1.0,WON,0.57
+104,2026-02-22,Union Berlin vs Bayer Leverkusen,Stream 2: Totals,Over 2.5 @ 2.16,1.0,LOST,-1.0
+104,2026-02-22,Union Berlin vs Bayer Leverkusen,Stream 3: BTTS,BTTS Yes @ 1.80,1.0,LOST,-1.0
+106,2026-02-22,RB Leipzig vs Dortmund,Stream 1: Double Chance,DC X2 (Sniper) @ 1.83,1.0,WON,0.83
+110,2026-03-01,B. Monchengladbach vs Union Berlin,Stream 3: BTTS,BTTS Yes @ 1.80,1.0,LOST,-1.0
+112,2026-03-01,Hoffenheim vs St. Pauli,Stream 3: BTTS,BTTS Yes @ 2.00,1.0,LOST,-1.0
+113,2026-03-01,Werder Bremen vs Heidenheim,Stream 2: Totals,Under 2.5 @ 2.30,1.0,WON,1.3
+114,2026-03-01,Dortmund vs Bayern Munich,Stream 1: Double Chance,DC 1X (Sniper) @ 2.21,1.0,LOST,-1.0
+116,2026-03-02,Eintracht Frankfurt vs Freiburg,Stream 2: Totals,Over 2.5 @ 1.73,1.0,LOST,-1.0
+117,2026-03-02,Hamburger SV vs RB Leipzig,Stream 1: Double Chance,DC 1X (Sniper) @ 1.95,1.0,LOST,-1.0
+118,2026-03-05,Hamburger SV vs Bayer Leverkusen,Stream 2: Totals,Over 2.5 @ 1.77,1.0,LOST,-1.0
+126,2026-03-09,St. Pauli vs Eintracht Frankfurt,Stream 3: BTTS,BTTS Yes @ 1.80,1.0,LOST,-1.0
+127,2026-03-09,Union Berlin vs Werder Bremen,Stream 3: BTTS,BTTS Yes @ 1.91,1.0,WON,0.91
+128,2026-03-14,B. Monchengladbach vs St. Pauli,Stream 3: BTTS,BTTS Yes @ 1.95,1.0,LOST,-1.0
+130,2026-03-15,Dortmund vs Augsburg,Stream 2: Totals,Over 2.5 @ 1.57,1.0,LOST,-1.0
+131,2026-03-15,Eintracht Frankfurt vs Heidenheim,Stream 2: Totals,Over 2.5 @ 1.58,1.0,LOST,-1.0
+131,2026-03-15,Eintracht Frankfurt vs Heidenheim,Stream 3: BTTS,BTTS No @ 2.38,1.0,WON,1.38
+139,2026-03-22,FC Koln vs B. Monchengladbach,Stream 3: BTTS,BTTS Yes @ 1.75,1.0,WON,0.75
+142,2026-03-22,Dortmund vs Hamburger SV,Stream 2: Totals,Over 2.5 @ 1.62,1.0,WON,0.62
+144,2026-03-23,St. Pauli vs Freiburg,Stream 3: BTTS,BTTS Yes @ 1.95,1.0,WON,0.95
+145,2026-03-23,Augsburg vs Stuttgart,Stream 1: Double Chance,DC 1X (Sniper) @ 1.80,1.0,LOST,-1.0
+148,2026-04-05,Freiburg vs Bayern Munich,Stream 2: Totals,Over 2.5 @ 1.50,1.0,WON,0.5
+149,2026-04-05,Hamburger SV vs Augsburg,Stream 2: Totals,Under 2.5 @ 2.24,1.0,WON,1.24
+150,2026-04-05,Hoffenheim vs Mainz,Stream 1: Double Chance,DC X2 (Sniper) @ 2.10,1.0,WON,1.1
+153,2026-04-06,Union Berlin vs St. Pauli,Stream 3: BTTS,BTTS Yes @ 1.95,1.0,WON,0.95
+155,2026-04-11,Augsburg vs Hoffenheim,Stream 1: Double Chance,DC 1X (Sniper) @ 1.80,1.0,WON,0.8
+165,2026-04-18,St. Pauli vs FC Koln,Stream 3: BTTS,BTTS Yes @ 1.80,1.0,WON,0.8
+169,2026-04-19,Werder Bremen vs Hamburger SV,Stream 2: Totals,Over 2.5 @ 1.77,1.0,WON,0.77
+169,2026-04-19,Werder Bremen vs Hamburger SV,Stream 3: BTTS,BTTS Yes @ 1.67,1.0,WON,0.67
+175,2026-04-24,Stuttgart vs Freiburg,Stream 2: Totals,Over 2.5 @ 1.66,1.0,WON,0.66
+176,2026-04-25,RB Leipzig vs Union Berlin,Stream 2: Totals,Over 2.5 @ 1.57,1.0,WON,0.57
+176,2026-04-25,RB Leipzig vs Union Berlin,Stream 3: BTTS,BTTS No @ 2.10,1.0,LOST,-1.0
+179,2026-04-26,FC Koln vs Bayer Leverkusen,Stream 1: Double Chance,DC 1X (Sniper) @ 1.89,1.0,LOST,-1.0
+180,2026-04-26,Mainz vs Bayern Munich,Stream 3: BTTS,BTTS No @ 3.04,1.0,LOST,-1.0
+182,2026-04-26,Hamburger SV vs Hoffenheim,Stream 1: Double Chance,DC 1X (Sniper) @ 2.20,1.0,LOST,-1.0
+184,2026-04-27,Stuttgart vs Werder Bremen,Stream 3: BTTS,BTTS No @ 2.38,1.0,LOST,-1.0
+185,2026-04-27,Dortmund vs Freiburg,Stream 2: Totals,Over 2.5 @ 1.59,1.0,WON,0.59
+187,2026-05-02,Bayern Munich vs Heidenheim,Stream 3: BTTS,BTTS No @ 2.63,1.0,LOST,-1.0
+193,2026-05-04,St. Pauli vs Mainz,Stream 3: BTTS,BTTS Yes @ 1.80,1.0,WON,0.8
+194,2026-05-04,B. Monchengladbach vs Dortmund,Stream 1: Double Chance,DC 1X (Sniper) @ 1.91,1.0,WON,0.91
+206,2026-05-17,B. Monchengladbach vs Hoffenheim,Stream 1: Double Chance,DC 1X (Sniper) @ 2.25,1.0,WON,1.25
+208,2026-05-17,Bayern Munich vs FC Koln,Stream 3: BTTS,BTTS No @ 2.63,1.0,LOST,-1.0
+209,2026-05-17,Eintracht Frankfurt vs Stuttgart,Stream 1: Double Chance,DC 1X (Sniper) @ 1.95,1.0,WON,0.95
+211,2026-05-17,Heidenheim vs Mainz,Stream 1: Double Chance,DC X2 (Sniper) @ 1.82,1.0,WON,0.82
+214,2026-05-22,Wolfsburg vs Paderborn,Stream 3: BTTS,BTTS Yes @ 1.75,1.0,LOST,-1.0
+216,2026-05-26,Paderborn vs Wolfsburg,Stream 2: Totals,Over 2.5 @ 2.06,1.0,WON,1.06
+216,2026-05-26,Paderborn vs Wolfsburg,Stream 3: BTTS,BTTS Yes @ 1.70,1.0,WON,0.7
+218,2026-08-29,Bayern Munich vs Stuttgart,Stream 3: BTTS,BTTS No @ 2.76,1.0,LOST,-1.0
+219,2026-08-30,Elversberg vs Bayer Leverkusen,Stream 2: Totals,Over 2.5 @ 1.53,1.0,WON,0.53
+219,2026-08-30,Elversberg vs Bayer Leverkusen,Stream 3: BTTS,BTTS Yes @ 1.57,1.0,WON,0.57
+224,2026-08-30,Dortmund vs Hamburger SV,Stream 3: BTTS,BTTS No @ 2.12,1.0,WON,1.12
+226,2026-08-31,Augsburg vs Schalke,Stream 2: Totals,Over 2.5 @ 1.80,1.0,WON,0.8
+226,2026-08-31,Augsburg vs Schalke,Stream 3: BTTS,BTTS Yes @ 1.57,1.0,LOST,-1.0
+232,2026-09-06,Werder Bremen vs RB Leipzig,Stream 1: Double Chance,DC 1X (Sniper) @ 1.98,1.0,WON,0.98
+233,2026-09-06,Schalke vs Bayern Munich,Stream 3: BTTS,BTTS No @ 2.31,1.0,WON,1.31
+237,2026-09-13,Augsburg vs Bayer Leverkusen,Stream 1: Double Chance,DC 1X (Sniper) @ 1.93,1.0,WON,0.93
+240,2026-09-13,Hoffenheim vs Stuttgart,Stream 1: Double Chance,DC X2 (Sniper) @ 1.70,1.0,LOST,-1.0
+243,2026-09-14,RB Leipzig vs Hamburger SV,Stream 3: BTTS,BTTS No @ 2.53,1.0,WON,1.53
+246,2026-09-20,B. Monchengladbach vs Mainz,Stream 1: Double Chance,DC 1X (Sniper) @ 1.75,1.0,LOST,-1.0
+248,2026-09-20,Hamburger SV vs FC Koln,Stream 2: Totals,Under 2.5 @ 2.53,1.0,LOST,-1.0
+251,2026-09-21,Schalke vs Elversberg,Stream 1: Double Chance,DC X2 (Sniper) @ 1.90,1.0,WON,0.9
+252,2026-09-21,Paderborn vs Hoffenheim,Stream 1: Double Chance,DC 1X (Sniper) @ 2.02,1.0,WON,1.02
+253,2026-10-10,Dortmund vs Werder Bremen,Stream 2: Totals,Over 2.5 @ 1.52,1.0,WON,0.52
+260,2026-10-12,FC Koln vs B. Monchengladbach,Stream 1: Double Chance,DC X2 (Sniper) @ 1.85,1.0,LOST,-1.0
+261,2026-10-12,Freiburg vs Schalke,Stream 3: BTTS,BTTS No @ 2.34,1.0,LOST,-1.0
+262,2026-10-17,Eintracht Frankfurt vs FC Koln,Stream 1: Double Chance,DC X2 (Sniper) @ 2.09,1.0,LOST,-1.0
+279,2026-10-28,Hamburger SV vs Eintracht Frankfurt,Stream 1: Double Chance,DC 1X (Sniper) @ 1.91,1.0,LOST,-1.0
+280,2026-10-28,Dortmund vs Werder Bremen,Stream 3: BTTS,BTTS No @ 2.25,1.0,LOST,-1.0
+281,2026-10-28,FC Koln vs Union Berlin,Stream 1: Double Chance,DC X2 (Sniper) @ 2.00,1.0,LOST,-1.0
+283,2026-10-31,Elversberg vs Mainz,Stream 1: Double Chance,DC 1X (Sniper) @ 1.91,1.0,WON,0.91
+286,2026-11-01,Bayer Leverkusen vs Stuttgart,Stream 1: Double Chance,DC X2 (Sniper) @ 2.08,1.0,WON,1.08
+287,2026-11-01,Schalke vs RB Leipzig,Stream 2: Totals,Over 2.5 @ 1.63,1.0,LOST,-1.0
+290,2026-11-02,Union Berlin vs FC Koln,Stream 2: Totals,Over 2.5 @ 1.88,1.0,LOST,-1.0
+298,2026-11-09,FC Koln vs Bayer Leverkusen,Stream 1: Double Chance,DC 1X (Sniper) @ 2.25,1.0,LOST,-1.0

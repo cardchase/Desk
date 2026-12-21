@@ -49,20 +49,25 @@ python sports/basketball/nba/scripts/run_nba_predictions.py
 ```
 
 #### What happens step-by-step:
-1. **Interactive Prompt 1: Odds & Fixture Data**
+1. **Interactive Prompt 0: Historical Freshness & Incremental Sync**
+   - *Prompt*: `Do you want to scrape & sync newly finished games into nba_historical.csv?`
+   - Automatically checks the latest finished match recorded in `sports/basketball/nba/data/nba_historical.csv` and reports how fresh it is.
+   - **Option [1] (Yes)**: Automatically executes `update_nba_history.py` to ingest yesterday's completed matches, scores, and closing odds before predicting (~1–2 minutes).
+   - **Option [2] (No)**: Uses the existing historical base (instant, default when already up to date).
+2. **Interactive Prompt 1: Odds & Fixture Data**
    - *Prompt*: `Do you want to scrape fresh upcoming games & odds from OddsPortal?`
    - **Option [1] (Yes)**: Launches the Playwright headless scraper to extract live fixtures, spreads, and multi-quarter odds across Bet365, Pinnacle, and consensus books (~60–90 seconds).
    - **Option [2] (No)**: Uses the cached `sports/basketball/nba/data/upcoming_games.csv` (Instant, recommended if you have already scraped today).
-2. **Interactive Prompt 2: Slate Selection**
+3. **Interactive Prompt 2: Slate Selection**
    - *Prompt*: `Which games do you want to run predictions for?`
    - **Option [1]**: Today's slate.
    - **Option [2]**: Tomorrow's slate.
    - **Option [3]**: All upcoming games currently in the database.
    - **Option [4]**: Custom date or team filter (e.g., `'24 Oct'` or `'Lakers'`).
-3. **Model Execution**:
-   - Trains the walk-forward LightGBM classifiers and dual regressors on 13,300+ historical games.
-   - Runs sensitivity stress tests.
-   - Synthesizes the prioritized **Top-8 Actionable Checklist** and prints the executive betting summary directly into your terminal.
+4. **Model Execution**:
+   - Trains the walk-forward LightGBM classifiers and pure machine learning residual regressors on 12,840+ historical games.
+   - Enforces early-season Bayesian shrinkage, bans 1H derivative traps, and applies strict $\ge 5.5$ pt safety cushions on totals.
+   - Synthesizes the prioritized **Actionable Betting Checklist** and displays executive betting notes directly in your terminal.
 
 ---
 
@@ -141,29 +146,37 @@ Open `sports/basketball/nba/data/actionable_betting_checklist.csv` in Excel, Goo
 
 ---
 
-### 2. The Four Bet Archetypes
+### 2. The Four Bet Archetypes (V4.2 Calibrated)
 
-The checklist enforces strict portfolio diversification across four distinct market angles:
+The checklist enforces strict portfolio discipline across four distinct market angles, fully optimized against empirical historical findings:
 
 ```text
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                       EXECUTIVE PORTFOLIO COMPOSITION                       │
-├──────────────────────────┬──────────────────────────┬───────────────────────┤
-│ Archetype Tag            │ Primary Metric Filter    │ Strategic Role        │
-├──────────────────────────┼──────────────────────────┼───────────────────────┤
-│ [WIN-RATE ANCHOR]        │ Model Win Prob >= 65.0%  │ High-certainty play;  │
-│                          │ Elo & rest advantage     │ Parlay / Pick'em base │
-├──────────────────────────┼──────────────────────────┼───────────────────────┤
-│ [HIGH-CONVICTION TOTAL]  │ Line Cushion >= 3.5 pts  │ Exploits market pace  │
-│                          │ EV >= 4.0%               │ mispricings (O/U)     │
-├──────────────────────────┼──────────────────────────┼───────────────────────┤
-│ [VALUE UNDERDOG / SPREAD]│ Scraped Odds >= 1.85     │ High $+EV$ upside;    │
-│                          │ Edge >= 2.0%             │ Alt spread protection │
-├──────────────────────────┼──────────────────────────┼───────────────────────┤
-│ [DERIVATIVE PACE SNIPER] │ 1H / Q1 Cushion >= 2.0 pt│ First Half / Q1 pace  │
-│                          │ EV >= 3.0%               │ mismatch exploitation │
-└──────────────────────────┴──────────────────────────┴───────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                       EXECUTIVE PORTFOLIO COMPOSITION                                       │
+├──────────────────────────┬─────────────────────────────────────┬────────────────────────────────────────────┤
+│ Archetype Tag            │ Primary Metric Filter               │ Strategic Role & Execution Rule            │
+├──────────────────────────┼─────────────────────────────────────┼────────────────────────────────────────────┤
+│ [PARLAY / PICK'EM ANCHOR]│ Model Win Prob >= 68.0%             │ 81.9% Historical Base Win Rate. Best as   │
+│                          │ Heavy Straight Favorite             │ 2-leg parlay piece or straight single win. │
+├──────────────────────────┼─────────────────────────────────────┼────────────────────────────────────────────┤
+│ [PRIME FAVORITE / SPREAD]│ Full Time FT_ML ONLY (Odds 1.30–1.95│ High-Probability Moneyline (48-Minute Full │
+│                          │ Model Prob >= 56.0%, L15 Margin > 0 │ Game). BANS 1H derivatives to prevent the  │
+│                          │ Elo & Rest Advantage Aligned        │ 25.8% first-half variance trap.            │
+├──────────────────────────┼─────────────────────────────────────┼────────────────────────────────────────────┤
+│ [HIGH-CONVICTION TOTAL]  │ Line Cushion >= 5.5 pts             │ Pure Machine Learning Residual Regressor.  │
+│                          │ Model Prob >= 56.0%, EV >= 2.5%     │ Requires large >= 5.5 pt buffer to absorb  │
+│                          │ De-Biased ML Projection             │ early-season shooting slumps. Passes if <5.│
+├──────────────────────────┼─────────────────────────────────────┼────────────────────────────────────────────┤
+│ [DERIVATIVE PACE SNIPER] │ 1H / Q1 Cushion >= 3.5 pts          │ High-Threshold Derivative Totals only.     │
+│                          │ Model Prob >= 57.0%, EV >= 3.0%     │ Protects against single-possession swings. │
+└──────────────────────────┴─────────────────────────────────────┴────────────────────────────────────────────┘
 ```
+
+> [!IMPORTANT]
+> **V4.2 Empirical Guardrails (Why These Rules Exist):**
+> 1. **The 25.8% Halftime Trap**: An empirical query of all 12,840 historical matches proved that in **25.8% of games where a team wins the match full-time, they were trailing or tied at halftime**. Banning 1H Moneyline guarantees your pick has 48 full minutes to overcome cold 1st-quarter starts (e.g. Detroit Pistons trailing 44–51 at half but dominating the second half 53–38 to win 97–89).
+> 2. **Neutralization of the Heuristic Echo Chamber**: We discovered and removed a hardcoded heuristic that added $+4.2$ to $+5.7$ artificial points onto totals whenever a bookmaker posted a line $\ge 231.0$. Historical data across 1,871 matches proves that lines $\ge 231.0$ actually hit **UNDER 52.3% of the time**. Replacing this heuristic with pure machine learning residual regressors eliminates line-chasing.
+> 3. **The 5.5-Point Cushion Floor**: A 2.5-point cushion in 100-possession basketball represents only a $1.0\%$ margin of error (a single made three-pointer). Enforcing a $\ge 5.5$-point cushion ensures we only bet structural mispricings, refusing to risk capital on coin-flips.
 
 ---
 
@@ -210,10 +223,12 @@ For every match in history, we calculate isolated, leakage-free rolling form met
 - **Rest & Schedule Fatigue**:
   $$\text{Rest Days} = \text{clip}\left(\text{Date}_{\text{game}} - \text{Date}_{\text{prev}}, 1, 7\right)$$
   $$\text{Is\_B2B} = \mathbb{I}(\text{Rest Days} == 1)$$
-- **Projected Total Match Pace**:
+- **Projected Total Match Pace & Bayesian Shrinkage**:
   $$\text{Proj\_Total}_{L15} = \frac{\text{PtsFor}_{H, L15} + \text{PtsAgainst}_{A, L15} + \text{PtsFor}_{A, L15} + \text{PtsAgainst}_{H, L15}}{2}$$
+  In early-season play (October/November), short-term rolling metrics ($L5$) are vulnerable to single-game statistical noise (such as an extreme 276-point shootout). We apply Bayesian shrinkage dampening volatile 5-game pace swings toward the 15-game baseline:
+  $$\text{Proj\_Total}_{L5}^{\text{shrunk}} = 0.65 \cdot \text{Proj\_Total}_{L5} + 0.35 \cdot \text{Proj\_Total}_{L15}$$
 - **Pace Shift & Differential Momentum**:
-  $$\text{Pace Shift} = \text{FT\_Total}_{L5} - \text{FT\_Total}_{L15}$$
+  $$\text{Pace Shift} = \text{FT\_Total}_{L5}^{\text{shrunk}} - \text{FT\_Total}_{L15}$$
   $$\text{Net Margin Diff} = \text{FT\_Margin}_{H, L15} - \text{FT\_Margin}_{A, L15}$$
 
 ---

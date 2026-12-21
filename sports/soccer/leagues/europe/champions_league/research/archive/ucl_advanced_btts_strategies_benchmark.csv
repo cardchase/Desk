@@ -1,0 +1,8 @@
+Strategy,Brier Score,Decision Accuracy %,BTTS Yes WR %,BTTS No WR %,Value Bets,Value PnL (u),Value ROI %
+0. Baseline Frank Copula,0.2422,57.0,60.89,48.98,179,7.67,4.28
+Strategy 1: Clean Sheet Decay (tau=0.88),0.2398,57.67,59.43,50.0,155,14.4,9.29
+Strategy 2: Direct Binary BCE Classifier,0.2402,58.67,61.61,51.69,181,19.94,11.02
+Strategy 3: Dual-Engine Synthesis,0.2398,58.67,61.5,51.72,167,18.61,11.14
+Strategy 4: Domain Augmented Classifier,0.24,60.33,62.86,54.44,124,13.08,10.55
+Strategy 5: Isotonic Calibrated Dual-Engine,0.2427,59.33,59.34,59.26,184,13.65,7.42
+Strategy 6: Grand BTTS Champion Fusion,0.2387,60.33,61.64,55.88,128,10.22,7.98

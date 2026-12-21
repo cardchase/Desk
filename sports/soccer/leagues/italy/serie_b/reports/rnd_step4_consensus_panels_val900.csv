@@ -1,0 +1,1093 @@
+Stream,K,Tier,Models,Brier_Diff_bps,Law11,Bets,SR,PnL,ROI,Max_DD,Calmar,F1_PnL,F2_PnL,F3_PnL,Pos_Folds
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary,-33.1,True,113,49.56,13.78,12.19,8.0,1.72,-6.4,7.34,12.84,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary,-33.1,True,189,49.74,23.57,12.47,9.68,2.43,-3.62,7.87,19.32,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary,-33.1,True,218,50.0,26.2,12.02,9.71,2.7,0.12,5.29,20.79,3
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees,-30.1,True,92,45.65,6.15,6.68,7.25,0.85,-2.9,4.18,4.87,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees,-30.1,True,180,50.0,24.75,13.75,13.13,1.88,-7.37,14.82,17.3,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees,-30.1,True,212,48.58,21.31,10.05,9.54,2.23,-4.63,10.38,15.56,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest,-30.6,True,104,49.04,11.75,11.3,7.3,1.61,-3.65,7.23,8.17,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest,-30.6,True,190,50.53,27.04,14.23,12.8,2.11,-8.14,14.67,20.51,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest,-30.6,True,229,48.47,20.07,8.76,10.33,1.94,-5.57,7.85,17.79,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + Ridge-Logit,-28.8,True,108,50.0,13.77,12.75,6.0,2.29,-5.95,8.28,11.44,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + Ridge-Logit,-28.8,True,181,49.17,20.54,11.35,9.24,2.22,-5.09,11.13,14.5,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + Ridge-Logit,-28.8,True,218,49.08,23.38,10.72,10.45,2.24,-1.62,10.14,14.86,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees,-32.9,True,84,44.05,2.09,2.49,6.74,0.31,-2.99,2.31,2.77,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees,-32.9,True,158,48.73,17.67,11.18,9.34,1.89,-4.03,3.5,18.2,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees,-32.9,True,206,48.54,19.5,9.47,7.46,2.61,-0.92,3.0,17.42,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest,-32.9,True,102,47.06,6.15,6.03,8.0,0.77,-6.4,7.23,5.32,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest,-32.9,True,166,50.0,20.95,12.62,9.54,2.2,-2.5,3.63,19.82,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest,-32.9,True,221,49.32,22.81,10.32,7.71,2.96,5.68,3.62,13.51,3
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + Ridge-Logit,-31.2,True,98,51.02,14.76,15.06,6.0,2.46,-6.45,8.02,13.19,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + Ridge-Logit,-31.2,True,163,47.24,11.72,7.19,10.26,1.14,-3.75,-0.28,15.75,1
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + Ridge-Logit,-31.2,True,212,48.58,18.74,8.84,9.43,1.99,5.3,1.53,11.91,3
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest,-30.2,True,89,46.07,7.44,8.36,9.25,0.8,-4.9,5.5,6.84,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest,-30.2,True,154,47.4,11.96,7.77,9.79,1.22,-4.53,5.96,10.53,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest,-30.2,True,200,48.0,18.58,9.29,7.14,2.6,-5.73,9.61,14.7,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + ExtraTrees + Ridge-Logit,-28.4,True,80,43.75,1.28,1.6,7.74,0.17,-6.2,5.24,2.24,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + ExtraTrees + Ridge-Logit,-28.4,True,158,46.84,11.5,7.28,11.0,1.05,-4.74,3.85,12.39,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + ExtraTrees + Ridge-Logit,-28.4,True,200,47.5,17.23,8.62,10.01,1.72,-2.66,6.69,13.2,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + RandomForest + Ridge-Logit,-28.9,True,94,46.81,5.97,6.35,7.0,0.85,-6.95,9.1,3.82,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + RandomForest + Ridge-Logit,-28.9,True,164,48.17,13.69,8.35,9.62,1.42,-8.27,4.89,17.07,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + RandomForest + Ridge-Logit,-28.9,True,208,47.6,13.94,6.7,8.17,1.71,-2.79,4.4,12.33,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-30.5,True,86,44.19,3.36,3.91,7.74,0.43,-2.25,4.31,1.3,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-30.5,True,161,49.69,21.29,13.22,11.54,1.84,-1.42,4.47,18.24,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-30.5,True,209,49.76,25.36,12.13,11.26,2.25,2.68,0.43,22.25,3
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-30.5,True,102,48.04,9.88,9.69,9.16,1.08,-3.0,11.08,1.8,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-30.5,True,175,48.57,15.54,8.88,10.54,1.47,-1.74,0.12,17.16,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-30.5,True,227,49.34,21.97,9.68,10.26,2.14,4.94,-0.97,18.0,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-28.8,True,103,51.46,17.1,16.6,6.23,2.74,-1.99,8.87,10.22,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-28.8,True,166,46.99,10.15,6.11,12.54,0.81,-4.1,-1.39,15.64,1
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-28.8,True,222,48.65,20.04,9.03,14.26,1.41,2.74,1.01,16.29,3
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-27.8,True,89,47.19,10.18,11.44,6.75,1.51,-0.5,4.31,6.37,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-27.8,True,156,47.44,12.99,8.33,9.85,1.32,-4.54,10.05,7.48,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-27.8,True,205,48.78,22.31,10.88,10.26,2.17,-4.75,12.99,14.07,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-26.0,True,79,44.3,2.52,3.19,8.77,0.29,-2.8,4.05,1.27,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-26.0,True,164,50.61,26.56,16.2,9.0,2.95,-0.69,9.25,18.0,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-26.0,True,214,47.66,19.51,9.12,12.44,1.57,-1.7,4.04,17.17,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-26.5,True,94,48.94,10.66,11.34,10.05,1.06,-0.95,9.76,1.85,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-26.5,True,173,47.4,12.71,7.35,10.0,1.27,-5.05,2.06,15.7,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-26.5,True,223,45.74,7.48,3.35,12.72,0.59,-5.11,1.81,10.78,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.9,True,87,43.68,2.38,2.74,7.56,0.31,-1.2,2.31,1.27,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.9,True,160,46.88,9.0,5.62,11.02,0.82,-2.82,4.27,7.55,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.9,True,213,44.6,1.2,0.56,14.96,0.08,0.44,-0.12,0.88,2
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.2,True,76,44.74,3.47,4.57,7.74,0.45,-2.3,4.05,1.72,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.2,True,160,46.88,10.61,6.63,12.97,0.82,0.8,-1.64,11.45,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.2,True,210,47.62,17.2,8.19,12.71,1.35,5.03,1.38,10.79,3
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.2,True,93,47.31,7.01,7.54,10.6,0.66,-3.05,7.76,2.3,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.2,True,179,47.49,11.08,6.19,9.71,1.14,-0.61,0.6,11.09,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.2,True,231,48.05,16.8,7.27,13.71,1.23,5.24,0.03,11.53,3
+Totals_X79_hl3.5,4,OPT_A,XGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-25.7,True,80,46.25,6.59,8.24,6.25,1.05,-2.8,7.24,2.15,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-25.7,True,158,43.04,-2.27,-1.44,15.84,-0.14,-6.82,0.16,4.39,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-25.7,True,201,45.27,5.09,2.53,11.45,0.44,-3.71,1.88,6.92,2
+Totals_X79_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-30.4,True,81,45.68,4.73,5.84,8.24,0.57,-2.49,5.82,1.4,2
+Totals_X79_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-30.4,True,158,50.63,25.02,15.84,9.54,2.62,-0.05,9.12,15.95,2
+Totals_X79_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-30.4,True,212,50.0,26.73,12.61,7.38,3.62,2.65,5.38,18.7,3
+Totals_X79_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-30.4,True,97,50.52,12.98,13.38,7.93,1.64,-2.66,11.74,3.9,2
+Totals_X79_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-30.4,True,171,49.12,17.05,9.97,8.56,1.99,-3.15,6.12,14.08,2
+Totals_X79_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-30.4,True,228,48.68,19.13,8.39,7.71,2.48,2.55,2.25,14.33,3
+Totals_X79_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-28.8,True,95,52.63,17.12,18.02,6.0,2.85,-5.72,11.02,11.82,2
+Totals_X79_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-28.8,True,169,48.52,15.19,8.99,11.54,1.32,-0.34,1.12,14.41,2
+Totals_X79_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-28.8,True,223,47.98,16.18,7.26,15.26,1.06,3.54,-1.02,13.66,2
+Totals_X79_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-27.7,True,83,48.19,10.55,12.71,6.25,1.69,-0.74,5.82,5.47,2
+Totals_X79_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-27.7,True,153,47.71,11.78,7.7,11.77,1.0,-5.66,9.96,7.48,2
+Totals_X79_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-27.7,True,203,48.28,17.65,8.69,10.75,1.64,-8.75,13.75,12.65,2
+Totals_X79_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-26.0,True,75,42.67,-1.28,-1.71,10.33,-0.12,-5.2,4.05,-0.13,1
+Totals_X79_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-26.0,True,157,51.59,27.32,17.4,9.0,3.04,-1.61,10.8,18.13,2
+Totals_X79_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-26.0,True,209,47.85,17.54,8.39,9.61,1.83,-5.62,6.62,16.54,2
+Totals_X79_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-26.4,True,88,47.73,6.14,6.98,8.61,0.71,-5.22,8.91,2.45,2
+Totals_X79_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-26.4,True,167,49.7,18.48,11.07,7.45,2.48,-1.2,7.66,12.02,2
+Totals_X79_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-26.4,True,214,45.79,4.71,2.2,8.72,0.54,-5.88,0.25,10.34,2
+Totals_X79_hl3.5,4,OPT_A,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.9,True,80,46.25,5.95,7.44,6.62,0.9,-1.24,4.82,2.37,2
+Totals_X79_hl3.5,4,OPT_B,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.9,True,159,47.8,12.08,7.6,10.14,1.19,0.21,4.3,7.57,3
+Totals_X79_hl3.5,4,OPT_C,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.9,True,210,45.24,3.23,1.54,12.08,0.27,-2.39,-0.35,5.97,1
+Totals_X79_hl3.5,4,OPT_A,LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.3,True,72,45.83,3.92,5.44,7.74,0.51,-3.45,5.05,2.32,2
+Totals_X79_hl3.5,4,OPT_B,LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.3,True,157,48.41,15.53,9.89,9.71,1.6,-0.37,3.02,12.88,2
+Totals_X79_hl3.5,4,OPT_C,LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.3,True,206,47.09,13.57,6.59,13.74,0.99,6.38,-1.15,8.34,2
+Totals_X79_hl3.5,4,OPT_A,LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.3,True,89,49.44,9.39,10.55,7.16,1.31,-4.42,8.91,4.9,2
+Totals_X79_hl3.5,4,OPT_B,LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.3,True,173,49.13,16.21,9.37,8.0,2.03,-0.31,5.11,11.41,2
+Totals_X79_hl3.5,4,OPT_C,LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.3,True,227,48.02,17.28,7.61,11.71,1.48,9.37,-2.22,10.13,2
+Totals_X79_hl3.5,4,OPT_A,LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-25.7,True,73,47.95,8.04,11.01,6.25,1.29,-3.95,8.24,3.75,2
+Totals_X79_hl3.5,4,OPT_B,LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-25.7,True,155,43.23,-2.79,-1.8,14.18,-0.2,-8.66,3.98,1.89,2
+Totals_X79_hl3.5,4,OPT_C,LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-25.7,True,190,45.26,4.91,2.58,8.6,0.57,-2.79,2.31,5.39,2
+Totals_X79_hl3.5,4,OPT_A,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-27.4,True,85,48.24,10.93,12.86,8.09,1.35,1.81,8.22,0.9,3
+Totals_X79_hl3.5,4,OPT_B,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-27.4,True,163,47.24,9.91,6.08,12.8,0.77,-1.59,3.01,8.49,2
+Totals_X79_hl3.5,4,OPT_C,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-27.4,True,216,46.3,8.28,3.83,13.67,0.61,2.06,-4.22,10.44,2
+Totals_X79_hl3.5,4,OPT_A,CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-25.7,True,78,47.44,7.68,9.85,9.89,0.78,-1.4,7.45,1.63,2
+Totals_X79_hl3.5,4,OPT_B,CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-25.7,True,163,49.08,17.9,10.98,11.23,1.59,2.14,4.01,11.75,3
+Totals_X79_hl3.5,4,OPT_C,CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-25.7,True,214,45.33,4.92,2.3,15.93,0.31,0.55,-5.0,9.37,2
+Totals_X79_hl3.5,4,OPT_A,CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-25.7,True,95,51.58,14.85,15.63,11.36,1.31,-0.26,14.18,0.93,2
+Totals_X79_hl3.5,4,OPT_B,CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-25.7,True,180,47.22,10.5,5.83,11.2,0.94,1.35,-2.17,11.32,2
+Totals_X79_hl3.5,4,OPT_C,CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-25.7,True,234,45.73,4.79,2.05,13.99,0.34,-0.6,-4.21,9.6,1
+Totals_X79_hl3.5,4,OPT_A,CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-23.1,True,77,48.05,8.33,10.82,7.68,1.08,-0.9,7.45,1.78,2
+Totals_X79_hl3.5,4,OPT_B,CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-23.1,True,163,46.63,10.77,6.61,11.29,0.95,-2.82,7.09,6.5,2
+Totals_X79_hl3.5,4,OPT_C,CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-23.1,True,211,44.08,0.33,0.16,15.46,0.02,-8.45,-3.68,12.46,1
+Totals_X79_hl3.5,4,OPT_A,XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-24.8,True,88,45.45,3.96,4.5,9.42,0.42,-1.27,4.0,1.23,2
+Totals_X79_hl3.5,4,OPT_B,XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-24.8,True,169,46.75,9.38,5.55,13.56,0.69,-0.08,4.94,4.52,2
+Totals_X79_hl3.5,4,OPT_C,XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-24.8,True,222,45.95,7.28,3.28,14.11,0.52,5.59,0.07,1.62,3
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-31.7,True,147,49.66,21.25,14.46,9.54,2.23,-2.43,6.72,16.96,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-31.7,True,195,49.74,25.0,12.82,8.13,3.08,-0.77,7.06,18.71,2
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-31.7,True,215,49.77,26.52,12.33,7.55,3.51,3.65,3.64,19.23,3
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-31.7,True,152,49.34,17.45,11.48,10.77,1.62,-4.51,3.7,18.26,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-31.7,True,208,49.04,20.98,10.09,8.71,2.41,-0.61,4.51,17.08,2
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-31.7,True,223,48.88,20.37,9.13,8.94,2.28,-1.73,1.51,20.59,2
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-30.4,True,150,46.67,8.35,5.57,10.54,0.79,-4.71,-0.81,13.87,1
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-30.4,True,200,50.0,24.86,12.43,9.71,2.56,-0.57,5.83,19.6,2
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-30.4,True,222,49.1,23.01,10.36,11.71,1.96,1.02,4.79,17.2,3
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-29.5,True,140,47.86,12.79,9.14,11.5,1.11,-7.49,9.8,10.48,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-29.5,True,196,50.51,27.34,13.95,9.75,2.8,-3.84,13.72,17.46,2
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-29.5,True,214,49.53,25.23,11.79,10.54,2.39,-5.63,12.14,18.72,2
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-28.1,True,145,50.34,21.8,15.03,8.0,2.73,-4.65,9.6,16.85,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-28.1,True,196,49.49,23.56,12.02,9.45,2.49,-1.78,12.16,13.18,2
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-28.1,True,214,49.07,23.66,11.06,9.61,2.46,-1.57,12.53,12.7,2
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-28.5,True,152,50.66,23.29,15.32,8.67,2.69,-2.92,7.64,18.57,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-28.5,True,205,49.27,23.28,11.36,8.45,2.76,1.68,8.05,13.55,3
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-28.5,True,222,47.75,17.33,7.81,10.56,1.64,-0.27,4.45,13.15,2
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-31.4,True,135,48.89,15.81,11.71,10.34,1.53,-2.13,7.02,10.92,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-31.4,True,190,47.37,13.64,7.18,10.25,1.33,-2.27,0.91,15.0,2
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-31.4,True,217,47.47,15.95,7.35,8.55,1.87,3.5,0.59,11.86,3
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-30.1,True,133,48.12,13.57,10.2,9.26,1.47,-2.59,2.56,13.6,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-30.1,True,190,47.89,15.64,8.23,12.26,1.28,-0.26,-1.0,16.9,1
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-30.1,True,211,48.34,19.51,9.25,10.98,1.78,4.29,4.26,10.96,3
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-30.2,True,142,48.59,13.57,9.56,10.22,1.33,-5.47,4.47,14.57,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-30.2,True,197,48.22,15.8,8.02,12.63,1.25,1.06,-1.35,16.09,2
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-30.2,True,221,48.42,18.55,8.39,11.98,1.55,5.48,0.6,12.47,3
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-28.0,True,130,44.62,2.85,2.19,11.89,0.24,-6.4,2.36,6.89,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-28.0,True,187,47.59,13.85,7.41,8.84,1.57,-3.1,4.4,12.55,2
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-28.0,True,206,46.6,11.2,5.44,8.56,1.31,-3.73,4.38,10.55,2
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.5,True,135,49.63,17.27,12.79,9.45,1.83,-3.14,8.99,11.42,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.5,True,197,46.7,10.31,5.23,12.54,0.82,-0.27,-3.51,14.09,1
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.5,True,220,47.73,17.08,7.76,11.26,1.52,4.22,-0.83,13.69,2
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.2,True,137,49.64,17.46,12.74,9.54,1.83,-1.54,4.53,14.47,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.2,True,189,47.09,12.44,6.58,15.54,0.8,-0.21,-3.11,15.76,1
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.2,True,209,47.37,14.71,7.04,14.26,1.03,-0.58,-0.27,15.56,1
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.2,True,150,48.67,14.58,9.72,9.54,1.53,-1.05,1.61,14.02,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.2,True,197,47.21,10.77,5.47,14.54,0.74,-0.6,-4.88,16.25,1
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.2,True,224,46.88,11.04,4.93,14.26,0.77,-0.1,-2.27,13.41,1
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-26.1,True,134,48.51,15.8,11.79,8.84,1.79,-0.75,8.61,7.94,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-26.1,True,201,45.27,4.75,2.36,13.0,0.37,-5.46,-2.77,12.98,1
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-26.1,True,215,45.58,7.11,3.31,12.72,0.56,-3.83,-0.3,11.24,1
+Totals_X79_hl3.5,5,OPT_A,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-27.7,True,141,45.39,4.22,2.99,12.58,0.34,-3.42,3.25,4.39,2
+Totals_X79_hl3.5,5,OPT_B,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-27.7,True,193,46.11,8.16,4.23,11.23,0.73,0.51,-0.05,7.7,2
+Totals_X79_hl3.5,5,OPT_C,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-27.7,True,216,45.37,6.21,2.88,13.86,0.45,0.51,0.02,5.68,3
+Totals_X79_hl3.5,5,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.4,True,132,50.0,18.35,13.9,9.27,1.98,-0.21,9.14,9.42,2
+Totals_X79_hl3.5,5,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.4,True,191,47.12,11.46,6.0,9.47,1.21,-5.91,0.54,16.83,2
+Totals_X79_hl3.5,5,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-29.4,True,220,47.73,16.38,7.45,8.83,1.86,1.99,0.49,13.9,3
+Totals_X79_hl3.5,5,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.2,True,133,51.88,23.61,17.75,7.54,3.13,0.54,9.19,13.88,3
+Totals_X79_hl3.5,5,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.2,True,190,47.37,13.3,7.0,12.99,1.02,-1.81,-0.56,15.67,1
+Totals_X79_hl3.5,5,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-28.2,True,213,47.42,15.05,7.07,13.99,1.08,3.59,-1.0,12.46,2
+Totals_X79_hl3.5,5,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.2,True,148,50.0,18.24,12.32,7.54,2.42,0.6,7.12,10.52,3
+Totals_X79_hl3.5,5,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.2,True,198,45.96,4.73,2.39,15.91,0.3,-0.65,-6.88,12.26,1
+Totals_X79_hl3.5,5,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-28.2,True,222,46.85,10.13,4.56,16.54,0.61,3.64,-4.55,11.04,2
+Totals_X79_hl3.5,5,OPT_A,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-26.0,True,134,48.51,14.1,10.52,10.34,1.36,-1.61,10.27,5.44,2
+Totals_X79_hl3.5,5,OPT_B,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-26.0,True,189,47.62,13.72,7.26,9.58,1.43,-6.92,6.94,13.7,2
+Totals_X79_hl3.5,5,OPT_C,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-26.0,True,206,46.6,10.65,5.17,8.53,1.25,-6.29,5.5,11.44,2
+Totals_X79_hl3.5,5,OPT_A,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-27.7,True,140,45.71,5.27,3.76,12.08,0.44,-3.53,4.91,3.89,2
+Totals_X79_hl3.5,5,OPT_B,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-27.7,True,184,46.74,9.58,5.21,9.86,0.97,2.58,2.95,4.05,3
+Totals_X79_hl3.5,5,OPT_C,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-27.7,True,212,46.7,12.69,5.99,14.86,0.85,7.64,4.02,1.03,3
+Totals_X79_hl3.5,5,OPT_A,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-25.6,True,142,47.89,11.75,8.27,11.86,0.99,0.58,7.5,3.67,3
+Totals_X79_hl3.5,5,OPT_B,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-25.6,True,194,45.36,4.49,2.31,16.54,0.27,0.58,-5.04,8.95,2
+Totals_X79_hl3.5,5,OPT_C,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-25.6,True,220,44.09,-1.03,-0.47,17.08,-0.06,-0.9,-5.48,5.35,1
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary,-7.4,True,184,41.85,-1.46,-0.79,18.17,-0.08,-10.66,-0.5,9.7,1
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary,-7.4,True,261,44.06,12.16,4.66,19.44,0.63,0.74,-0.84,12.26,2
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary,-7.4,True,304,44.08,12.7,4.18,14.24,0.89,3.93,1.31,7.46,3
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees,-10.5,True,180,41.67,0.85,0.47,18.71,0.05,-10.79,1.35,10.29,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees,-10.5,True,272,42.65,4.48,1.65,16.52,0.27,0.54,-1.92,5.86,2
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees,-10.5,True,309,42.72,4.86,1.57,18.27,0.27,4.38,-4.35,4.83,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest,-9.3,True,192,43.75,7.49,3.9,18.9,0.4,-9.67,3.18,13.98,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest,-9.3,True,268,43.28,7.52,2.81,18.19,0.41,2.54,-4.59,9.57,2
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest,-9.3,True,304,43.75,10.5,3.45,17.88,0.59,7.48,-1.81,4.83,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + Ridge-Logit,-6.3,True,182,41.76,0.36,0.2,19.17,0.02,-6.58,-0.37,7.31,1
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + Ridge-Logit,-6.3,True,264,41.67,-3.43,-1.3,21.76,-0.16,-2.41,-7.4,6.38,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + Ridge-Logit,-6.3,True,317,41.64,-5.72,-1.8,22.73,-0.25,0.27,-7.14,1.15,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees,-9.6,True,159,43.4,9.29,5.84,15.17,0.61,-3.47,2.22,10.54,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees,-9.6,True,262,43.89,13.37,5.1,16.59,0.81,-1.63,3.55,11.45,2
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees,-9.6,True,310,44.84,23.23,7.49,15.47,1.5,7.94,3.0,12.29,3
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest,-8.2,True,179,44.13,10.39,5.8,16.17,0.64,-3.65,1.24,12.8,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest,-8.2,True,253,44.27,13.3,5.26,20.64,0.64,-0.53,-2.56,16.39,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest,-8.2,True,315,44.13,15.1,4.79,18.95,0.8,2.79,-0.81,13.12,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + Ridge-Logit,-5.4,True,161,43.48,6.98,4.34,17.17,0.41,-4.48,2.61,8.85,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + Ridge-Logit,-5.4,True,251,42.63,4.02,1.6,18.45,0.22,-1.68,-1.84,7.54,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + Ridge-Logit,-5.4,True,319,43.57,10.02,3.14,20.04,0.5,7.66,-4.8,7.16,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest,-11.3,True,183,43.17,8.84,4.83,18.17,0.49,-5.17,0.89,13.12,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest,-11.3,True,258,43.41,10.39,4.03,16.55,0.63,-1.49,-0.84,12.72,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest,-11.3,True,315,43.17,11.25,3.57,16.73,0.67,5.82,1.81,3.62,3
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + ExtraTrees + Ridge-Logit,-8.3,True,166,43.37,8.17,4.92,16.17,0.51,-2.34,0.61,9.9,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + ExtraTrees + Ridge-Logit,-8.3,True,260,41.15,-2.91,-1.12,17.52,-0.17,-3.5,-2.44,3.03,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + ExtraTrees + Ridge-Logit,-8.3,True,323,42.11,2.59,0.8,19.8,0.13,5.32,-5.8,3.07,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + LGB-Poisson + RandomForest + Ridge-Logit,-7.2,True,170,43.53,7.4,4.35,17.17,0.43,-5.83,1.63,11.6,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + LGB-Poisson + RandomForest + Ridge-Logit,-7.2,True,257,41.63,-1.76,-0.68,19.94,-0.09,-0.32,-5.74,4.3,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + LGB-Poisson + RandomForest + Ridge-Logit,-7.2,True,320,42.5,2.64,0.83,20.65,0.13,6.66,-4.6,0.58,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-9.7,True,157,42.68,4.79,3.05,13.59,0.35,-8.58,3.48,9.89,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-9.7,True,262,43.13,6.07,2.32,18.44,0.33,-3.37,-0.73,10.17,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-9.7,True,303,43.56,10.75,3.55,21.49,0.5,3.26,-3.35,10.84,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-8.2,True,178,43.26,4.8,2.7,15.9,0.3,-8.46,1.5,11.76,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-8.2,True,257,43.58,7.55,2.94,19.09,0.4,-4.16,-4.64,16.35,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-8.2,True,316,44.3,14.24,4.51,21.08,0.68,3.06,-3.4,14.58,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-5.3,True,161,44.1,8.45,5.25,15.91,0.53,-6.22,2.5,12.17,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-5.3,True,257,40.47,-10.59,-4.12,18.76,-0.56,-7.89,-4.31,1.61,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-5.3,True,317,42.59,0.84,0.26,21.36,0.04,-1.91,-0.44,3.19,1
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-11.4,True,181,42.54,4.42,2.44,15.99,0.28,-11.18,4.7,10.9,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-11.4,True,254,42.13,1.79,0.7,19.26,0.09,-4.78,-5.2,11.77,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-11.4,True,297,42.09,1.51,0.51,20.97,0.07,-0.6,-6.0,8.11,1
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-8.3,True,167,43.71,8.94,5.35,12.36,0.72,-6.28,6.42,8.8,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-8.3,True,260,39.62,-13.98,-5.38,23.93,-0.58,-6.24,-11.85,4.11,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-8.3,True,315,40.0,-15.45,-4.9,27.32,-0.57,1.73,-15.98,-1.2,1
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-7.2,True,172,44.19,9.63,5.6,14.78,0.65,-8.47,5.44,12.66,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-7.2,True,261,39.85,-15.24,-5.84,24.02,-0.63,-6.75,-10.92,2.43,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-7.2,True,314,42.36,0.11,0.04,22.6,0.0,3.08,-7.78,4.81,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-10.1,True,171,43.86,10.87,6.36,14.29,0.76,-5.21,3.85,12.23,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-10.1,True,263,44.49,18.26,6.94,17.07,1.07,2.44,3.84,11.98,3
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-10.1,True,308,42.21,1.09,0.35,19.21,0.06,-5.65,-1.4,8.14,1
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-7.2,True,152,44.74,11.83,7.78,12.91,0.92,-2.68,5.85,8.66,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-7.2,True,254,42.52,5.26,2.07,15.61,0.34,-5.45,0.84,9.87,2
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-7.2,True,320,41.56,-4.62,-1.44,23.03,-0.2,0.76,-6.94,1.56,2
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-5.8,True,163,44.17,8.77,5.38,13.91,0.63,-6.17,3.87,11.07,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-5.8,True,269,43.87,11.32,4.21,17.07,0.66,-0.72,2.63,9.41,2
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-5.8,True,325,42.15,-1.17,-0.36,21.61,-0.05,-3.03,-3.72,5.58,1
+Totals_X69_hl3.5,4,OPT_A,XGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-8.8,True,173,43.93,9.98,5.77,13.36,0.75,-4.48,4.79,9.67,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-8.8,True,266,40.98,-4.74,-1.78,20.24,-0.23,-7.17,-4.34,6.77,1
+Totals_X69_hl3.5,4,OPT_C,XGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-8.8,True,317,40.69,-9.12,-2.88,25.05,-0.36,-0.07,-6.3,-2.75,0
+Totals_X69_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-7.9,True,154,42.86,5.34,3.47,12.71,0.42,-8.44,4.68,9.1,2
+Totals_X69_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-7.9,True,255,43.92,12.23,4.8,15.59,0.78,-0.52,3.81,8.94,2
+Totals_X69_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-7.9,True,311,43.73,12.99,4.18,17.03,0.76,4.71,-0.54,8.82,2
+Totals_X69_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-6.4,True,171,42.69,2.73,1.6,16.17,0.17,-9.32,1.24,10.81,2
+Totals_X69_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-6.4,True,251,45.02,15.18,6.05,16.63,0.91,1.09,0.97,13.12,3
+Totals_X69_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-6.4,True,313,44.09,13.31,4.25,19.23,0.69,5.14,0.9,7.27,3
+Totals_X69_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-3.6,True,157,43.31,6.28,4.0,14.71,0.43,-6.38,3.7,8.96,2
+Totals_X69_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-3.6,True,254,41.73,-3.16,-1.24,19.54,-0.16,-5.74,-3.58,6.16,1
+Totals_X69_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-3.6,True,324,42.28,-1.39,-0.43,21.9,-0.06,2.24,-5.17,1.54,2
+Totals_X69_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-9.6,True,172,42.44,3.96,2.3,18.17,0.22,-11.04,3.89,11.11,2
+Totals_X69_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-9.6,True,255,42.75,4.86,1.91,17.44,0.28,-1.5,-3.28,9.64,1
+Totals_X69_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-9.6,True,308,42.53,4.39,1.43,17.97,0.24,5.89,-7.01,5.51,2
+Totals_X69_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-6.6,True,163,44.17,11.24,6.9,13.71,0.82,-3.84,6.07,9.01,2
+Totals_X69_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-6.6,True,256,39.84,-12.86,-5.02,23.25,-0.55,-8.39,-9.55,5.08,1
+Totals_X69_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-6.6,True,322,41.61,-3.95,-1.23,22.14,-0.18,6.65,-12.33,1.73,2
+Totals_X69_hl3.5,4,OPT_A,LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-5.5,True,165,43.64,7.71,4.67,17.17,0.45,-8.63,4.63,11.71,2
+Totals_X69_hl3.5,4,OPT_B,LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-5.5,True,252,40.87,-7.85,-3.12,21.72,-0.36,-6.4,-9.01,7.56,1
+Totals_X69_hl3.5,4,OPT_C,LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-5.5,True,320,41.88,-3.95,-1.23,27.18,-0.15,4.06,-12.08,4.07,2
+Totals_X69_hl3.5,4,OPT_A,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-8.3,True,165,43.03,8.12,4.92,14.29,0.57,-6.82,5.03,9.91,2
+Totals_X69_hl3.5,4,OPT_B,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-8.3,True,266,44.36,17.77,6.68,17.76,1.0,2.99,5.4,9.38,3
+Totals_X69_hl3.5,4,OPT_C,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-8.3,True,314,44.27,16.32,5.2,19.21,0.85,2.59,2.5,11.23,3
+Totals_X69_hl3.5,4,OPT_A,LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-5.5,True,150,44.67,12.36,8.24,11.71,1.06,-3.84,7.49,8.71,2
+Totals_X69_hl3.5,4,OPT_B,LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-5.5,True,257,41.63,-0.24,-0.09,15.76,-0.02,-5.75,1.69,3.82,2
+Totals_X69_hl3.5,4,OPT_C,LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-5.5,True,327,41.9,-2.2,-0.67,24.46,-0.09,7.25,-8.55,-0.9,1
+Totals_X69_hl3.5,4,OPT_A,LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-4.1,True,159,43.4,6.68,4.2,14.17,0.47,-6.33,4.05,8.96,2
+Totals_X69_hl3.5,4,OPT_B,LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-4.1,True,262,43.51,8.87,3.39,17.16,0.52,-3.62,4.71,7.78,2
+Totals_X69_hl3.5,4,OPT_C,LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-4.1,True,326,43.56,9.07,2.78,21.21,0.43,6.83,-4.43,6.67,2
+Totals_X69_hl3.5,4,OPT_A,LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-7.1,True,165,43.64,8.95,5.42,15.17,0.59,-6.19,4.42,10.72,2
+Totals_X69_hl3.5,4,OPT_B,LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-7.1,True,264,41.29,-2.37,-0.9,18.78,-0.13,-2.92,-2.69,3.24,1
+Totals_X69_hl3.5,4,OPT_C,LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-7.1,True,319,40.75,-10.02,-3.14,28.27,-0.35,1.68,-8.74,-2.96,1
+Totals_X69_hl3.5,4,OPT_A,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-8.3,True,166,42.17,2.54,1.53,14.65,0.17,-9.64,1.48,10.7,2
+Totals_X69_hl3.5,4,OPT_B,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-8.3,True,264,44.7,17.07,6.47,15.16,1.13,-1.26,7.3,11.03,2
+Totals_X69_hl3.5,4,OPT_C,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-8.3,True,313,43.77,12.83,4.1,18.76,0.68,1.12,1.85,9.86,3
+Totals_X69_hl3.5,4,OPT_A,CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-5.4,True,154,45.45,14.63,9.5,10.45,1.4,-1.7,5.94,10.39,2
+Totals_X69_hl3.5,4,OPT_B,CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-5.4,True,257,40.86,-6.55,-2.55,17.16,-0.38,-11.88,0.8,4.53,2
+Totals_X69_hl3.5,4,OPT_C,CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-5.4,True,320,42.5,-0.03,-0.01,19.35,-0.0,0.31,-2.53,2.19,2
+Totals_X69_hl3.5,4,OPT_A,CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-4.0,True,163,44.17,8.58,5.26,13.91,0.62,-5.38,1.5,12.46,2
+Totals_X69_hl3.5,4,OPT_B,CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-4.0,True,264,42.42,-0.25,-0.09,16.76,-0.01,-10.64,2.73,7.66,2
+Totals_X69_hl3.5,4,OPT_C,CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-4.0,True,327,43.12,4.29,1.31,20.61,0.21,1.93,-4.51,6.87,2
+Totals_X69_hl3.5,4,OPT_A,CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-7.1,True,171,43.86,9.16,5.36,13.63,0.67,-7.32,5.42,11.06,2
+Totals_X69_hl3.5,4,OPT_B,CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-7.1,True,264,40.53,-8.32,-3.15,18.57,-0.45,-10.78,-2.71,5.17,1
+Totals_X69_hl3.5,4,OPT_C,CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-7.1,True,314,40.45,-13.07,-4.16,26.0,-0.5,-3.11,-8.22,-1.74,0
+Totals_X69_hl3.5,4,OPT_A,XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-5.6,True,171,44.44,12.94,7.57,12.63,1.02,-6.32,10.05,9.21,2
+Totals_X69_hl3.5,4,OPT_B,XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-5.6,True,277,43.32,8.91,3.22,16.88,0.53,-4.52,4.33,9.1,2
+Totals_X69_hl3.5,4,OPT_C,XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-5.6,True,325,42.77,2.45,0.75,20.6,0.12,-0.39,-3.27,6.11,1
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-9.2,True,236,43.22,6.77,2.87,19.99,0.34,-3.18,-0.65,10.6,1
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-9.2,True,291,43.99,14.15,4.86,14.24,0.99,5.15,0.99,8.01,3
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees,-9.2,True,310,43.23,9.78,3.15,17.69,0.55,7.58,-3.55,5.75,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-8.1,True,227,44.93,15.51,6.83,19.64,0.79,-3.48,1.7,17.29,2
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-8.1,True,294,43.2,6.11,2.08,17.89,0.34,2.74,-5.66,9.03,2
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest,-8.1,True,320,44.06,12.84,4.01,16.69,0.77,6.69,-2.65,8.8,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-5.9,True,229,41.92,-1.36,-0.59,19.45,-0.07,-8.8,-1.39,8.83,1
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-5.9,True,291,41.24,-6.37,-2.19,20.39,-0.31,-0.85,-8.68,3.16,1
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + XGB-Binary + Ridge-Logit,-5.9,True,323,42.41,0.13,0.04,23.17,0.01,5.19,-7.53,2.47,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-10.5,True,232,43.1,7.2,3.1,16.63,0.43,-3.69,-1.55,12.44,1
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-10.5,True,293,43.34,8.51,2.9,18.36,0.46,7.33,-5.39,6.57,2
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest,-10.5,True,307,43.0,7.01,2.28,18.34,0.38,7.58,-7.14,6.57,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-8.2,True,229,40.17,-8.68,-3.79,18.44,-0.47,-8.07,-3.36,2.75,1
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-8.2,True,300,42.0,-0.76,-0.25,24.47,-0.03,2.81,-9.85,6.28,2
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + ExtraTrees + Ridge-Logit,-8.2,True,327,41.28,-6.88,-2.1,24.68,-0.28,4.56,-11.72,0.28,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-7.3,True,229,41.48,-3.19,-1.39,19.36,-0.16,-5.01,-5.28,7.1,1
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-7.3,True,298,41.95,-2.17,-0.73,23.85,-0.09,0.98,-10.23,7.08,2
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + CatBoost-Poisson + RandomForest + Ridge-Logit,-7.3,True,322,42.86,3.35,1.04,22.48,0.15,4.66,-8.76,7.45,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-9.7,True,233,45.06,17.75,7.62,18.36,0.97,0.96,0.35,16.44,3
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-9.7,True,299,43.14,10.58,3.54,16.48,0.64,-0.15,2.05,8.68,2
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest,-9.7,True,323,43.34,11.46,3.55,18.48,0.62,2.13,-0.79,10.12,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-7.4,True,224,41.96,1.75,0.78,16.45,0.11,-9.45,1.9,9.3,2
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-7.4,True,292,43.49,12.36,4.23,18.04,0.69,9.0,-3.48,6.84,2
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-7.4,True,320,42.5,3.63,1.13,24.04,0.15,12.23,-12.38,3.78,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-6.4,True,226,43.36,7.87,3.48,17.91,0.44,-5.14,0.44,12.57,2
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-6.4,True,297,43.1,7.63,2.57,18.06,0.42,5.89,-2.79,4.53,2
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-6.4,True,325,43.08,6.41,1.97,21.41,0.3,8.88,-8.31,5.84,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-8.7,True,228,42.54,5.26,2.31,18.81,0.28,-3.25,-2.1,10.61,1
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-8.7,True,301,41.53,-1.05,-0.35,18.34,-0.06,0.04,-3.5,2.41,2
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + LGB-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-8.7,True,326,41.72,-1.23,-0.38,21.84,-0.06,4.3,-6.86,1.33,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-9.7,True,233,43.78,9.26,3.97,17.36,0.53,-3.75,1.09,11.92,2
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-9.7,True,295,43.39,10.19,3.45,19.15,0.53,-0.31,-0.79,11.29,1
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-9.7,True,314,43.63,11.51,3.67,18.75,0.61,3.42,-1.23,9.32,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-7.4,True,226,41.15,-4.12,-1.82,15.9,-0.26,-12.34,-0.73,8.95,1
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-7.4,True,290,42.76,4.9,1.69,19.06,0.26,-0.07,-3.09,8.06,1
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-7.4,True,318,42.14,-0.63,-0.2,20.11,-0.03,0.03,-5.29,4.63,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-6.4,True,228,41.67,-3.29,-1.44,17.36,-0.19,-8.82,-3.19,8.72,1
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-6.4,True,301,42.86,3.45,1.15,18.17,0.19,-1.84,-0.0,5.29,1
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-6.4,True,323,43.03,4.81,1.49,21.06,0.23,2.33,-4.9,7.38,2
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-8.8,True,232,40.09,-10.43,-4.5,22.43,-0.47,-11.61,-6.91,8.09,1
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-8.8,True,297,41.08,-5.93,-2.0,22.24,-0.27,-0.66,-6.52,1.25,1
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-8.8,True,320,41.56,-3.69,-1.15,23.57,-0.16,3.69,-6.21,-1.17,1
+Totals_X69_hl3.5,5,OPT_A,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-7.7,True,237,43.46,11.47,4.84,15.17,0.76,-2.74,2.01,12.2,2
+Totals_X69_hl3.5,5,OPT_B,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-7.7,True,303,42.9,5.76,1.9,18.33,0.31,-0.88,2.32,4.32,2
+Totals_X69_hl3.5,5,OPT_C,XGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-7.7,True,324,42.28,1.22,0.38,21.64,0.06,0.92,-2.48,2.78,2
+Totals_X69_hl3.5,5,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-8.3,True,228,44.3,12.17,5.34,15.9,0.77,-2.5,3.44,11.23,2
+Totals_X69_hl3.5,5,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-8.3,True,301,44.85,20.66,6.86,16.94,1.22,4.15,3.22,13.29,3
+Totals_X69_hl3.5,5,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest,-8.3,True,327,44.04,14.79,4.52,19.94,0.74,6.83,-2.62,10.58,2
+Totals_X69_hl3.5,5,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-6.1,True,217,41.94,0.09,0.04,15.45,0.01,-10.44,2.16,8.37,2
+Totals_X69_hl3.5,5,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-6.1,True,297,42.09,0.58,0.2,19.41,0.03,2.98,-6.85,4.45,2
+Totals_X69_hl3.5,5,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + ExtraTrees + Ridge-Logit,-6.1,True,321,42.37,0.47,0.15,22.41,0.02,5.94,-11.75,6.28,2
+Totals_X69_hl3.5,5,OPT_A,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-5.0,True,218,42.66,1.94,0.89,15.81,0.12,-9.52,2.16,9.3,2
+Totals_X69_hl3.5,5,OPT_B,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-5.0,True,302,42.72,2.74,0.91,19.81,0.14,1.81,-4.99,5.92,2
+Totals_X69_hl3.5,5,OPT_C,LGB-Poisson + CatBoost-Poisson + XGB-Binary + RandomForest + Ridge-Logit,-5.0,True,325,42.46,-0.05,-0.02,23.01,-0.0,5.68,-10.19,4.46,2
+Totals_X69_hl3.5,5,OPT_A,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-7.4,True,224,41.07,-4.5,-2.01,16.48,-0.27,-10.26,-2.01,7.77,1
+Totals_X69_hl3.5,5,OPT_B,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-7.4,True,301,41.2,-5.17,-1.72,21.7,-0.24,0.69,-7.23,1.37,2
+Totals_X69_hl3.5,5,OPT_C,LGB-Poisson + CatBoost-Poisson + ExtraTrees + RandomForest + Ridge-Logit,-7.4,True,324,41.98,-1.62,-0.5,21.76,-0.07,4.85,-5.39,-1.08,1
+Totals_X69_hl3.5,5,OPT_A,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-6.4,True,234,42.31,4.85,2.07,16.17,0.3,-6.74,2.92,8.67,2
+Totals_X69_hl3.5,5,OPT_B,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-6.4,True,306,43.46,10.14,3.31,18.21,0.56,6.92,0.61,2.61,3
+Totals_X69_hl3.5,5,OPT_C,LGB-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-6.4,True,326,42.33,1.57,0.48,22.58,0.07,8.18,-7.39,0.78,2
+Totals_X69_hl3.5,5,OPT_A,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-6.3,True,233,42.49,3.01,1.29,16.09,0.19,-13.08,6.47,9.62,2
+Totals_X69_hl3.5,5,OPT_B,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-6.3,True,298,42.95,4.85,1.63,19.16,0.25,0.16,-0.44,5.13,2
+Totals_X69_hl3.5,5,OPT_C,CatBoost-Poisson + XGB-Binary + ExtraTrees + RandomForest + Ridge-Logit,-6.3,True,319,42.01,-2.83,-0.89,23.51,-0.12,0.89,-5.31,1.59,2
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit,-49.0,True,73,64.38,25.63,35.11,3.0,8.54,9.25,7.04,9.34,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit,-49.0,True,139,58.27,30.42,21.88,4.61,6.6,14.09,12.04,4.29,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit,-49.0,True,193,57.51,37.58,19.47,6.65,5.65,17.61,13.46,6.51,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet,-48.6,True,73,63.01,23.53,32.23,4.0,5.88,8.15,7.13,8.25,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet,-48.6,True,145,56.55,25.98,17.92,7.58,3.43,11.76,11.9,2.32,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet,-48.6,True,196,54.59,26.21,13.37,9.65,2.72,16.73,6.99,2.49,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary,-44.9,True,82,62.2,24.79,30.23,3.08,8.05,6.28,5.91,12.6,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary,-44.9,True,144,56.25,25.09,17.42,7.83,3.2,15.37,3.44,6.28,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary,-44.9,True,205,54.15,25.21,12.3,6.73,3.75,14.85,4.77,5.59,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary,-43.1,True,80,58.75,18.27,22.84,4.85,3.77,4.91,8.06,5.3,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary,-43.1,True,150,59.33,35.66,23.77,8.58,4.16,18.06,13.06,4.54,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary,-43.1,True,209,53.11,21.27,10.18,13.63,1.56,16.76,7.96,-3.45,2
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + LGB-Binary,-42.4,True,74,59.46,18.27,24.69,3.87,4.72,6.28,3.64,8.35,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + LGB-Binary,-42.4,True,151,56.95,28.43,18.83,7.66,3.71,13.32,12.09,3.02,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + LGB-Binary,-42.4,True,208,52.4,18.4,8.85,13.7,1.34,15.32,8.04,-4.96,2
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet,-50.1,True,88,59.09,21.38,24.3,3.0,7.13,7.2,7.47,6.71,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet,-50.1,True,154,55.84,24.43,15.86,5.59,4.37,13.59,6.68,4.16,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet,-50.1,True,219,53.88,24.87,11.36,8.98,2.77,16.43,3.94,4.5,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary,-47.3,True,75,64.0,25.96,34.61,3.08,8.43,9.3,6.88,9.78,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary,-47.3,True,153,57.52,29.54,19.31,5.7,5.18,14.91,6.58,8.05,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary,-47.3,True,213,55.4,30.61,14.37,5.99,5.11,18.23,2.64,9.74,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary,-45.7,True,72,59.72,18.52,25.72,3.0,6.17,7.93,8.11,2.48,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary,-45.7,True,154,57.79,30.8,20.0,4.73,6.51,17.63,5.81,7.36,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary,-45.7,True,219,54.79,28.55,13.04,6.89,4.14,16.09,3.87,8.59,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + LGB-Binary,-44.9,True,66,60.61,17.96,27.21,3.87,4.64,8.3,4.57,5.09,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + LGB-Binary,-44.9,True,154,55.19,23.1,15.0,6.61,3.49,10.95,5.81,6.34,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + LGB-Binary,-44.9,True,218,55.96,33.99,15.59,6.71,5.07,18.6,6.73,8.66,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary,-47.2,True,78,61.54,22.96,29.44,3.78,6.07,8.3,5.97,8.69,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary,-47.2,True,152,54.61,20.39,13.41,6.01,3.39,8.69,6.61,5.09,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary,-47.2,True,206,54.37,25.98,12.61,7.8,3.33,14.61,5.7,5.67,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary,-45.5,True,74,59.46,18.61,25.15,4.75,3.92,7.93,7.2,3.48,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary,-45.5,True,156,55.13,22.95,14.71,8.68,2.64,11.77,6.87,4.31,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary,-45.5,True,209,52.15,16.38,7.84,8.01,2.04,14.11,-2.1,4.37,2
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + LGB-Binary,-44.7,True,68,57.35,13.86,20.38,3.87,3.58,6.2,3.66,4.0,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + LGB-Binary,-44.7,True,156,54.49,20.85,13.37,8.58,2.43,8.77,5.67,6.41,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + LGB-Binary,-44.7,True,210,54.29,26.85,12.79,9.52,2.82,16.48,4.64,5.73,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary,-41.1,True,81,59.26,19.51,24.09,4.87,4.01,9.16,2.61,7.74,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary,-41.1,True,171,53.22,18.41,10.77,8.59,2.14,14.51,1.64,2.26,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary,-41.1,True,235,54.47,28.6,12.17,8.77,3.26,18.81,5.1,4.69,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + XGB-Binary + LGB-Binary,-40.2,True,79,58.23,17.47,22.11,3.0,5.82,6.48,1.64,9.35,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + XGB-Binary + LGB-Binary,-40.2,True,169,53.85,20.1,11.89,6.0,3.35,13.68,1.18,5.24,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + XGB-Binary + LGB-Binary,-40.2,True,231,53.25,22.42,9.71,8.6,2.61,15.96,1.68,4.78,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ExtraTrees + CatBoost-Binary + LGB-Binary,-38.8,True,73,56.16,12.67,17.36,5.87,2.16,7.11,2.42,3.14,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ExtraTrees + CatBoost-Binary + LGB-Binary,-38.8,True,169,53.85,20.77,12.29,10.67,1.95,12.39,7.98,0.4,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ExtraTrees + CatBoost-Binary + LGB-Binary,-38.8,True,230,54.35,28.76,12.5,14.71,1.96,21.57,11.61,-4.42,2
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet,-47.5,True,80,63.75,26.69,33.36,3.0,8.9,12.4,8.04,6.25,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet,-47.5,True,152,57.24,28.78,18.93,5.79,4.97,16.95,9.74,2.09,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet,-47.5,True,211,54.5,26.97,12.78,10.65,2.53,18.52,7.97,0.48,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary,-44.3,True,75,66.67,30.1,40.13,3.0,10.03,12.91,7.85,9.34,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary,-44.3,True,149,59.06,33.2,22.28,7.06,4.7,17.83,7.18,8.19,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary,-44.3,True,213,53.99,24.27,11.39,7.74,3.14,14.01,5.47,4.79,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary,-42.7,True,71,63.38,23.01,32.41,4.0,5.75,11.23,8.74,3.04,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary,-42.7,True,152,60.53,38.96,25.63,6.61,5.89,20.77,9.69,8.5,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary,-42.7,True,216,55.09,29.36,13.59,9.81,2.99,19.1,4.54,5.72,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + LGB-Binary,-41.9,True,68,66.18,26.81,39.43,3.87,6.93,13.91,6.81,6.09,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + LGB-Binary,-41.9,True,155,58.06,31.32,20.21,6.34,4.94,13.92,9.37,8.03,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + LGB-Binary,-41.9,True,213,54.46,27.29,12.81,10.55,2.59,15.52,5.87,5.9,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary,-44.2,True,77,63.64,25.59,33.23,4.0,6.4,10.43,7.91,7.25,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary,-44.2,True,151,54.97,21.62,14.32,6.27,3.45,12.1,5.27,4.25,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary,-44.2,True,208,54.33,25.62,12.32,6.85,3.74,16.27,1.65,7.7,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary,-42.5,True,74,60.81,19.92,26.92,4.0,4.98,9.08,8.8,2.04,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary,-42.5,True,152,57.24,29.08,19.13,10.7,2.72,15.77,7.84,5.47,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary,-42.5,True,215,53.49,22.57,10.5,9.9,2.28,14.08,1.79,6.7,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + LGB-Binary,-41.7,True,70,62.86,22.1,31.57,4.87,4.54,11.43,6.67,4.0,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + LGB-Binary,-41.7,True,154,54.55,20.49,13.31,6.61,3.1,9.0,6.37,5.12,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + LGB-Binary,-41.7,True,211,54.5,27.77,13.16,10.56,2.63,14.93,7.04,5.8,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary,-37.7,True,84,59.52,20.4,24.29,5.97,3.42,7.34,5.58,7.48,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary,-37.7,True,179,55.31,26.17,14.62,8.66,3.02,18.59,3.14,4.44,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary,-37.7,True,239,53.97,25.93,10.85,11.69,2.22,17.51,6.73,1.69,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + RandomForest + XGB-Binary + LGB-Binary,-36.8,True,86,62.79,27.32,31.77,4.0,6.83,11.04,5.75,10.53,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + RandomForest + XGB-Binary + LGB-Binary,-36.8,True,179,53.07,17.69,9.88,7.13,2.48,13.63,1.09,2.97,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + RandomForest + XGB-Binary + LGB-Binary,-36.8,True,224,54.91,29.08,12.98,6.62,4.39,18.01,3.75,7.32,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + RandomForest + CatBoost-Binary + LGB-Binary,-35.4,True,80,57.5,16.06,20.07,6.87,2.34,8.34,4.4,3.32,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + RandomForest + CatBoost-Binary + LGB-Binary,-35.4,True,180,55.0,25.49,14.16,8.94,2.85,15.72,7.64,2.13,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + RandomForest + CatBoost-Binary + LGB-Binary,-35.4,True,238,53.78,26.15,10.99,12.66,2.07,21.11,8.45,-3.41,2
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary,-45.8,True,89,60.67,23.93,26.89,3.0,7.98,9.36,6.88,7.69,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary,-45.8,True,174,56.32,28.65,16.47,7.73,3.71,18.78,3.68,6.19,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary,-45.8,True,233,57.08,40.26,17.28,9.71,4.15,21.02,7.65,11.59,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary,-44.2,True,86,58.14,18.68,21.72,4.01,4.66,9.04,7.11,2.53,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary,-44.2,True,177,54.24,21.13,11.94,10.12,2.09,21.42,-4.42,4.13,2
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary,-44.2,True,230,53.91,25.48,11.08,10.96,2.32,21.23,3.84,0.41,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + LGB-Binary,-43.4,True,83,56.63,14.98,18.05,4.87,3.08,8.36,3.57,3.05,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + LGB-Binary,-43.4,True,171,55.56,25.65,15.0,6.73,3.81,16.62,4.68,4.35,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + LGB-Binary,-43.4,True,228,55.26,31.88,13.98,6.68,4.77,18.52,5.88,7.48,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary,-40.4,True,78,61.54,22.01,28.22,4.0,5.5,11.98,4.55,5.48,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary,-40.4,True,181,56.91,31.77,17.55,6.8,4.67,18.94,4.38,8.45,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary,-40.4,True,244,55.33,32.14,13.17,6.91,4.65,18.8,2.71,10.63,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + Ridge-Logit + XGB-Binary + LGB-Binary,-39.4,True,77,62.34,23.59,30.64,2.0,11.79,12.92,4.58,6.09,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + Ridge-Logit + XGB-Binary + LGB-Binary,-39.4,True,181,55.8,26.92,14.87,6.12,4.4,13.68,0.84,12.4,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + Ridge-Logit + XGB-Binary + LGB-Binary,-39.4,True,233,55.36,32.08,13.77,6.76,4.75,16.18,7.09,8.81,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + Ridge-Logit + CatBoost-Binary + LGB-Binary,-38.1,True,71,60.56,18.45,25.99,4.87,3.79,12.16,4.36,1.93,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + Ridge-Logit + CatBoost-Binary + LGB-Binary,-38.1,True,177,54.8,23.63,13.35,7.61,3.11,13.8,3.29,6.54,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + Ridge-Logit + CatBoost-Binary + LGB-Binary,-38.1,True,242,52.48,19.42,8.02,9.68,2.01,15.53,3.25,0.64,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary,-40.4,True,80,57.5,16.26,20.32,4.99,3.26,8.17,3.61,4.48,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary,-40.4,True,182,54.4,23.12,12.7,8.62,2.68,16.1,0.61,6.41,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary,-40.4,True,242,54.55,28.73,11.87,7.82,3.67,18.34,2.71,7.68,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ElasticNet + XGB-Binary + LGB-Binary,-39.4,True,80,56.25,14.09,17.61,3.68,3.83,7.45,2.64,4.0,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ElasticNet + XGB-Binary + LGB-Binary,-39.4,True,182,54.4,23.19,12.74,7.8,2.97,13.64,-0.93,10.48,2
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ElasticNet + XGB-Binary + LGB-Binary,-39.4,True,238,54.2,27.9,11.72,7.49,3.72,13.9,4.23,9.77,3
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + ElasticNet + CatBoost-Binary + LGB-Binary,-38.0,True,75,56.0,12.54,16.72,5.87,2.14,8.16,2.42,1.96,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + ElasticNet + CatBoost-Binary + LGB-Binary,-38.0,True,175,53.14,18.17,10.38,9.7,1.87,11.18,1.52,5.47,3
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + ElasticNet + CatBoost-Binary + LGB-Binary,-38.0,True,235,51.49,14.59,6.21,12.62,1.16,13.38,3.57,-2.36,2
+BTTS_X69_hl2.0,4,OPT_A,Calibrated-SVM + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.5,True,93,55.91,15.75,16.94,4.0,3.94,9.03,1.4,5.32,3
+BTTS_X69_hl2.0,4,OPT_B,Calibrated-SVM + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.5,True,217,53.46,20.88,9.62,9.66,2.16,18.21,-1.78,4.45,2
+BTTS_X69_hl2.0,4,OPT_C,Calibrated-SVM + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.5,True,252,52.78,20.68,8.21,9.67,2.14,17.16,1.68,1.84,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-43.8,True,89,61.8,25.81,29.0,4.0,6.45,9.18,9.09,7.54,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-43.8,True,137,57.66,27.27,19.91,5.65,4.83,13.58,10.64,3.05,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-43.8,True,203,52.22,16.16,7.96,10.72,1.51,9.92,3.77,2.47,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-40.6,True,85,63.53,27.58,32.45,4.0,6.89,10.28,7.93,9.37,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-40.6,True,141,58.87,31.45,22.3,5.33,5.9,9.99,9.21,12.25,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-40.6,True,199,54.27,24.13,12.13,5.52,4.37,11.95,3.44,8.74,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-38.9,True,80,61.25,22.03,27.54,5.0,4.41,7.91,7.79,6.33,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-38.9,True,148,57.43,28.73,19.41,9.71,2.96,14.71,11.83,2.19,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-38.9,True,207,53.62,21.74,10.5,11.75,1.85,16.62,4.56,0.56,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-38.1,True,75,64.0,25.29,33.72,3.0,8.43,10.28,5.66,9.35,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-38.1,True,143,57.34,27.24,19.05,5.64,4.83,9.99,11.43,5.82,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-38.1,True,197,52.28,16.65,8.45,10.59,1.57,8.07,5.78,2.8,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-40.3,True,87,60.92,23.57,27.09,4.08,5.78,9.18,8.08,6.31,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-40.3,True,146,56.16,24.24,16.6,6.01,4.03,9.74,6.21,8.29,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-40.3,True,196,54.08,23.55,12.02,5.76,4.09,11.19,3.64,8.72,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-38.6,True,83,59.04,19.08,22.99,4.99,3.82,6.81,7.94,4.33,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-38.6,True,152,56.58,27.05,17.8,10.71,2.53,14.76,11.06,1.23,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-38.6,True,206,51.94,15.33,7.44,10.75,1.43,12.8,-1.04,3.57,2
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-37.8,True,76,61.84,22.28,29.32,3.0,7.43,9.18,5.81,7.29,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-37.8,True,151,54.3,18.93,12.54,11.64,1.63,9.64,10.43,-1.14,2
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-37.8,True,197,51.27,12.78,6.49,14.56,0.88,8.27,3.75,0.76,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-33.7,True,96,55.21,14.11,14.7,8.41,1.68,5.94,2.78,5.39,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-33.7,True,175,55.43,26.1,14.91,6.67,3.91,14.29,6.19,5.62,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-33.7,True,231,53.68,24.89,10.77,10.77,2.31,15.29,9.94,-0.34,2
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-32.9,True,94,59.57,22.53,23.97,6.0,3.76,7.31,4.81,10.41,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-32.9,True,171,52.63,15.66,9.16,9.06,1.73,12.27,2.23,1.16,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-32.9,True,219,52.97,20.74,9.47,7.62,2.72,13.07,5.97,1.7,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-31.4,True,91,56.04,15.2,16.7,6.92,2.2,5.94,4.8,4.46,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-31.4,True,171,53.8,19.41,11.35,10.75,1.81,12.94,8.46,-1.99,2
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-31.4,True,225,51.56,14.63,6.5,14.75,0.99,9.84,10.16,-5.37,2
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-42.1,True,94,60.64,24.93,26.52,4.0,6.23,9.23,7.93,7.77,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-42.1,True,161,55.9,25.53,15.86,7.18,3.56,11.62,4.64,9.27,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-42.1,True,214,53.74,22.82,10.66,7.85,2.91,11.94,2.44,8.44,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-40.5,True,90,58.89,20.81,23.12,4.01,5.19,7.86,8.16,4.79,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-40.5,True,161,54.66,21.34,13.25,6.96,3.07,13.67,3.64,4.03,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-40.5,True,215,51.63,13.24,6.16,10.87,1.22,12.45,-0.62,1.41,2
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-39.7,True,83,57.83,17.2,20.72,6.83,2.52,8.23,5.65,3.32,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-39.7,True,163,53.37,17.28,10.6,7.15,2.42,8.49,3.61,5.18,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-39.7,True,213,53.52,21.9,10.28,7.68,2.85,10.78,2.68,8.44,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-36.6,True,82,59.76,20.11,24.52,5.08,3.96,8.96,3.63,7.52,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-36.6,True,177,57.06,31.94,18.05,6.8,4.7,17.05,8.44,6.45,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-36.6,True,242,54.55,28.69,11.86,7.81,3.67,18.47,4.63,5.59,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-35.6,True,80,62.5,24.1,30.12,4.0,6.03,10.33,5.66,8.11,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-35.6,True,170,54.12,20.42,12.01,6.88,2.97,9.1,1.93,9.39,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-35.6,True,231,53.25,22.23,9.62,7.71,2.88,12.92,3.08,6.23,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-34.3,True,73,60.27,18.56,25.42,5.83,3.18,8.96,4.44,5.16,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-34.3,True,164,53.66,18.44,11.24,8.71,2.12,11.83,5.38,1.23,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-34.3,True,238,50.84,9.91,4.16,13.75,0.72,10.52,2.82,-3.43,2
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-36.4,True,88,57.95,18.27,20.76,6.94,2.63,8.96,2.78,6.53,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-36.4,True,171,53.8,20.08,11.74,9.62,2.09,13.13,4.58,2.37,3
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-36.4,True,236,53.39,22.4,9.49,8.77,2.55,14.07,3.73,4.6,3
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-35.5,True,83,59.04,19.1,23.01,4.0,4.78,8.23,4.81,6.06,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-35.5,True,174,51.15,10.3,5.92,10.77,0.96,7.86,-2.96,5.4,2
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-35.5,True,226,52.21,17.08,7.56,10.46,1.63,13.19,-0.88,4.77,2
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-34.1,True,77,58.44,16.62,21.58,5.83,2.85,7.86,3.59,5.17,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-34.1,True,170,51.76,12.93,7.61,12.71,1.02,10.94,4.72,-2.73,2
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-34.1,True,226,51.33,12.53,5.54,10.75,1.17,9.73,6.26,-3.46,2
+BTTS_X69_hl2.0,4,OPT_A,ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-28.5,True,96,55.21,13.93,14.51,7.0,1.99,8.14,0.6,5.19,3
+BTTS_X69_hl2.0,4,OPT_B,ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-28.5,True,205,51.22,11.61,5.66,10.56,1.1,11.73,-0.72,0.6,2
+BTTS_X69_hl2.0,4,OPT_C,ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-28.5,True,250,52.4,19.64,7.86,8.69,2.26,14.77,1.72,3.15,3
+BTTS_X69_hl2.0,4,OPT_A,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-39.0,True,93,61.29,25.67,27.6,4.82,5.33,11.46,8.93,5.28,3
+BTTS_X69_hl2.0,4,OPT_B,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-39.0,True,157,56.69,27.39,17.45,5.03,5.45,15.87,5.21,6.31,3
+BTTS_X69_hl2.0,4,OPT_C,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-39.0,True,218,53.67,23.13,10.61,8.74,2.65,13.92,-0.48,9.69,2
+BTTS_X69_hl2.0,4,OPT_A,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-37.4,True,91,59.34,21.2,23.3,6.0,3.53,10.11,9.79,1.3,3
+BTTS_X69_hl2.0,4,OPT_B,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-37.4,True,155,56.13,25.19,16.25,6.96,3.62,16.57,4.55,4.07,3
+BTTS_X69_hl2.0,4,OPT_C,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-37.4,True,215,52.09,15.59,7.25,12.81,1.22,12.42,0.45,2.72,3
+BTTS_X69_hl2.0,4,OPT_A,RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-36.6,True,85,61.18,23.38,27.51,3.95,5.92,12.46,6.66,4.26,3
+BTTS_X69_hl2.0,4,OPT_B,RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-36.6,True,154,55.19,21.8,14.16,5.55,3.93,11.84,8.17,1.79,3
+BTTS_X69_hl2.0,4,OPT_C,RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-36.6,True,212,53.77,23.15,10.92,7.84,2.95,9.86,3.52,9.77,3
+BTTS_X69_hl2.0,4,OPT_A,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-33.2,True,84,60.71,21.88,26.05,6.0,3.65,9.24,8.6,4.04,3
+BTTS_X69_hl2.0,4,OPT_B,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-33.2,True,188,57.45,34.51,18.36,8.19,4.21,19.0,4.83,10.68,3
+BTTS_X69_hl2.0,4,OPT_C,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-33.2,True,242,54.13,26.01,10.75,7.81,3.33,16.02,5.48,4.51,3
+BTTS_X69_hl2.0,4,OPT_A,RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-32.2,True,86,65.12,30.63,35.62,3.91,7.83,13.94,8.63,8.06,3
+BTTS_X69_hl2.0,4,OPT_B,RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-32.2,True,176,54.55,22.22,12.62,9.89,2.25,12.05,0.95,9.22,3
+BTTS_X69_hl2.0,4,OPT_C,RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-32.2,True,235,54.04,25.96,11.05,7.76,3.35,13.22,4.54,8.2,3
+BTTS_X69_hl2.0,4,OPT_A,RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-30.9,True,78,61.54,21.77,27.91,4.0,5.44,10.24,7.42,4.11,3
+BTTS_X69_hl2.0,4,OPT_B,RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-30.9,True,174,55.75,26.04,14.97,10.77,2.42,18.13,5.87,2.04,3
+BTTS_X69_hl2.0,4,OPT_C,RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-30.9,True,238,52.94,20.15,8.47,12.71,1.59,15.95,5.71,-1.51,2
+BTTS_X69_hl2.0,4,OPT_A,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-33.0,True,90,56.67,15.96,17.73,5.08,3.14,8.14,7.75,0.07,3
+BTTS_X69_hl2.0,4,OPT_B,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-33.0,True,181,54.7,23.33,12.89,9.82,2.38,14.75,0.97,7.61,3
+BTTS_X69_hl2.0,4,OPT_C,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-33.0,True,239,52.72,19.5,8.16,8.77,2.22,14.39,3.59,1.52,3
+BTTS_X69_hl2.0,4,OPT_A,RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-32.1,True,88,60.23,22.27,25.31,4.0,5.57,11.46,7.78,3.03,3
+BTTS_X69_hl2.0,4,OPT_B,RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-32.1,True,181,52.49,15.39,8.5,9.89,1.56,10.09,-1.91,7.21,2
+BTTS_X69_hl2.0,4,OPT_C,RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-32.1,True,234,52.56,19.16,8.19,8.54,2.24,13.43,2.62,3.11,3
+BTTS_X69_hl2.0,4,OPT_A,RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-30.7,True,83,57.83,16.85,20.3,5.95,2.83,9.14,6.57,1.14,3
+BTTS_X69_hl2.0,4,OPT_B,RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-30.7,True,174,52.87,16.01,9.2,13.74,1.17,12.74,2.18,1.09,3
+BTTS_X69_hl2.0,4,OPT_C,RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-30.7,True,227,49.78,5.5,2.42,12.68,0.43,5.93,2.02,-2.45,2
+BTTS_X69_hl2.0,4,OPT_A,RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-24.7,True,115,56.52,19.35,16.83,7.92,2.44,8.37,5.44,5.54,3
+BTTS_X69_hl2.0,4,OPT_B,RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-24.7,True,208,51.92,14.38,6.91,10.41,1.38,15.9,-1.68,0.16,2
+BTTS_X69_hl2.0,4,OPT_C,RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-24.7,True,257,52.53,20.25,7.88,9.62,2.1,15.85,2.26,2.14,3
+BTTS_X69_hl2.0,4,OPT_A,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-35.0,True,106,55.66,16.49,15.56,6.47,2.55,9.13,1.63,5.73,3
+BTTS_X69_hl2.0,4,OPT_B,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-35.0,True,183,55.74,26.93,14.72,8.69,3.1,19.4,2.41,5.12,3
+BTTS_X69_hl2.0,4,OPT_C,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-35.0,True,250,54.0,25.82,10.33,10.03,2.57,16.83,3.33,5.66,3
+BTTS_X69_hl2.0,4,OPT_A,Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-34.0,True,106,54.72,14.37,13.56,6.03,2.38,9.48,0.66,4.23,3
+BTTS_X69_hl2.0,4,OPT_B,Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-34.0,True,174,56.32,27.9,16.03,8.73,3.2,13.71,4.92,9.27,3
+BTTS_X69_hl2.0,4,OPT_C,Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-34.0,True,249,54.62,29.38,11.8,7.85,3.74,13.59,9.0,6.79,3
+BTTS_X69_hl2.0,4,OPT_A,Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-32.8,True,95,54.74,12.96,13.64,6.86,1.89,9.19,1.44,2.33,3
+BTTS_X69_hl2.0,4,OPT_B,Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-32.8,True,179,53.63,18.48,10.32,8.69,2.13,16.12,0.32,2.04,3
+BTTS_X69_hl2.0,4,OPT_C,Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-32.8,True,240,53.33,21.41,8.92,10.9,1.96,17.37,3.45,0.59,3
+BTTS_X69_hl2.0,4,OPT_A,Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-27.7,True,94,59.57,21.57,22.95,5.03,4.29,11.28,4.31,5.98,3
+BTTS_X69_hl2.0,4,OPT_B,Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-27.7,True,222,53.15,19.9,8.96,12.71,1.57,17.15,-2.9,5.65,2
+BTTS_X69_hl2.0,4,OPT_C,Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-27.7,True,269,53.53,25.21,9.37,8.81,2.86,18.09,2.13,4.99,3
+BTTS_X69_hl2.0,4,OPT_A,ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-27.7,True,97,54.64,12.76,13.15,6.95,1.84,8.19,0.57,4.0,3
+BTTS_X69_hl2.0,4,OPT_B,ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-27.7,True,219,51.6,13.34,6.09,12.65,1.05,14.64,-3.92,2.62,2
+BTTS_X69_hl2.0,4,OPT_C,ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-27.7,True,261,52.11,17.29,6.62,9.78,1.77,17.57,2.24,-2.52,2
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-48.0,True,119,59.66,29.28,24.61,3.76,7.79,13.58,10.61,5.09,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-48.0,True,176,55.11,25.24,14.34,8.65,2.92,14.17,8.74,2.33,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-48.0,True,210,54.29,26.15,12.45,10.01,2.61,16.68,6.94,2.53,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-45.5,True,118,59.32,28.3,23.98,5.36,5.28,11.02,8.21,9.07,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-45.5,True,176,56.82,31.24,17.75,6.65,4.7,17.23,6.58,7.43,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-45.5,True,209,53.11,20.49,9.8,9.56,2.14,15.21,2.58,2.7,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-44.2,True,124,60.48,32.82,26.47,4.58,7.17,13.71,12.78,6.33,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-44.2,True,180,57.22,33.64,18.69,7.62,4.41,20.27,6.86,6.51,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-44.2,True,220,54.09,25.54,11.61,10.65,2.4,17.33,4.62,3.59,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-43.6,True,124,58.06,26.28,21.19,4.73,5.56,11.02,9.4,5.86,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-43.6,True,174,57.47,33.72,19.38,6.64,5.08,13.16,12.07,8.49,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-43.6,True,214,54.67,28.66,13.39,11.55,2.48,16.8,9.07,2.79,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-45.3,True,125,56.8,23.08,18.46,5.0,4.62,9.74,7.24,6.1,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-45.3,True,177,54.24,22.34,12.62,8.65,2.58,14.25,3.62,4.47,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-45.3,True,207,54.11,24.62,11.89,8.57,2.87,14.21,4.71,5.7,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-43.9,True,128,58.59,28.81,22.51,8.67,3.32,13.76,11.81,3.24,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-43.9,True,182,54.4,23.42,12.87,9.62,2.43,15.92,3.92,3.58,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-43.9,True,212,53.77,23.57,11.12,9.57,2.46,15.17,4.79,3.61,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-43.3,True,129,55.81,20.76,16.09,5.58,3.72,8.64,8.23,3.89,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-43.3,True,174,55.17,25.73,14.79,9.64,2.67,12.3,6.87,6.56,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-43.3,True,207,54.11,25.75,12.44,9.56,2.69,14.08,5.87,5.8,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-40.4,True,133,57.14,25.57,19.23,6.58,3.89,13.99,5.27,6.31,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-40.4,True,205,54.15,24.93,12.16,9.67,2.58,16.75,7.56,0.62,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-40.4,True,232,54.31,27.6,11.9,11.58,2.38,15.67,11.13,0.8,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-39.7,True,135,55.56,21.3,15.78,5.89,3.62,12.27,3.19,5.84,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-39.7,True,201,52.74,18.38,9.14,9.07,2.03,15.78,3.44,-0.84,2
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-39.7,True,222,54.05,25.86,11.65,8.6,3.01,17.19,6.33,2.34,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-38.5,True,134,57.46,26.55,19.81,7.58,3.5,12.94,9.6,4.01,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-38.5,True,205,53.17,21.59,10.53,11.65,1.85,15.91,8.01,-2.33,2
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-38.5,True,228,53.51,24.7,10.83,13.65,1.81,17.18,9.79,-2.27,2
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-46.8,True,131,56.49,23.06,17.6,4.7,4.91,10.59,7.61,4.86,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-46.8,True,190,55.26,27.19,14.31,8.45,3.22,16.99,1.64,8.56,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-46.8,True,222,55.86,33.4,15.05,8.71,3.83,20.19,2.61,10.6,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-45.5,True,129,56.59,23.3,18.06,4.68,4.98,12.64,5.61,5.05,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-45.5,True,196,54.08,22.75,11.61,7.71,2.95,17.56,0.81,4.38,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-45.5,True,225,53.33,22.2,9.87,9.71,2.29,17.14,1.61,3.45,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-44.9,True,130,55.38,20.25,15.58,5.58,3.63,9.49,5.61,5.15,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-44.9,True,194,55.15,27.32,14.08,5.99,4.56,15.17,6.68,5.47,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-44.9,True,224,55.36,32.13,14.34,6.99,4.6,18.88,5.68,7.57,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-42.6,True,136,58.82,30.27,22.26,4.01,7.55,15.61,7.58,7.08,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-42.6,True,204,54.9,27.15,13.31,7.8,3.48,17.03,4.44,5.68,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-42.6,True,233,54.51,27.94,11.99,8.63,3.24,19.96,1.26,6.72,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-41.9,True,133,57.14,25.2,18.95,5.0,5.04,10.13,5.01,10.06,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-41.9,True,202,54.46,24.99,12.37,6.48,3.86,14.87,1.47,8.65,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-41.9,True,231,54.11,26.58,11.51,7.51,3.54,15.45,4.32,6.81,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-40.8,True,131,57.25,25.48,19.45,6.58,3.87,12.74,6.46,6.28,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-40.8,True,205,53.66,22.22,10.84,7.62,2.92,13.9,3.7,4.62,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-40.8,True,242,53.31,23.24,9.6,9.68,2.4,17.03,2.52,3.69,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-42.5,True,137,56.2,23.41,17.09,6.68,3.5,10.8,7.61,5.0,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-42.5,True,198,53.54,21.87,11.05,8.53,2.56,15.54,-0.39,6.72,2
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-42.5,True,228,54.39,27.84,12.21,8.72,3.19,19.92,1.26,6.66,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-41.7,True,136,55.15,20.0,14.71,6.0,3.33,7.86,4.04,8.1,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-41.7,True,205,53.17,21.0,10.24,8.56,2.45,15.64,0.67,4.69,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-41.7,True,228,53.95,26.35,11.56,7.75,3.4,17.08,3.46,5.81,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-40.6,True,135,55.56,21.66,16.04,8.67,2.5,9.94,5.49,6.23,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-40.6,True,198,51.01,11.88,6.0,11.71,1.01,9.3,3.04,-0.46,2
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-40.6,True,228,52.19,18.13,7.95,10.63,1.71,14.64,3.74,-0.25,2
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.6,True,154,51.95,12.61,8.19,8.29,1.52,11.48,-1.05,2.18,2
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.6,True,221,52.94,20.24,9.16,11.66,1.74,16.46,2.06,1.72,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.6,True,239,52.72,20.44,8.55,8.72,2.34,17.51,2.03,0.9,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-44.5,True,126,57.94,25.86,20.52,4.82,5.37,14.84,8.21,2.81,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-44.5,True,193,57.51,36.43,18.88,5.74,6.35,19.99,6.61,9.83,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-44.5,True,216,56.48,35.33,16.36,6.74,5.24,19.94,5.55,9.84,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-43.2,True,126,57.94,26.06,20.68,6.7,3.89,15.54,7.52,3.0,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-43.2,True,194,55.67,29.3,15.1,7.71,3.8,20.89,1.81,6.6,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-43.2,True,217,53.46,22.22,10.24,10.65,2.09,18.99,0.64,2.59,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-42.5,True,129,57.36,24.69,19.14,4.01,6.16,12.84,8.2,3.65,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-42.5,True,191,54.45,24.16,12.65,9.55,2.53,13.88,5.58,4.7,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-42.5,True,216,53.7,24.03,11.12,11.56,2.08,18.64,4.61,0.78,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-40.1,True,139,60.43,35.2,25.32,6.12,5.75,19.86,6.12,9.22,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-40.1,True,208,54.81,26.97,12.97,8.82,3.06,17.03,5.23,4.71,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-40.1,True,235,54.47,27.35,11.64,7.75,3.53,17.93,3.79,5.63,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-39.3,True,139,57.55,26.9,19.35,5.79,4.65,13.08,6.07,7.75,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-39.3,True,200,54.5,24.95,12.47,5.76,4.33,12.96,4.3,7.69,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-39.3,True,229,53.71,24.68,10.78,9.52,2.59,13.59,7.31,3.78,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-38.2,True,139,58.99,31.03,22.32,8.31,3.73,19.04,5.02,6.97,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-38.2,True,203,54.68,26.12,12.87,9.65,2.71,14.8,8.6,2.72,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-38.2,True,234,52.14,17.16,7.33,10.5,1.63,13.85,4.49,-1.18,2
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-39.9,True,137,56.2,23.09,16.85,6.7,3.45,14.72,3.21,5.16,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-39.9,True,205,53.17,20.32,9.91,9.82,2.07,13.14,0.45,6.73,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-39.9,True,228,53.51,22.64,9.93,9.61,2.36,16.09,2.89,3.66,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-39.1,True,141,54.61,19.09,13.54,4.73,4.04,10.09,4.19,4.81,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-39.1,True,200,54.5,25.67,12.84,6.6,3.89,13.69,2.27,9.71,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-39.1,True,221,53.85,25.21,11.41,6.76,3.73,14.24,2.22,8.75,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-38.0,True,137,55.47,20.82,15.2,7.7,2.7,12.74,3.14,4.94,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-38.0,True,200,53.0,19.55,9.77,12.65,1.55,12.14,6.79,0.62,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-38.0,True,224,52.68,19.44,8.68,9.71,2.0,14.14,5.57,-0.27,2
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-33.8,True,162,53.7,18.64,11.51,10.1,1.85,14.76,0.97,2.91,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-33.8,True,226,53.1,20.53,9.08,10.66,1.93,17.4,2.41,0.72,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-33.8,True,242,52.89,20.55,8.49,11.57,1.78,18.4,4.34,-2.19,2
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-41.6,True,150,56.67,25.97,17.31,5.8,4.48,19.4,2.58,3.99,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-41.6,True,213,56.81,36.02,16.91,6.74,5.34,21.93,3.41,10.68,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-41.6,True,241,55.6,33.72,13.99,8.71,3.87,21.83,4.08,7.81,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-40.8,True,145,55.17,20.84,14.37,6.78,3.07,13.77,1.01,6.06,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-40.8,True,213,56.34,33.81,15.87,6.74,5.02,16.6,5.47,11.74,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-40.8,True,240,54.58,28.58,11.91,8.58,3.33,15.65,6.21,6.72,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-39.7,True,142,54.93,19.81,13.95,7.54,2.63,14.27,1.46,4.08,3
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-39.7,True,217,52.53,17.96,8.28,9.29,1.93,14.95,-2.56,5.57,2
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-39.7,True,242,52.48,19.25,7.95,9.78,1.97,16.05,0.54,2.66,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.1,True,163,54.6,20.87,12.8,8.24,2.53,13.87,-2.28,9.28,2
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.1,True,233,54.08,25.35,10.88,8.72,2.91,15.8,5.74,3.81,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.1,True,252,53.17,22.12,8.78,8.81,2.51,14.75,5.68,1.69,3
+BTTS_X69_hl2.0,5,OPT_A,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.0,True,161,53.42,17.52,10.88,8.66,2.02,12.36,-3.08,8.24,2
+BTTS_X69_hl2.0,5,OPT_B,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.0,True,229,53.71,23.85,10.41,9.73,2.45,17.37,3.68,2.8,3
+BTTS_X69_hl2.0,5,OPT_C,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.0,True,242,52.89,20.76,8.58,10.73,1.93,18.37,1.62,0.77,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-41.4,True,120,60.0,29.88,24.9,3.82,7.82,12.61,10.24,7.03,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-41.4,True,179,53.63,20.07,11.21,6.42,3.13,7.93,3.58,8.56,3
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-41.4,True,207,54.11,24.29,11.73,6.02,4.03,9.07,5.55,9.67,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-40.1,True,121,59.5,29.21,24.14,5.96,4.9,14.63,11.61,2.97,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-40.1,True,181,54.7,23.74,13.12,8.8,2.7,14.67,3.81,5.26,3
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-40.1,True,212,52.83,18.76,8.85,8.81,2.13,12.51,1.61,4.64,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-39.5,True,120,58.33,25.44,21.2,4.0,6.36,12.61,10.23,2.6,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-39.5,True,179,54.19,21.89,12.23,8.56,2.56,7.87,8.58,5.44,3
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-39.5,True,200,54.0,23.37,11.68,8.56,2.73,8.0,7.58,7.79,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-36.9,True,135,59.26,31.15,23.07,5.33,5.84,10.69,8.21,12.25,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-36.9,True,203,55.67,29.87,14.71,8.85,3.38,16.0,8.22,5.65,3
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-36.9,True,231,54.55,27.05,11.71,6.84,3.95,14.97,7.62,4.46,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-36.2,True,132,57.58,25.89,19.61,5.3,4.88,11.02,6.05,8.82,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-36.2,True,192,52.6,17.06,8.89,9.75,1.75,11.34,-0.93,6.65,2
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-36.2,True,219,52.51,18.41,8.41,9.65,1.91,11.2,4.08,3.13,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-35.0,True,135,57.78,26.53,19.65,6.15,4.31,11.69,10.11,4.73,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-35.0,True,194,53.61,21.22,10.94,10.69,1.99,15.01,6.59,-0.38,2
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-35.0,True,230,51.74,14.79,6.43,9.63,1.54,9.77,6.33,-1.31,2
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-36.7,True,136,56.62,24.23,17.82,7.71,3.14,11.79,6.21,6.23,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-36.7,True,197,53.3,20.03,10.17,10.82,1.85,11.93,3.44,4.66,3
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-36.7,True,223,52.47,17.95,8.05,9.61,1.87,10.41,5.88,1.66,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-36.0,True,136,54.41,17.55,12.9,7.0,2.51,8.64,4.05,4.86,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-36.0,True,196,53.06,19.11,9.75,7.61,2.51,11.24,2.24,5.63,3
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-36.0,True,215,52.56,17.99,8.37,8.76,2.05,9.29,4.95,3.75,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-34.8,True,138,55.07,19.71,14.28,11.7,1.68,11.69,10.31,-2.29,2
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-34.8,True,197,52.79,18.43,9.36,13.75,1.34,12.99,5.87,-0.43,2
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-34.8,True,225,51.11,11.9,5.29,12.6,0.94,6.9,9.28,-4.28,2
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-30.5,True,159,53.46,17.07,10.74,11.14,1.53,11.94,4.03,1.1,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-30.5,True,217,52.53,18.31,8.44,9.66,1.9,12.22,6.4,-0.31,2
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-30.5,True,237,51.9,16.76,7.07,9.5,1.76,9.13,7.34,0.29,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-38.5,True,140,57.86,28.41,20.29,4.8,5.92,12.7,9.61,6.1,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-38.5,True,206,53.4,20.48,9.94,8.61,2.38,14.54,-1.56,7.5,2
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-38.5,True,235,53.19,21.65,9.21,9.81,2.21,14.02,1.86,5.77,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-37.7,True,141,55.32,20.78,14.74,7.43,2.8,8.58,2.07,10.13,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-37.7,True,196,53.57,21.12,10.78,7.47,2.83,9.01,3.55,8.56,3
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-37.7,True,230,54.35,27.0,11.74,7.47,3.61,11.97,6.32,8.71,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-36.6,True,134,55.22,20.15,15.04,5.96,3.38,10.66,5.52,3.97,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-36.6,True,208,50.96,10.4,5.0,10.71,0.97,9.6,-1.59,2.39,2
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-36.6,True,229,51.09,11.52,5.03,11.87,0.97,9.61,1.28,0.63,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.9,True,153,54.9,20.91,13.67,9.07,2.31,11.83,0.84,8.24,3
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.9,True,231,53.68,23.64,10.23,8.52,2.77,17.34,3.56,2.74,3
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.9,True,248,52.82,20.3,8.19,8.81,2.3,15.34,3.42,1.54,3
+BTTS_X69_hl2.0,5,OPT_A,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.8,True,153,51.63,11.08,7.24,11.07,1.0,9.94,-2.05,3.19,2
+BTTS_X69_hl2.0,5,OPT_B,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.8,True,223,53.36,22.06,9.89,9.73,2.27,13.64,5.62,2.8,3
+BTTS_X69_hl2.0,5,OPT_C,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.8,True,242,52.89,21.2,8.76,8.82,2.4,13.93,5.59,1.68,3
+BTTS_X69_hl2.0,5,OPT_A,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-35.9,True,139,57.55,26.84,19.31,6.62,4.05,15.52,7.18,4.14,3
+BTTS_X69_hl2.0,5,OPT_B,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-35.9,True,214,56.07,32.98,15.41,6.76,4.88,18.07,1.2,13.71,3
+BTTS_X69_hl2.0,5,OPT_C,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-35.9,True,235,54.47,27.43,11.67,8.46,3.24,17.12,3.57,6.74,3
+BTTS_X69_hl2.0,5,OPT_A,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-35.1,True,138,55.07,19.72,14.29,7.08,2.79,12.96,2.02,4.74,3
+BTTS_X69_hl2.0,5,OPT_B,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-35.1,True,204,54.41,24.9,12.21,6.76,3.68,10.93,4.17,9.8,3
+BTTS_X69_hl2.0,5,OPT_C,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-35.1,True,229,54.59,27.85,12.16,9.47,2.94,13.85,6.29,7.71,3
+BTTS_X69_hl2.0,5,OPT_A,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-34.0,True,132,56.06,21.24,16.09,7.7,2.76,14.58,6.08,0.58,3
+BTTS_X69_hl2.0,5,OPT_B,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-34.0,True,204,52.94,18.26,8.95,9.83,1.86,11.47,0.25,6.54,3
+BTTS_X69_hl2.0,5,OPT_C,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-34.0,True,223,52.02,14.6,6.55,10.77,1.36,10.29,0.8,3.51,3
+BTTS_X69_hl2.0,5,OPT_A,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-30.1,True,164,55.49,23.9,14.57,11.31,2.11,16.11,0.72,7.07,3
+BTTS_X69_hl2.0,5,OPT_B,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-30.1,True,235,52.77,19.1,8.13,7.81,2.45,16.26,-0.9,3.74,2
+BTTS_X69_hl2.0,5,OPT_C,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-30.1,True,251,52.19,17.41,6.94,9.64,1.81,16.31,-0.55,1.65,2
+BTTS_X69_hl2.0,5,OPT_A,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-29.9,True,160,53.12,15.57,9.73,12.21,1.28,12.74,-2.17,5.0,2
+BTTS_X69_hl2.0,5,OPT_B,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-29.9,True,231,51.52,13.6,5.89,9.73,1.4,11.55,1.3,0.75,3
+BTTS_X69_hl2.0,5,OPT_C,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-29.9,True,244,51.64,14.74,6.04,10.61,1.39,12.46,3.65,-1.37,2
+BTTS_X69_hl2.0,5,OPT_A,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-31.8,True,157,54.14,18.42,11.73,9.61,1.92,14.51,-1.19,5.1,2
+BTTS_X69_hl2.0,5,OPT_B,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-31.8,True,236,54.24,26.15,11.08,9.61,2.72,18.79,3.59,3.77,3
+BTTS_X69_hl2.0,5,OPT_C,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-31.8,True,253,52.96,21.07,8.33,9.71,2.17,20.79,0.51,-0.23,2
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit,-43.9,True,63,50.79,4.19,6.65,5.0,0.84,4.09,0.07,0.03,3
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit,-43.9,True,129,55.81,21.35,16.55,7.63,2.8,10.27,6.4,4.68,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit,-43.9,True,155,57.42,30.53,19.7,8.63,3.54,15.71,9.83,4.99,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet,-45.3,True,67,52.24,6.45,9.63,5.78,1.12,4.09,0.07,2.29,3
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet,-45.3,True,120,54.17,16.16,13.47,7.73,2.09,8.21,3.37,4.58,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet,-45.3,True,154,56.49,27.88,18.1,7.63,3.65,11.83,9.14,6.91,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary,-43.1,True,69,53.62,8.35,12.1,6.78,1.23,5.24,-1.12,4.23,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary,-43.1,True,134,55.22,20.17,15.05,7.84,2.57,9.35,5.2,5.62,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary,-43.1,True,181,55.25,25.63,14.16,7.82,3.28,12.43,7.34,5.86,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary,-38.2,True,72,48.61,1.47,2.04,9.14,0.16,4.01,-3.92,1.38,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary,-38.2,True,137,56.2,23.48,17.14,7.85,2.99,10.22,7.66,5.6,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary,-38.2,True,186,59.14,41.85,22.5,10.8,3.88,20.66,16.2,4.99,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + LGB-Binary,-43.2,True,62,48.39,0.75,1.21,8.42,0.09,3.86,-5.2,2.09,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + LGB-Binary,-43.2,True,134,57.46,25.84,19.28,7.99,3.23,9.0,8.09,8.75,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + LGB-Binary,-43.2,True,174,56.9,30.92,17.77,8.83,3.5,14.21,12.63,4.08,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet,-44.6,True,77,50.65,5.32,6.91,8.67,0.61,3.42,4.68,-2.78,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet,-44.6,True,124,53.23,14.41,11.62,10.6,1.36,9.46,6.33,-1.38,2
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet,-44.6,True,174,55.75,27.86,16.01,8.82,3.16,13.57,10.91,3.38,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary,-43.2,True,59,50.85,4.36,7.39,4.9,0.89,3.42,1.06,-0.12,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary,-43.2,True,130,54.62,17.9,13.77,8.63,2.07,8.2,8.02,1.68,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary,-43.2,True,178,56.18,28.7,16.12,8.69,3.3,15.43,8.31,4.96,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary,-38.5,True,63,47.62,0.67,1.06,7.67,0.09,0.86,3.65,-3.84,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary,-38.5,True,131,54.2,17.4,13.28,10.74,1.62,13.4,4.43,-0.43,2
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary,-38.5,True,185,57.3,34.17,18.47,9.6,3.56,20.61,9.57,3.99,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + LGB-Binary,-43.3,True,57,47.37,-0.45,-0.79,6.76,-0.07,1.89,-2.42,0.08,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + LGB-Binary,-43.3,True,127,51.97,10.64,8.38,9.63,1.1,5.82,6.34,-1.52,2
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + LGB-Binary,-43.3,True,179,55.31,26.09,14.58,6.65,3.92,15.39,5.57,5.13,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary,-44.9,True,62,53.23,7.62,12.29,5.87,1.3,3.42,2.06,2.14,3
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary,-44.9,True,119,52.1,10.77,9.05,9.73,1.11,8.2,3.02,-0.45,2
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary,-44.9,True,166,54.22,20.87,12.57,10.73,1.95,8.56,10.53,1.78,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary,-40.0,True,68,50.0,3.9,5.74,7.67,0.51,0.86,3.65,-0.61,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary,-40.0,True,122,53.28,14.31,11.73,11.7,1.22,10.27,4.4,-0.36,2
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary,-40.0,True,167,57.49,32.13,19.24,10.81,2.97,21.7,8.68,1.75,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + LGB-Binary,-44.9,True,60,48.33,0.58,0.97,6.76,0.09,1.89,-2.42,1.11,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + LGB-Binary,-44.9,True,121,50.41,6.71,5.55,13.7,0.49,5.79,4.31,-3.39,2
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + LGB-Binary,-44.9,True,162,53.7,18.75,11.57,12.82,1.46,9.29,11.6,-2.14,2
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary,-37.0,True,67,50.75,4.47,6.67,7.87,0.57,3.11,0.1,1.26,3
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary,-37.0,True,140,53.57,16.29,11.64,10.84,1.5,10.35,7.33,-1.39,2
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary,-37.0,True,210,54.76,27.55,13.12,10.67,2.58,16.91,10.61,0.03,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + XGB-Binary + LGB-Binary,-41.8,True,62,46.77,-1.48,-2.39,7.65,-0.19,1.89,-3.43,0.06,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + XGB-Binary + LGB-Binary,-41.8,True,140,55.0,19.77,14.12,9.01,2.19,7.05,9.08,3.64,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + XGB-Binary + LGB-Binary,-41.8,True,206,54.85,26.03,12.64,10.97,2.37,14.16,10.04,1.83,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ExtraTrees + CatBoost-Binary + LGB-Binary,-37.1,True,62,45.16,-3.37,-5.44,9.65,-0.35,1.86,-5.43,0.2,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ExtraTrees + CatBoost-Binary + LGB-Binary,-37.1,True,142,54.93,20.55,14.47,11.86,1.73,12.02,7.84,0.69,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ExtraTrees + CatBoost-Binary + LGB-Binary,-37.1,True,210,54.76,26.88,12.8,10.83,2.48,20.26,5.67,0.95,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet,-43.5,True,70,54.29,10.04,14.34,5.81,1.73,7.71,3.3,-0.97,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet,-43.5,True,128,55.47,20.26,15.83,6.58,3.08,10.15,4.33,5.78,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet,-43.5,True,169,55.62,26.43,15.64,7.41,3.57,15.66,6.67,4.1,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary,-41.6,True,65,55.38,10.53,16.2,5.05,2.09,6.57,2.0,1.96,3
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary,-41.6,True,140,57.14,25.72,18.37,5.97,4.31,13.25,5.92,6.55,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary,-41.6,True,189,56.61,31.81,16.83,7.16,4.44,16.58,8.22,7.01,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary,-36.8,True,64,53.12,7.75,12.11,6.81,1.14,7.48,2.27,-2.0,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary,-36.8,True,142,55.63,22.09,15.56,8.89,2.48,17.08,1.44,3.57,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary,-36.8,True,190,57.37,35.09,18.47,8.8,3.99,17.66,11.49,5.94,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + LGB-Binary,-41.7,True,62,54.84,9.34,15.06,5.05,1.85,6.48,0.84,2.02,3
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + LGB-Binary,-41.7,True,137,55.47,20.13,14.69,7.24,2.78,11.83,1.81,6.49,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + LGB-Binary,-41.7,True,186,54.84,24.83,13.35,6.85,3.62,14.35,5.38,5.1,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary,-43.3,True,63,55.56,10.65,16.9,5.9,1.81,6.57,1.97,2.11,3
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary,-43.3,True,128,56.25,21.9,17.11,5.92,3.7,12.3,3.04,6.56,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary,-43.3,True,176,55.68,27.0,15.34,8.83,3.06,14.57,7.34,5.09,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary,-38.4,True,67,53.73,8.98,13.4,6.81,1.32,6.48,2.27,0.23,3
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary,-38.4,True,129,54.26,16.94,13.13,9.89,1.71,13.0,-0.59,4.53,2
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary,-38.4,True,179,58.66,38.35,21.42,8.77,4.37,22.58,10.74,5.03,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + LGB-Binary,-43.4,True,61,54.1,8.23,13.49,5.9,1.39,7.48,-0.19,0.94,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + LGB-Binary,-43.4,True,128,55.47,19.65,15.35,8.96,2.19,9.88,3.01,6.76,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + LGB-Binary,-43.4,True,170,54.71,22.68,13.34,11.89,1.91,11.05,10.6,1.03,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary,-34.8,True,81,51.85,6.88,8.49,10.0,0.69,6.49,-1.85,2.24,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary,-34.8,True,157,56.69,26.64,16.97,7.06,3.77,16.3,6.7,3.64,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary,-34.8,True,221,53.85,24.11,10.91,9.78,2.47,15.89,8.33,-0.11,2
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + RandomForest + XGB-Binary + LGB-Binary,-39.6,True,77,53.25,8.54,11.09,7.83,1.09,5.34,0.05,3.15,3
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + RandomForest + XGB-Binary + LGB-Binary,-39.6,True,158,57.59,29.61,18.74,7.18,4.12,16.23,6.67,6.71,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + RandomForest + XGB-Binary + LGB-Binary,-39.6,True,211,53.55,20.86,9.89,11.12,1.88,13.21,5.9,1.75,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + RandomForest + CatBoost-Binary + LGB-Binary,-35.0,True,76,51.32,5.52,7.26,11.65,0.47,8.51,-4.06,1.07,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + RandomForest + CatBoost-Binary + LGB-Binary,-35.0,True,154,57.14,27.87,18.1,7.89,3.53,18.0,3.05,6.82,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + RandomForest + CatBoost-Binary + LGB-Binary,-35.0,True,214,57.01,36.43,17.02,7.89,4.62,21.31,8.46,6.66,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary,-42.8,True,64,53.12,7.98,12.47,5.9,1.35,5.9,4.2,-2.12,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary,-42.8,True,135,54.81,19.56,14.49,5.53,3.54,8.12,4.2,7.24,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary,-42.8,True,182,55.49,27.08,14.88,8.84,3.06,15.47,7.33,4.28,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary,-38.1,True,71,52.11,7.63,10.75,7.7,0.99,4.48,8.02,-4.87,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary,-38.1,True,136,55.15,20.05,14.74,8.57,2.34,15.1,2.21,2.74,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary,-38.1,True,187,55.61,28.15,15.05,8.6,3.27,16.61,6.55,4.99,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + LGB-Binary,-42.9,True,66,51.52,5.37,8.14,7.05,0.76,5.51,0.81,-0.95,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + LGB-Binary,-42.9,True,138,52.17,11.84,8.58,7.37,1.61,4.82,6.23,0.79,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + LGB-Binary,-42.9,True,172,54.07,21.06,12.24,8.52,2.47,11.21,7.48,2.37,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary,-35.4,True,62,50.0,3.42,5.52,8.9,0.38,5.34,2.2,-4.12,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary,-35.4,True,159,56.6,27.0,16.98,4.54,5.95,13.24,10.18,3.58,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary,-35.4,True,219,55.25,29.54,13.49,10.54,2.8,16.7,11.95,0.89,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + Ridge-Logit + XGB-Binary + LGB-Binary,-40.1,True,65,52.31,6.08,9.35,5.05,1.2,3.37,2.72,-0.01,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + Ridge-Logit + XGB-Binary + LGB-Binary,-40.1,True,154,54.55,18.57,12.06,6.97,2.66,10.59,4.57,3.41,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + Ridge-Logit + XGB-Binary + LGB-Binary,-40.1,True,211,55.45,28.99,13.74,8.88,3.26,14.29,11.77,2.93,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + Ridge-Logit + CatBoost-Binary + LGB-Binary,-35.6,True,61,50.82,4.31,7.07,7.79,0.55,6.48,-0.19,-1.98,1
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + Ridge-Logit + CatBoost-Binary + LGB-Binary,-35.6,True,157,56.05,24.44,15.57,8.82,2.77,16.67,8.3,-0.53,2
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + Ridge-Logit + CatBoost-Binary + LGB-Binary,-35.6,True,211,55.92,31.37,14.87,10.85,2.89,16.25,15.3,-0.18,2
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary,-37.2,True,62,51.61,5.65,9.11,7.9,0.72,3.34,3.2,-0.89,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary,-37.2,True,139,55.4,21.49,15.46,6.71,3.2,14.37,4.44,2.68,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary,-37.2,True,207,56.52,33.47,16.17,8.0,4.18,17.47,11.11,4.89,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ElasticNet + XGB-Binary + LGB-Binary,-41.9,True,61,50.82,4.0,6.56,5.9,0.68,4.37,0.72,-1.09,2
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ElasticNet + XGB-Binary + LGB-Binary,-41.9,True,136,55.15,19.44,14.29,6.8,2.86,7.82,4.8,6.82,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ElasticNet + XGB-Binary + LGB-Binary,-41.9,True,199,56.28,31.27,15.71,6.88,4.55,12.18,13.14,5.95,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + ElasticNet + CatBoost-Binary + LGB-Binary,-37.3,True,63,50.79,4.37,6.94,7.79,0.56,5.48,-0.19,-0.92,1
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + ElasticNet + CatBoost-Binary + LGB-Binary,-37.3,True,136,55.15,19.9,14.63,8.71,2.28,12.57,5.62,1.71,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + ElasticNet + CatBoost-Binary + LGB-Binary,-37.3,True,197,57.87,37.89,19.23,8.82,4.3,21.25,13.71,2.93,3
+BTTS_X47_hl1.5,4,OPT_A,Calibrated-SVM + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.8,True,77,48.05,0.26,0.34,10.0,0.03,5.34,-2.12,-2.96,1
+BTTS_X47_hl1.5,4,OPT_B,Calibrated-SVM + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.8,True,189,54.5,22.12,11.7,6.87,3.22,13.94,3.57,4.61,3
+BTTS_X47_hl1.5,4,OPT_C,Calibrated-SVM + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.8,True,243,54.73,28.86,11.88,7.88,3.66,15.52,6.11,7.23,3
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-40.8,True,72,54.17,9.49,13.18,7.78,1.22,5.14,5.22,-0.87,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-40.8,True,128,53.12,14.01,10.95,8.83,1.59,12.55,2.06,-0.6,2
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-40.8,True,168,54.17,20.66,12.3,9.65,2.14,14.54,8.48,-2.36,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-38.7,True,66,54.55,9.06,13.73,4.91,1.85,5.14,2.98,0.94,3
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-38.7,True,136,58.82,29.48,21.68,5.0,5.9,13.29,7.63,8.56,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-38.7,True,190,55.79,28.64,15.07,9.85,2.91,15.65,7.02,5.97,3
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-33.9,True,68,51.47,5.25,7.72,7.79,0.67,4.94,3.22,-2.91,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-33.9,True,133,56.39,22.65,17.03,7.86,2.88,15.18,5.15,2.32,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-33.9,True,192,55.73,28.66,14.93,10.87,2.64,18.62,10.45,-0.41,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-38.9,True,64,53.12,6.67,10.42,6.88,0.97,5.94,0.73,-0.0,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-38.9,True,133,57.14,24.03,18.07,7.02,3.42,10.98,6.55,6.5,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-38.9,True,182,55.49,26.2,14.4,9.85,2.66,11.15,12.2,2.85,3
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-40.4,True,67,56.72,12.33,18.4,6.87,1.79,5.14,3.98,3.21,3
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-40.4,True,127,55.12,18.42,14.5,5.94,3.1,10.31,2.66,5.45,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-40.4,True,178,55.06,25.05,14.07,9.13,2.74,15.71,3.37,5.97,3
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-35.5,True,70,52.86,7.46,10.66,8.78,0.85,3.91,3.22,0.33,3
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-35.5,True,130,55.38,19.95,15.35,7.81,2.55,13.38,6.04,0.53,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-35.5,True,177,57.06,31.99,18.07,9.76,3.28,21.62,8.45,1.92,3
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-40.5,True,64,53.12,6.68,10.44,7.87,0.85,4.91,0.73,1.04,3
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-40.5,True,127,54.33,16.24,12.79,8.96,1.81,10.03,3.49,2.72,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-40.5,True,171,54.39,21.68,12.68,9.71,2.23,10.22,9.23,2.23,3
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-31.7,True,82,54.88,11.69,14.26,8.88,1.32,6.21,3.07,2.41,3
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-31.7,True,156,57.69,28.81,18.47,9.08,3.17,15.16,7.2,6.45,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-31.7,True,216,52.31,15.0,6.94,10.3,1.46,11.01,4.37,-0.38,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-36.6,True,77,55.84,12.04,15.64,5.88,2.05,6.06,1.74,4.24,3
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-36.6,True,156,56.41,25.46,16.32,10.16,2.51,12.09,8.64,4.73,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-36.6,True,214,53.27,19.52,9.12,11.01,1.77,14.19,7.5,-2.17,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-31.9,True,78,53.85,9.09,11.65,7.89,1.15,7.09,-0.23,2.23,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-31.9,True,155,54.84,20.42,13.17,10.89,1.88,15.0,2.71,2.71,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-31.9,True,212,54.72,26.12,12.32,10.87,2.4,20.19,6.12,-0.19,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-40.0,True,70,52.86,7.66,10.94,6.87,1.11,3.47,5.21,-1.02,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-40.0,True,137,53.28,15.4,11.24,7.65,2.01,10.35,4.03,1.02,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-40.0,True,182,53.85,20.68,11.36,9.86,2.1,13.66,8.02,-1.0,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-35.3,True,75,50.67,5.2,6.93,10.67,0.49,3.14,7.83,-5.77,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-35.3,True,137,54.74,19.18,14.0,8.71,2.2,15.47,6.27,-2.56,2
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-35.3,True,179,54.75,24.37,13.61,10.58,2.3,15.79,9.42,-0.84,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-40.2,True,73,47.95,-0.18,-0.25,10.76,-0.02,1.94,0.73,-2.85,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-40.2,True,134,51.49,9.65,7.2,8.62,1.12,7.99,6.15,-4.49,2
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-40.2,True,165,52.73,15.55,9.42,6.65,2.34,9.2,7.25,-0.9,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-32.4,True,65,50.77,4.18,6.43,7.88,0.53,1.91,5.3,-3.03,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-32.4,True,156,57.05,27.83,17.84,6.79,4.1,17.41,8.97,1.45,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-32.4,True,221,53.85,23.52,10.64,10.98,2.14,13.04,11.88,-1.4,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-37.1,True,67,50.75,3.7,5.52,5.88,0.63,1.94,2.79,-1.03,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-37.1,True,152,54.61,18.41,12.11,7.94,2.32,8.6,6.36,3.45,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-37.1,True,213,53.99,23.12,10.85,9.81,2.36,11.23,11.57,0.32,3
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-32.6,True,67,49.25,1.87,2.79,9.77,0.19,3.94,1.82,-3.89,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-32.6,True,148,55.41,21.1,14.26,6.92,3.05,16.69,5.01,-0.6,2
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-32.6,True,214,54.67,25.89,12.1,11.82,2.19,13.25,14.94,-2.3,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-34.2,True,67,53.73,8.39,12.52,8.87,0.95,1.91,6.27,0.21,3
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-34.2,True,135,54.81,19.45,14.41,7.62,2.55,15.61,4.12,-0.28,2
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-34.2,True,209,54.55,25.37,12.14,10.98,2.31,17.74,8.9,-1.27,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-39.0,True,68,51.47,4.71,6.93,6.87,0.69,1.94,2.76,0.01,3
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-39.0,True,131,53.44,14.12,10.78,9.87,1.43,8.83,3.48,1.81,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-39.0,True,198,54.55,23.71,11.97,9.88,2.4,11.18,12.52,0.01,3
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-34.4,True,67,49.25,1.85,2.76,10.76,0.17,2.91,1.79,-2.85,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-34.4,True,134,55.22,19.62,14.64,8.78,2.23,12.72,4.13,2.77,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-34.4,True,201,54.23,23.43,11.66,13.87,1.69,16.15,10.48,-3.2,2
+BTTS_X47_hl1.5,4,OPT_A,ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-29.7,True,78,52.56,7.13,9.14,8.88,0.8,4.06,3.86,-0.79,2
+BTTS_X47_hl1.5,4,OPT_B,ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-29.7,True,185,53.51,17.34,9.37,9.25,1.87,13.75,2.25,1.34,3
+BTTS_X47_hl1.5,4,OPT_C,ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-29.7,True,235,52.77,18.16,7.73,11.26,1.61,13.25,5.89,-0.98,2
+BTTS_X47_hl1.5,4,OPT_A,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-38.3,True,77,58.44,16.7,21.69,6.99,2.39,9.68,5.12,1.9,3
+BTTS_X47_hl1.5,4,OPT_B,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-38.3,True,136,55.15,19.62,14.43,5.18,3.79,11.07,2.62,5.93,3
+BTTS_X47_hl1.5,4,OPT_C,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-38.3,True,201,54.23,23.82,11.85,7.82,3.05,10.52,8.04,5.26,3
+BTTS_X47_hl1.5,4,OPT_A,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-33.6,True,78,56.41,13.92,17.85,7.9,1.76,10.59,5.45,-2.12,2
+BTTS_X47_hl1.5,4,OPT_B,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-33.6,True,139,54.68,18.42,13.25,6.74,2.73,14.95,6.09,-2.62,2
+BTTS_X47_hl1.5,4,OPT_C,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-33.6,True,200,54.0,22.48,11.24,9.84,2.28,13.52,9.31,-0.35,2
+BTTS_X47_hl1.5,4,OPT_A,RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-38.5,True,78,57.69,15.48,19.85,7.99,1.94,10.59,2.96,1.93,3
+BTTS_X47_hl1.5,4,OPT_B,RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-38.5,True,140,51.43,8.69,6.21,6.81,1.28,7.8,3.42,-2.53,2
+BTTS_X47_hl1.5,4,OPT_C,RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-38.5,True,183,54.64,23.34,12.75,6.92,3.37,11.3,13.14,-1.1,2
+BTTS_X47_hl1.5,4,OPT_A,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-30.0,True,79,58.23,16.18,20.48,7.03,2.3,12.4,3.06,0.72,3
+BTTS_X47_hl1.5,4,OPT_B,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-30.0,True,172,56.98,29.41,17.1,5.9,4.98,13.99,9.67,5.75,3
+BTTS_X47_hl1.5,4,OPT_C,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-30.0,True,230,52.17,16.19,7.04,11.54,1.4,9.4,8.89,-2.1,2
+BTTS_X47_hl1.5,4,OPT_A,RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-34.8,True,84,59.52,19.18,22.83,5.93,3.23,10.4,4.81,3.97,3
+BTTS_X47_hl1.5,4,OPT_B,RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-34.8,True,166,56.02,24.56,14.8,6.83,3.6,11.84,6.21,6.51,3
+BTTS_X47_hl1.5,4,OPT_C,RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-34.8,True,218,51.83,13.44,6.17,11.91,1.13,8.19,8.36,-3.11,2
+BTTS_X47_hl1.5,4,OPT_A,RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-30.3,True,80,58.75,17.22,21.52,8.03,2.14,14.57,1.9,0.75,3
+BTTS_X47_hl1.5,4,OPT_B,RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-30.3,True,166,56.63,26.91,16.21,6.82,3.95,16.79,6.42,3.7,3
+BTTS_X47_hl1.5,4,OPT_C,RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-30.3,True,228,53.95,23.76,10.42,9.02,2.63,10.15,11.91,1.7,3
+BTTS_X47_hl1.5,4,OPT_A,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-31.9,True,74,58.11,15.59,21.07,7.99,1.95,9.45,3.15,2.99,3
+BTTS_X47_hl1.5,4,OPT_B,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-31.9,True,154,56.49,25.45,16.53,7.86,3.24,16.14,5.67,3.64,3
+BTTS_X47_hl1.5,4,OPT_C,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-31.9,True,217,52.53,16.64,7.67,9.86,1.69,11.1,6.88,-1.34,2
+BTTS_X47_hl1.5,4,OPT_A,RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-36.7,True,76,57.89,15.25,20.07,5.99,2.55,9.45,2.87,2.93,3
+BTTS_X47_hl1.5,4,OPT_B,RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-36.7,True,155,56.77,26.28,16.95,7.94,3.31,12.02,6.41,7.85,3
+BTTS_X47_hl1.5,4,OPT_C,RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-36.7,True,205,53.66,20.56,10.03,9.88,2.08,9.08,6.56,4.92,3
+BTTS_X47_hl1.5,4,OPT_A,RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-32.1,True,74,56.76,13.4,18.11,8.99,1.49,11.59,0.99,0.82,3
+BTTS_X47_hl1.5,4,OPT_B,RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-32.1,True,156,55.77,22.95,14.71,7.71,2.98,15.77,3.39,3.79,3
+BTTS_X47_hl1.5,4,OPT_C,RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-32.1,True,215,54.88,26.97,12.54,8.82,3.06,13.14,11.27,2.56,3
+BTTS_X47_hl1.5,4,OPT_A,RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-26.8,True,113,57.52,20.49,18.13,10.13,2.02,14.65,3.68,2.16,3
+BTTS_X47_hl1.5,4,OPT_B,RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-26.8,True,200,53.5,17.87,8.93,8.65,2.07,14.74,1.77,1.36,3
+BTTS_X47_hl1.5,4,OPT_C,RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-26.8,True,256,53.52,22.96,8.97,10.13,2.27,14.95,6.98,1.03,3
+BTTS_X47_hl1.5,4,OPT_A,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-32.0,True,81,53.09,8.74,10.79,6.81,1.28,8.42,3.38,-3.06,2
+BTTS_X47_hl1.5,4,OPT_B,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-32.0,True,157,54.78,20.77,13.23,5.85,3.55,10.07,10.12,0.58,3
+BTTS_X47_hl1.5,4,OPT_C,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-32.0,True,225,54.22,25.93,11.52,10.98,2.36,12.04,14.01,-0.12,2
+BTTS_X47_hl1.5,4,OPT_A,Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-36.7,True,90,53.33,9.43,10.48,5.81,1.62,7.45,1.9,0.08,3
+BTTS_X47_hl1.5,4,OPT_B,Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-36.7,True,146,53.42,14.7,10.07,9.05,1.62,4.59,7.44,2.67,3
+BTTS_X47_hl1.5,4,OPT_C,Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-36.7,True,215,52.56,17.08,7.94,9.85,1.73,6.18,9.88,1.02,3
+BTTS_X47_hl1.5,4,OPT_A,Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-32.3,True,85,52.94,8.58,10.09,8.7,0.99,11.51,-0.01,-2.92,1
+BTTS_X47_hl1.5,4,OPT_B,Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-32.3,True,150,54.0,16.96,11.31,7.76,2.19,9.54,11.15,-3.73,2
+BTTS_X47_hl1.5,4,OPT_C,Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-32.3,True,216,54.17,24.34,11.27,11.82,2.06,10.29,17.0,-2.95,2
+BTTS_X47_hl1.5,4,OPT_A,Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-27.8,True,95,54.74,11.82,12.44,4.96,2.38,11.19,1.84,-1.21,2
+BTTS_X47_hl1.5,4,OPT_B,Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-27.8,True,198,53.03,16.27,8.22,9.23,1.76,10.74,7.26,-1.73,2
+BTTS_X47_hl1.5,4,OPT_C,Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-27.8,True,248,53.23,21.12,8.52,12.16,1.74,10.3,13.75,-2.93,2
+BTTS_X47_hl1.5,4,OPT_A,ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-29.8,True,81,53.09,8.32,10.27,6.81,1.22,9.42,-0.07,-1.03,1
+BTTS_X47_hl1.5,4,OPT_B,ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-29.8,True,185,54.05,19.24,10.4,7.32,2.63,9.56,6.29,3.39,3
+BTTS_X47_hl1.5,4,OPT_C,ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-29.8,True,244,52.05,15.66,6.42,13.13,1.19,10.5,5.69,-0.53,2
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-43.8,True,108,53.7,13.61,12.6,9.73,1.4,8.09,4.06,1.46,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-43.8,True,145,54.48,19.78,13.64,7.72,2.56,12.61,4.41,2.76,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + ElasticNet,-43.8,True,165,55.76,26.39,15.99,7.54,3.5,14.75,8.67,2.97,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-42.4,True,108,57.41,21.26,19.69,4.0,5.32,8.1,5.64,7.52,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-42.4,True,163,55.83,25.8,15.83,10.85,2.38,14.5,7.47,3.83,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary,-42.4,True,183,56.28,30.14,16.47,9.74,3.09,17.62,8.34,4.18,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-38.6,True,113,54.87,16.61,14.7,7.16,2.32,9.94,2.13,4.54,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-38.6,True,159,55.35,23.61,14.85,10.82,2.18,17.44,4.57,1.6,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary,-38.6,True,187,57.22,34.19,18.28,8.71,3.93,20.8,8.42,4.97,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-42.5,True,112,54.46,14.98,13.37,5.99,2.5,6.82,3.7,4.46,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-42.5,True,161,55.9,25.37,15.76,9.92,2.56,11.98,7.56,5.83,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + Ridge-Logit + LGB-Binary,-42.5,True,183,57.38,34.12,18.64,6.65,5.13,14.34,10.46,9.32,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-43.6,True,102,54.9,15.1,14.8,5.84,2.59,8.1,2.61,4.39,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-43.6,True,151,53.64,17.79,11.78,9.82,1.81,10.49,3.47,3.83,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + XGB-Binary,-43.6,True,172,55.23,25.17,14.63,10.73,2.35,14.65,6.4,4.12,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-39.8,True,108,52.78,11.62,10.76,8.7,1.34,7.91,1.13,2.58,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-39.8,True,153,56.86,27.86,18.21,9.93,2.81,16.54,7.8,3.52,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary,-39.8,True,177,58.76,38.45,21.72,8.75,4.39,23.75,9.78,4.92,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-43.7,True,105,53.33,12.02,11.45,8.7,1.38,6.79,2.67,2.56,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-43.7,True,150,56.0,24.62,16.41,10.89,2.26,10.03,10.73,3.86,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + ElasticNet + LGB-Binary,-43.7,True,167,56.89,30.03,17.98,10.89,2.76,12.32,13.66,4.05,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-37.3,True,118,55.08,17.3,14.66,6.95,2.49,9.02,1.8,6.48,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-37.3,True,177,55.37,25.69,14.51,11.85,2.17,15.22,11.67,-1.2,2
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary,-37.3,True,207,53.62,21.83,10.55,11.76,1.86,14.2,9.66,-2.03,2
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-41.1,True,119,57.14,22.24,18.69,7.03,3.16,6.95,5.76,9.53,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-41.1,True,171,55.56,25.28,14.78,8.95,2.82,15.33,7.01,2.94,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + XGB-Binary + LGB-Binary,-41.1,True,199,54.77,25.09,12.61,8.97,2.8,15.21,6.98,2.9,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-37.4,True,118,55.93,19.38,16.42,7.96,2.43,9.89,2.88,6.61,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-37.4,True,176,57.95,34.99,19.88,9.92,3.53,19.36,10.76,4.87,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + RandomForest + CatBoost-Binary + LGB-Binary,-37.4,True,202,56.44,32.83,16.25,8.83,3.72,21.34,8.58,2.91,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-43.4,True,106,51.89,9.35,8.82,8.73,1.07,5.95,2.94,0.46,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-43.4,True,155,55.48,24.4,15.74,8.54,2.86,13.74,7.31,3.35,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary,-43.4,True,174,55.17,25.74,14.79,11.54,2.23,17.8,7.42,0.52,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-39.6,True,109,52.29,11.04,10.13,11.7,0.94,9.32,4.23,-2.51,2
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-39.6,True,155,57.42,30.05,19.39,6.89,4.36,20.82,3.41,5.82,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary,-39.6,True,180,56.11,29.46,16.37,9.61,3.07,18.0,7.48,3.98,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-43.5,True,107,50.47,6.14,5.74,12.7,0.48,5.79,6.06,-5.71,2
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-43.5,True,152,52.63,14.21,9.35,7.54,1.88,6.96,3.31,3.94,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + ElasticNet + LGB-Binary,-43.5,True,167,53.29,17.65,10.57,10.54,1.67,11.26,4.45,1.94,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-37.7,True,111,55.86,18.78,16.92,5.96,3.15,11.2,5.07,2.51,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-37.7,True,178,56.74,30.68,17.24,9.78,3.14,19.65,11.33,-0.3,2
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary,-37.7,True,211,56.87,35.95,17.04,8.94,4.02,23.07,10.99,1.89,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-41.5,True,109,52.29,9.39,8.61,7.05,1.33,3.65,2.4,3.34,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-41.5,True,174,56.32,28.25,16.24,8.88,3.18,14.08,11.33,2.84,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + XGB-Binary + LGB-Binary,-41.5,True,199,55.78,29.31,14.73,8.88,3.3,15.37,10.88,3.06,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-37.8,True,110,51.82,9.07,8.25,8.71,1.04,7.59,3.11,-1.63,2
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-37.8,True,176,57.95,34.78,19.76,8.85,3.93,22.3,10.75,1.73,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + Ridge-Logit + CatBoost-Binary + LGB-Binary,-37.8,True,199,56.78,33.72,16.94,8.85,3.81,19.4,14.44,-0.12,2
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-39.1,True,106,53.77,13.79,13.01,6.7,2.06,9.2,3.04,1.55,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-39.1,True,164,54.88,23.04,14.05,10.75,2.14,17.75,5.53,-0.24,2
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary,-39.1,True,201,56.22,32.15,16.0,9.74,3.3,21.86,8.26,2.03,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-42.8,True,100,52.0,8.49,8.49,8.79,0.97,4.65,1.37,2.47,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-42.8,True,161,55.9,26.02,16.16,8.71,2.99,10.22,11.76,4.04,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + XGB-Binary + LGB-Binary,-42.8,True,185,56.76,31.71,17.14,6.85,4.63,13.18,13.44,5.09,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-39.1,True,108,51.85,9.25,8.56,9.7,0.95,5.56,3.08,0.61,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-39.1,True,157,56.69,27.84,17.73,10.73,2.59,16.08,11.98,-0.22,2
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + ElasticNet + CatBoost-Binary + LGB-Binary,-39.1,True,186,58.06,36.76,19.76,9.71,3.79,19.04,16.74,0.98,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.1,True,118,55.08,17.05,14.45,9.95,1.71,8.82,6.7,1.53,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.1,True,205,54.63,25.31,12.35,7.88,3.21,17.15,4.28,3.88,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ExtraTrees + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.1,True,228,53.07,20.35,8.93,8.88,2.29,12.1,5.4,2.85,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-42.2,True,108,57.41,21.29,19.71,3.96,5.38,10.15,3.68,7.46,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-42.2,True,161,54.66,21.41,13.3,7.67,2.79,12.22,3.3,5.89,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-42.2,True,187,56.68,31.91,17.06,8.85,3.61,16.62,9.22,6.07,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-38.4,True,108,55.56,17.42,16.13,7.79,2.24,10.82,4.23,2.37,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-38.4,True,164,56.1,26.46,16.13,7.73,3.42,19.26,1.39,5.81,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-38.4,True,187,56.68,32.08,17.16,7.73,4.15,16.8,9.44,5.84,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-42.3,True,107,55.14,15.76,14.73,6.96,2.26,7.85,4.48,3.43,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-42.3,True,158,53.16,16.05,10.16,8.61,1.86,8.77,0.33,6.95,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-42.3,True,176,55.68,26.81,15.23,7.82,3.43,13.46,6.32,7.03,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-36.1,True,124,58.06,25.1,20.24,5.97,4.2,13.92,4.8,6.38,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-36.1,True,187,56.15,29.18,15.6,5.86,4.98,16.25,10.09,2.84,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-36.1,True,212,54.72,26.23,12.37,9.54,2.75,16.4,7.91,1.92,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-39.9,True,123,56.91,21.45,17.44,7.68,2.79,10.8,3.42,7.23,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-39.9,True,181,56.35,28.9,15.97,6.88,4.2,14.08,10.81,4.01,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-39.9,True,207,54.59,25.33,12.24,9.88,2.56,14.38,11.93,-0.98,2
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-36.3,True,122,55.74,18.44,15.11,7.89,2.34,13.6,1.52,3.32,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-36.3,True,185,57.84,35.93,19.42,6.85,5.25,20.3,9.57,6.06,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-36.3,True,211,55.92,31.81,15.08,8.85,3.59,17.4,11.4,3.01,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-37.5,True,114,55.26,17.17,15.06,7.0,2.45,10.97,0.86,5.34,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-37.5,True,176,56.25,28.51,16.2,6.74,4.23,17.3,7.23,3.98,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-37.5,True,208,54.81,26.29,12.64,8.85,2.97,16.29,7.08,2.92,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-41.3,True,112,56.25,18.89,16.87,7.65,2.47,7.85,2.54,8.5,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-41.3,True,173,56.07,27.3,15.78,6.86,3.98,12.17,9.07,6.06,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-41.3,True,193,55.96,29.33,15.2,8.97,3.27,13.18,11.22,4.93,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-37.6,True,112,54.46,14.68,13.11,7.96,1.84,9.62,-0.42,5.48,2
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-37.6,True,171,59.06,37.91,22.17,6.71,5.65,20.03,12.83,5.05,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-37.6,True,197,58.88,41.92,21.28,7.82,5.36,20.34,15.72,5.86,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-34.2,True,140,58.57,29.03,20.74,8.12,3.58,15.97,7.46,5.6,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-34.2,True,210,53.81,21.83,10.4,8.04,2.72,16.15,2.98,2.7,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-34.2,True,234,53.42,22.35,9.55,9.94,2.25,11.35,9.33,1.67,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-37.5,True,113,56.64,20.84,18.44,5.61,3.71,14.12,5.2,1.52,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-37.5,True,180,56.11,28.36,15.76,6.94,4.09,16.42,9.33,2.61,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-37.5,True,213,56.34,33.96,15.94,8.94,3.8,19.04,12.12,2.8,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-41.3,True,115,54.78,15.78,13.72,5.96,2.65,7.82,3.47,4.49,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-41.3,True,174,54.02,20.0,11.49,8.85,2.26,11.59,6.19,2.22,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-41.3,True,201,56.72,33.86,16.85,8.85,3.83,18.43,10.9,4.53,3
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-37.7,True,112,55.36,17.12,15.29,7.61,2.25,11.54,6.2,-0.62,2
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-37.7,True,173,55.49,25.0,14.45,9.82,2.55,14.9,9.43,0.67,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-37.7,True,201,56.72,33.37,16.6,10.85,3.08,18.39,15.13,-0.15,2
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-34.8,True,139,54.68,17.23,12.4,6.91,2.49,10.36,5.57,1.3,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-34.8,True,209,55.02,27.33,13.08,9.88,2.77,15.4,11.9,0.03,3
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-34.8,True,230,53.91,24.34,10.58,10.88,2.24,12.4,11.94,0.0,2
+BTTS_X47_hl1.5,5,OPT_A,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.3,True,118,55.93,18.82,15.95,5.87,3.21,10.59,2.66,5.57,3
+BTTS_X47_hl1.5,5,OPT_B,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.3,True,197,54.31,23.12,11.74,9.85,2.35,17.07,6.13,-0.08,2
+BTTS_X47_hl1.5,5,OPT_C,Calibrated-SVM + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-36.3,True,216,55.56,30.36,14.06,9.88,3.07,17.3,9.17,3.89,3
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-39.9,True,107,54.21,13.81,12.91,4.94,2.8,8.01,1.56,4.24,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-39.9,True,160,56.25,26.87,16.79,7.68,3.5,13.51,8.13,5.23,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + XGB-Binary,-39.9,True,188,54.79,24.96,13.28,11.79,2.12,12.62,10.08,2.26,3
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-36.1,True,111,54.95,16.4,14.77,7.8,2.1,12.08,4.06,0.26,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-36.1,True,159,54.09,19.1,12.01,9.56,2.0,16.27,4.3,-1.47,2
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary,-36.1,True,190,53.68,20.89,10.99,12.74,1.64,15.71,7.43,-2.25,2
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-40.0,True,111,53.15,11.54,10.4,8.96,1.29,8.88,3.45,-0.79,2
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-40.0,True,159,54.72,21.18,13.32,6.57,3.22,11.09,7.19,2.9,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + ElasticNet + LGB-Binary,-40.0,True,178,55.06,24.37,13.69,7.85,3.1,10.1,12.38,1.89,3
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-33.7,True,119,59.66,27.8,23.36,4.97,5.59,14.96,6.59,6.25,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-33.7,True,186,56.45,30.34,16.31,9.89,3.07,16.42,12.15,1.77,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary,-33.7,True,214,53.74,22.41,10.47,11.89,1.88,15.64,9.97,-3.2,2
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-37.5,True,121,57.02,21.21,17.53,8.65,2.45,9.84,3.13,8.24,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-37.5,True,179,56.42,28.69,16.03,9.88,2.9,14.11,10.64,3.94,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + XGB-Binary + LGB-Binary,-37.5,True,206,53.88,22.05,10.7,11.78,1.87,11.35,10.81,-0.11,2
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-33.9,True,117,57.26,21.3,18.21,5.99,3.56,12.72,4.4,4.18,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-33.9,True,183,56.83,31.35,17.13,8.82,3.55,19.2,7.2,4.95,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + RandomForest + Ridge-Logit + CatBoost-Binary + LGB-Binary,-33.9,True,212,55.19,28.32,13.36,10.82,2.62,14.4,11.99,1.93,3
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-35.1,True,112,56.25,18.94,16.91,5.91,3.2,10.98,3.65,4.31,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-35.1,True,174,55.75,26.52,15.24,10.78,2.46,18.6,7.18,0.74,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary,-35.1,True,205,53.66,21.28,10.38,11.89,1.79,16.68,7.94,-3.34,2
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-38.9,True,112,55.36,16.41,14.65,6.65,2.47,7.86,1.16,7.39,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-38.9,True,170,55.29,24.09,14.17,8.77,2.75,12.17,7.87,4.05,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + RandomForest + ElasticNet + XGB-Binary + LGB-Binary,-38.9,True,198,54.55,24.06,12.15,9.16,2.63,10.18,9.96,3.92,3
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-35.2,True,112,56.25,18.74,16.73,6.96,2.69,10.77,3.46,4.51,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-35.2,True,170,55.29,24.26,14.27,9.76,2.49,16.03,5.26,2.97,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + RandomForest + ElasticNet + CatBoost-Binary + LGB-Binary,-35.2,True,195,55.38,27.21,13.95,9.82,2.77,15.04,9.25,2.92,3
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-31.6,True,140,57.14,24.28,17.34,10.14,2.39,13.83,5.04,5.41,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-31.6,True,213,53.52,19.97,9.38,9.3,2.15,16.15,2.11,1.71,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + RandomForest + XGB-Binary + CatBoost-Binary + LGB-Binary,-31.6,True,236,52.97,19.43,8.23,10.9,1.78,9.15,8.63,1.65,3
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-35.2,True,118,53.39,13.65,11.57,6.21,2.2,11.21,3.03,-0.59,2
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-35.2,True,179,56.98,31.88,17.81,8.88,3.59,16.64,13.21,2.03,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-35.2,True,218,55.05,29.24,13.41,11.98,2.44,14.04,16.05,-0.85,2
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-38.9,True,115,52.17,9.42,8.19,8.87,1.06,7.68,2.47,-0.73,2
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-38.9,True,168,55.36,24.12,14.36,6.68,3.61,10.88,9.04,4.2,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-38.9,True,202,54.46,24.38,12.07,8.85,2.75,11.23,10.86,2.29,3
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-35.3,True,118,53.39,12.93,10.96,7.78,1.66,10.57,5.12,-2.76,2
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-35.3,True,168,54.17,19.99,11.9,9.76,2.05,12.06,8.25,-0.32,2
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-35.3,True,204,54.41,24.35,11.94,11.86,2.05,12.39,16.17,-4.21,2
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.3,True,131,55.73,18.9,14.43,6.45,2.93,12.4,4.33,2.17,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.3,True,207,55.56,29.13,14.07,11.78,2.47,15.27,14.93,-1.07,2
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.3,True,228,54.39,26.21,11.5,12.78,2.05,10.4,14.93,0.88,3
+BTTS_X47_hl1.5,5,OPT_A,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-33.8,True,116,54.31,14.66,12.64,7.87,1.86,8.6,3.45,2.61,3
+BTTS_X47_hl1.5,5,OPT_B,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-33.8,True,196,55.1,25.97,13.25,11.87,2.19,16.07,8.93,0.97,3
+BTTS_X47_hl1.5,5,OPT_C,ExtraTrees + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-33.8,True,219,53.88,23.0,10.5,10.82,2.13,11.1,9.9,2.0,3
+BTTS_X47_hl1.5,5,OPT_A,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-33.5,True,117,55.56,17.69,15.12,4.33,4.09,12.74,3.56,1.39,3
+BTTS_X47_hl1.5,5,OPT_B,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-33.5,True,202,54.46,24.61,12.18,8.54,2.88,13.5,10.26,0.85,3
+BTTS_X47_hl1.5,5,OPT_C,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary,-33.5,True,227,53.3,22.04,9.71,11.51,1.91,12.04,11.09,-1.09,2
+BTTS_X47_hl1.5,5,OPT_A,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-37.3,True,117,54.7,15.16,12.96,6.16,2.46,9.77,2.18,3.21,3
+BTTS_X47_hl1.5,5,OPT_B,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-37.3,True,180,55.0,23.98,13.32,7.85,3.05,8.93,7.64,7.41,3
+BTTS_X47_hl1.5,5,OPT_C,RandomForest + Ridge-Logit + ElasticNet + XGB-Binary + LGB-Binary,-37.3,True,209,55.02,27.72,13.26,9.85,2.81,10.42,13.91,3.39,3
+BTTS_X47_hl1.5,5,OPT_A,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-33.7,True,115,54.78,15.12,13.15,4.98,3.04,12.49,3.33,-0.7,2
+BTTS_X47_hl1.5,5,OPT_B,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-33.7,True,191,56.02,29.31,15.35,8.82,3.32,16.05,11.27,1.99,3
+BTTS_X47_hl1.5,5,OPT_C,RandomForest + Ridge-Logit + ElasticNet + CatBoost-Binary + LGB-Binary,-33.7,True,215,55.35,29.34,13.65,9.82,2.99,12.29,16.11,0.94,3
+BTTS_X47_hl1.5,5,OPT_A,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-30.3,True,152,57.24,26.33,17.32,7.05,3.73,13.61,8.21,4.51,3
+BTTS_X47_hl1.5,5,OPT_B,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-30.3,True,209,53.11,18.08,8.65,9.17,1.97,13.2,5.34,-0.46,2
+BTTS_X47_hl1.5,5,OPT_C,RandomForest + Ridge-Logit + XGB-Binary + CatBoost-Binary + LGB-Binary,-30.3,True,239,51.88,14.61,6.11,13.07,1.12,8.4,8.67,-2.46,2
+BTTS_X47_hl1.5,5,OPT_A,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-31.8,True,139,57.55,25.65,18.45,6.95,3.69,12.76,7.18,5.71,3
+BTTS_X47_hl1.5,5,OPT_B,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-31.8,True,204,53.92,20.96,10.27,7.15,2.93,16.0,2.34,2.62,3
+BTTS_X47_hl1.5,5,OPT_C,RandomForest + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-31.8,True,231,53.25,20.53,8.89,10.08,2.04,11.3,7.67,1.56,3
+BTTS_X47_hl1.5,5,OPT_A,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.1,True,127,55.12,16.85,13.27,5.05,3.34,9.31,7.44,0.1,3
+BTTS_X47_hl1.5,5,OPT_B,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.1,True,211,52.61,17.06,8.09,11.85,1.44,8.02,10.88,-1.84,2
+BTTS_X47_hl1.5,5,OPT_C,Ridge-Logit + ElasticNet + XGB-Binary + CatBoost-Binary + LGB-Binary,-32.1,True,231,52.38,17.41,7.54,12.78,1.36,9.4,10.93,-2.92,2
