@@ -1,7 +1,7 @@
 # QUANTITATIVE SOCCER SYNDICATE: MASTER STATE & HANDOFF CHECKPOINT
-**Generated**: 2026-12-21T19:50:00+11:00  
+**Generated**: 2026-12-22T10:48:00+11:00  
 **Engine Standard**: **Oracle Unified Single-Brain vNext.3 (100% Zero-FDUK | Multi-Paradigm Encyclopedia + Per-League Custom Regimes)**  
-**Master DB Hydration Status**: Monotonically hydrated with **160,342** validated OptiPlex healed patches (`+52,575` OU2.5, `+27,286` BTTS, `+22,439` DC_FT; modern Eredivisie `OU25=97.0%, BTTS=89.3%`; modern Eliteserien `OU25=97.3%, BTTS=96.0%`). Scraper (`soccer_historical.py`, `heal_corrupt_odds.py`, `sync_latest_soccer_historical.py`) live-verified across `1X2`, `OU25`, `BTTS`, `DC`, and `DNB` with non-halting EPL Canary check.  
+**Master DB Hydration Status**: Monotonically hydrated to **`1,266,259` rows** (`+7,789` brand-new completed matches up to `20 Dec 2026` + `160,423` validated OptiPlex healed patches; `2025–2026` coverage: Serie A `OU25=99.6%/BTTS=99.7%/DNB=83.8%`, Bundesliga `OU25=98.4%/BTTS=97.8%/DNB=90.2%`, Eredivisie `OU25=97.6%/BTTS=97.4%/DNB=47.5%`, Eliteserien `OU25=95.1%/BTTS=92.6%/DNB=10.2%`). Scraper (`soccer_historical.py`, `heal_corrupt_odds.py`, `sync_latest_soccer_historical.py`) live-verified across `1X2`, `OU25`, `BTTS`, `DC`, and `DNB` with non-halting EPL Canary check.  
 **Machine-Verified Ledger**: [`sports/soccer/reports/oracle_champions_registry.json`](file:///d:/Project/Desk/sports/soccer/reports/oracle_champions_registry.json) & [`sports/soccer/reports/clean_audit_summary.json`](file:///d:/Project/Desk/sports/soccer/reports/clean_audit_summary.json)  
 **Global Dashboard**: [`sports/soccer/reports/global_syndicate_interactive_equity_visualizer.html`](file:///d:/Project/Desk/sports/soccer/reports/global_syndicate_interactive_equity_visualizer.html)
 
