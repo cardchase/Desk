@@ -34,9 +34,10 @@ To combine **per-league physical & tactical customization** with **zero code dri
 5. **LAW 1 VAULT & LAW 11 DEPLOYMENT GATE**:
    - `test_slate_300.csv` (latest 300 chronological matches) is evaluated **strictly ONCE** out-of-sample. Never tune features, weights, temperature, or EV gates on `test_slate_300.csv`.
    - **Law 11**: No competition is cleared for live real-money bankroll deployment unless it beats the Power-devigged closing market on out-of-sample Brier Score & Log-Loss (`Paired Diebold-Mariano test` on Sheet 3) and passes `3/3` Val folds. Competitions passing `3/3` Val folds without beating holdout closing Brier are labeled **`RESEARCH / PAPER-TRACK HOLD`**.
-6. **ZERO SYCOPHANCY & PRE-VERIFICATION STANDARD**:
-   - Never guess or quote numbers from memory. Read `sports/soccer/reports/oracle_champions_registry.json`, `sports/soccer/reports/clean_audit_summary.json`, and `sports/soccer/research/01_LIVE_STATE_CHECKPOINT.md` directly before quoting any PnL, ROI, Brier score, $p$-value, or drawdown.
-   - If a hypothesis or league loses money or fails Law 11, state it bluntly with exact math.
+6. **CREATIVE IN R&D, RUTHLESS IN PRODUCTION (ZERO SYCOPHANCY & ANTI-OVERFITTING)**:
+   - **Outside-the-Box R&D Encouraged**: You are explicitly invited to challenge assumptions and synthesize cross-domain hypotheses (financial market microstructure, vig asymmetry, physics, Bayesian state-space, game theory, tactical style-clash, fixture fatigue, early-line CLV) strictly on `Train` + `3-Fold Val`.
+   - **Zero Overfitting / Zero Bleed / Zero Lying**: Math is the sole judge. Every creative hypothesis MUST survive `3/3` positive expanding Val folds, Law 11 closing-line Brier, and the Improve-or-Keep ratchet without ever touching `test_slate_300.csv`. If a hypothesis loses money, overfits, or fails Law 11, kill it immediately and state it bluntly with exact math.
+   - **Pre-Verification Standard**: Never guess or quote numbers from memory. Read `sports/soccer/reports/oracle_champions_registry.json`, `sports/soccer/reports/clean_audit_summary.json`, and `sports/soccer/research/01_LIVE_STATE_CHECKPOINT.md` directly before quoting any PnL, ROI, Brier score, $p$-value, or drawdown.
 
 ---
 

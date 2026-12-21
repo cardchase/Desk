@@ -22,16 +22,20 @@ EXCLUDE_DIRS = {
     '.vibe_cache',
 }
 
-# Specific files to exclude (e.g. huge synthetic benchmark files)
+# Specific files to exclude (e.g. huge synthetic benchmark files & auto-rebuilt caches)
 EXCLUDE_FILES = {
     'dummy_10m.csv',
     'dummy_10m.parquet',
+    'soccer_historical.parquet',
+    '.soccer_historical_parquet.meta',
+    'test_football_data.csv',
 }
 
-# File extensions to exclude
+# File extensions to exclude (redundant .bak snapshots double zip size when master files are already archived)
 EXCLUDE_EXTS = {
     '.pyc',
     '.tmp',
+    '.bak',
 }
 
 
@@ -70,8 +74,8 @@ def create_backup(source_dir: str = '.', dest_dir: str = r'D:\Project') -> str:
                 if ext.lower() in EXCLUDE_EXTS:
                     continue
 
-                # Exclude root zip files or temporary logs if any
-                if ext.lower() == '.zip':
+                # Exclude root zip files, timestamped .bak_* snapshots, or temporary logs
+                if ext.lower() == '.zip' or '.bak_' in file.lower():
                     continue
 
                 full_path = os.path.join(root, file)
