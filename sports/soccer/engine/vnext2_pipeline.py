@@ -54,7 +54,7 @@ import xgboost as xgb
 from catboost import CatBoostClassifier
 from scipy import stats
 from scipy.optimize import minimize
-from scipy.special import expit, logit
+from scipy.special import expit, gammaln, logit
 from sklearn.ensemble import ExtraTreesClassifier, RandomForestClassifier
 from sklearn.linear_model import LogisticRegression, PoissonRegressor
 from sklearn.metrics import brier_score_loss, log_loss
@@ -195,6 +195,8 @@ class LeagueCustomConfig:
     tot_model_specs: List[Tuple[str, str, float]] = field(default_factory=list)
     bt_model_specs: List[Tuple[str, str, float]] = field(default_factory=list)
     min_w_sdc: float = 0.25
+    forward_coherent_dc: bool = False
+    full_spectrum_tail_w_flip: float = 0.0
     notes: str = ""
 
 
@@ -385,6 +387,8 @@ def load_optional_league_custom_plugin(league_dir: Path) -> Optional[LeagueCusto
             tot_model_specs=list(cfg.tot_model_specs),
             bt_model_specs=list(cfg.bt_model_specs),
             min_w_sdc=cfg.min_w_sdc,
+            forward_coherent_dc=bool(getattr(cfg, "forward_coherent_dc", False)),
+            full_spectrum_tail_w_flip=float(getattr(cfg, "full_spectrum_tail_w_flip", 0.0)),
             notes=cfg.notes,
         )
     return None
@@ -676,6 +680,209 @@ def project_league_native_scoreline(
     return 1, 1
 
 
+def _build_upgraded_dibp_matrix(
+    lh: float,
+    la: float,
+    rho: float = -0.078,
+    delta_diag: float = 0.010,
+    max_goals: int = 9,
+) -> np.ndarray:
+    """
+    Karlis-Ntzoufras Diagonal-Inflated Dixon-Coles Scoreline Matrix (DIBP-MLE):
+    Applies low-score coupling `rho` on {0,1}x{0,1} plus diagonal draw inflation `delta_diag`.
+    """
+    lh = max(0.08, float(lh))
+    la = max(0.08, float(la))
+    k = np.arange(max_goals, dtype=float)
+    ph_k = np.exp(-lh + k * math.log(lh) - gammaln(k + 1.0))
+    pa_k = np.exp(-la + k * math.log(la) - gammaln(k + 1.0))
+    mat = np.outer(ph_k, pa_k)
+    if abs(rho) > 1e-6:
+        mat[0, 0] *= max(0.05, 1.0 - lh * la * rho)
+        mat[0, 1] *= max(0.05, 1.0 + lh * rho)
+        mat[1, 0] *= max(0.05, 1.0 + la * rho)
+        mat[1, 1] *= max(0.05, 1.0 - rho)
+    mat = np.clip(mat, 1e-12, 1.0)
+    mat /= mat.sum()
+    if abs(delta_diag) > 1e-6:
+        d_raw = np.diag(mat).copy()
+        d_sum = float(d_raw.sum())
+        if d_sum > 1e-9:
+            diag_p = np.zeros_like(mat)
+            np.fill_diagonal(diag_p, d_raw / d_sum)
+            mat = (1.0 - delta_diag) * mat + delta_diag * diag_p
+            mat = np.clip(mat, 1e-12, 1.0)
+            mat /= mat.sum()
+    return mat
+
+
+def _extract_dibp_matrix_metrics(mat: np.ndarray) -> Tuple[float, float, float, float, float, float, float, float]:
+    g = np.arange(mat.shape[0], dtype=float)
+    ex_h = float((mat.sum(axis=1) * g).sum())
+    ex_a = float((mat.sum(axis=0) * g).sum())
+    pm_h = float(np.tril(mat, k=-1).sum())
+    pm_d = float(np.trace(mat))
+    pm_a = float(np.triu(mat, k=1).sum())
+    p_ov = float(sum(mat[r, c] for r in range(mat.shape[0]) for c in range(mat.shape[1]) if r + c >= 3))
+    p_bt = float(mat[1:, 1:].sum())
+    p_4p = float(sum(mat[r, c] for r in range(mat.shape[0]) for c in range(mat.shape[1]) if r + c >= 4))
+    return ex_h, ex_a, pm_h, pm_d, pm_a, p_ov, p_bt, p_4p
+
+
+def _solve_forward_dc_base_xgs(df: pd.DataFrame, aux_df: pd.DataFrame) -> np.ndarray:
+    arr = np.zeros((len(df), 2), dtype=float)
+    df_r = df.reset_index(drop=True)
+    aux_r = aux_df.reset_index(drop=True)
+    for i in range(len(df_r)):
+        r = df_r.iloc[i]
+        o1, ox, o2 = safe_float(r.get("FT_HomeOdds")), safe_float(r.get("FT_DrawOdds")), safe_float(r.get("FT_AwayOdds"))
+        sdc_ov = safe_float(aux_r.iloc[i].get("sdc_ov25"))
+        p_ov_cross = sdc_ov if math.isfinite(sdc_ov) else float(aux_r.iloc[i]["dc_pov"])
+        xh, xa, _, _, _ = _solve_match_display_xgs(
+            o1, ox, o2, p_ov_cross, safe_float(aux_r.iloc[i].get("p_mkt_ov25")),
+            float(aux_r.iloc[i]["dc_lh"]), float(aux_r.iloc[i]["dc_la"]), -0.06, 0.0,
+        )
+        arr[i] = [xh, xa]
+    return arr
+
+
+def _fit_forward_coherent_dc_mle(val_df: pd.DataFrame, aux_val: pd.DataFrame) -> Tuple[Dict[str, float], np.ndarray]:
+    """Fits `(scale_H, scale_A, rho, delta_diag)` strictly on `val_df` by exact Scoreline NLL MLE."""
+    base_v = _solve_forward_dc_base_xgs(val_df, aux_val)
+    yh_v = val_df["FT_HomeScore"].values.astype(int)
+    ya_v = val_df["FT_AwayScore"].values.astype(int)
+
+    def _obj(params: np.ndarray) -> float:
+        sh, sa, rho, d_diag = params
+        nll = 0.0
+        for i in range(len(val_df)):
+            mat = _build_upgraded_dibp_matrix(sh * base_v[i, 0], sa * base_v[i, 1], rho=rho, delta_diag=d_diag)
+            nll -= math.log(max(1e-9, float(mat[min(yh_v[i], 8), min(ya_v[i], 8)])))
+        return nll / max(1, len(val_df))
+
+    res = minimize(
+        _obj,
+        x0=[0.99, 1.02, -0.08, 0.01],
+        bounds=[(0.90, 1.12), (0.90, 1.12), (-0.20, 0.10), (-0.04, 0.10)],
+        method="L-BFGS-B",
+        options={"maxiter": 40},
+    )
+    sh, sa, rho_opt, d_diag_opt = [float(x) for x in res.x]
+    return {
+        "scale_h": round(sh, 4),
+        "scale_a": round(sa, 4),
+        "rho": round(rho_opt, 4),
+        "delta_diag": round(d_diag_opt, 4),
+        "val_nll": round(float(res.fun), 4),
+    }, base_v
+
+
+def _fit_full_spectrum_tail_quantiles(
+    val_df: pd.DataFrame,
+    stats_v: List[Tuple[float, float, float, float, float, float, float, float]],
+    w_flip: float = 1.4,
+) -> Dict[str, float]:
+    yh = val_df["FT_HomeScore"].values.astype(int)
+    ya = val_df["FT_AwayScore"].values.astype(int)
+    p_ov_v = np.array([s[5] for s in stats_v])
+    p_bt_v = np.array([s[6] for s in stats_v])
+    p4p_v = np.array([s[7] for s in stats_v])
+    sup_v = np.array([abs(s[2] - s[4]) for s in stats_v])
+    dirs_v = np.array([1 if (s[2] - s[3]) > w_flip * s[4] else (-1 if (s[4] - s[3]) > w_flip * s[2] else 0) for s in stats_v])
+
+    dr_m = (yh == ya)
+    r_00 = float(np.mean(yh[dr_m] == 0)) if dr_m.any() else 0.24
+    r_22p = float(np.mean(yh[dr_m] >= 2)) if dr_m.any() else 0.26
+
+    dr_idx = (dirs_v == 0)
+    dr_ov = p_ov_v[dr_idx] if dr_idx.sum() >= 20 else p_ov_v
+    dr_p4 = p4p_v[dr_idx] if dr_idx.sum() >= 20 else p4p_v
+    hw_idx = (dirs_v == 1)
+    hw_sup = sup_v[hw_idx] if hw_idx.sum() >= 20 else sup_v
+    hw_p4 = p4p_v[hw_idx] if hw_idx.sum() >= 20 else p4p_v
+    hw_bt = p_bt_v[hw_idx] if hw_idx.sum() >= 20 else p_bt_v
+    aw_idx = (dirs_v == -1)
+    aw_sup = sup_v[aw_idx] if aw_idx.sum() >= 20 else sup_v
+    aw_p4 = p4p_v[aw_idx] if aw_idx.sum() >= 20 else p4p_v
+    aw_bt = p_bt_v[aw_idx] if aw_idx.sum() >= 20 else p_bt_v
+
+    return {
+        "full_spectrum_tail": 1.0,
+        "w_flip": round(float(w_flip), 3),
+        "fav_thr": 0.44,
+        "gap_thr": 0.14,
+        "base_ov25": round(float(np.mean((yh + ya) >= 3)), 4),
+        "q_dr_00": round(float(np.quantile(dr_ov, np.clip(r_00, 0.18, 0.28))), 4),
+        "q_dr_22": round(float(np.quantile(dr_ov, np.clip(1.0 - max(r_22p, 0.30), 0.62, 0.72))), 4),
+        "q_dr_33": round(float(np.quantile(dr_p4, 0.94)), 4),
+        "q_hw_bt": round(float(np.quantile(hw_bt, 0.45)), 4),
+        "q_hw_20": round(float(np.quantile(hw_sup, 0.38)), 4),
+        "q_hw_30": round(float(np.quantile(hw_sup, 0.76)), 4),
+        "q_hw_40": round(float(np.quantile(hw_sup, 0.93)), 4),
+        "q_hw_31": round(float(np.quantile(hw_p4, 0.62)), 4),
+        "q_hw_32": round(float(np.quantile(hw_p4, 0.80)), 4),
+        "q_hw_41": round(float(np.quantile(hw_p4, 0.90)), 4),
+        "q_aw_bt": round(float(np.quantile(aw_bt, 0.45)), 4),
+        "q_aw_02": round(float(np.quantile(aw_sup, 0.38)), 4),
+        "q_aw_03": round(float(np.quantile(aw_sup, 0.78)), 4),
+        "q_aw_04": round(float(np.quantile(aw_sup, 0.94)), 4),
+        "q_aw_13": round(float(np.quantile(aw_p4, 0.62)), 4),
+        "q_aw_23": round(float(np.quantile(aw_p4, 0.80)), 4),
+        "q_aw_14": round(float(np.quantile(aw_p4, 0.90)), 4),
+    }
+
+
+def _project_full_spectrum_tail_scoreline(
+    st: Tuple[float, float, float, float, float, float, float, float],
+    cfg: Dict[str, float],
+) -> Tuple[int, int]:
+    ex_h, ex_a, pm_h, pm_d, pm_a, po, pb, p4p = st
+    w_flip = float(cfg.get("w_flip", 1.4))
+    d = 1 if (pm_h - pm_d) > w_flip * pm_a else (-1 if (pm_a - pm_d) > w_flip * pm_h else 0)
+    sup = abs(pm_h - pm_a)
+    if d == 1:
+        btts_yes = True if pb >= 0.58 else (False if pb <= 0.42 else (pb >= cfg["q_hw_bt"]))
+        if btts_yes:
+            if p4p >= cfg["q_hw_41"] and sup >= cfg["q_hw_30"]:
+                return 4, 1
+            if p4p >= cfg["q_hw_32"] and ex_a >= 1.15:
+                return 3, 2
+            if p4p >= cfg["q_hw_31"]:
+                return 3, 1
+            return 2, 1
+        if sup >= cfg["q_hw_40"] and p4p >= cfg["q_hw_31"]:
+            return 4, 0
+        if sup >= cfg["q_hw_30"] or po >= 0.58:
+            return 3, 0
+        if sup >= cfg["q_hw_20"]:
+            return 2, 0
+        return 1, 0
+    if d == -1:
+        btts_yes = True if pb >= 0.58 else (False if pb <= 0.42 else (pb >= cfg["q_aw_bt"]))
+        if btts_yes:
+            if p4p >= cfg["q_aw_14"] and sup >= cfg["q_aw_03"]:
+                return 1, 4
+            if p4p >= cfg["q_aw_23"] and ex_h >= 1.15:
+                return 2, 3
+            if p4p >= cfg["q_aw_13"]:
+                return 1, 3
+            return 1, 2
+        if sup >= cfg["q_aw_04"] and p4p >= cfg["q_aw_13"]:
+            return 0, 4
+        if sup >= cfg["q_aw_03"] or po >= 0.58:
+            return 0, 3
+        if sup >= cfg["q_aw_02"]:
+            return 0, 2
+        return 0, 1
+    if po <= cfg["q_dr_00"] and pb < 0.58:
+        return 0, 0
+    if p4p >= cfg["q_dr_33"] and po >= 0.62 and pb >= 0.60:
+        return 3, 3
+    if po >= max(0.58, cfg["q_dr_22"]):
+        return 2, 2
+    return 1, 1
+
+
 def run_director_4point_eyeball_audit(
     records: List[Dict],
     test_df: pd.DataFrame,
@@ -793,21 +1000,34 @@ class ChampionBundle:
     scoreline_cfg: Dict[str, float]
     trained_through_date: str
     n_historical_matches: int
+    forward_dc_cfg: Optional[Dict[str, float]] = None
 
     def predict_upcoming(self, upcoming_df: pd.DataFrame) -> List[Dict[str, Any]]:
         if upcoming_df.empty:
             return []
         X_tot, X_bt, _, aux_df = self.feature_builder.transform_upcoming(upcoming_df)
-        tot_spec_mat = np.vstack(
-            [_predict_single_specialist(m, X_tot[:, self.tot_feat_idx], self.rho, self.dispersion) for _, m in self.tot_models]
-        ) if self.tot_models else np.zeros((0, len(upcoming_df)))
-        bt_spec_mat = np.vstack(
-            [_predict_single_specialist(m, X_bt[:, self.bt_feat_idx], self.rho, self.dispersion) for _, m in self.bt_models]
-        ) if self.bt_models else np.zeros((0, len(upcoming_df)))
-        ml_ov = np.mean(tot_spec_mat, axis=0) if len(tot_spec_mat) else aux_df["sdc_ov25"].values
-        ml_bt = np.mean(bt_spec_mat, axis=0) if len(bt_spec_mat) else aux_df["sdc_btts"].values
-        p_ov = combine_logit_pool(aux_df["sdc_ov25"].values, ml_ov, self.w_sdc_tot, self.temp_tot)
-        p_bt = combine_logit_pool(aux_df["sdc_btts"].values, ml_bt, self.w_sdc_bt, self.temp_bt)
+        fwd_cfg = getattr(self, "forward_dc_cfg", None)
+        if fwd_cfg:
+            base_up = _solve_forward_dc_base_xgs(upcoming_df, aux_df)
+            sh_c, sa_c = float(fwd_cfg["scale_h"]), float(fwd_cfg["scale_a"])
+            rho_c, diag_c = float(fwd_cfg["rho"]), float(fwd_cfg["delta_diag"])
+            mats_up = [_build_upgraded_dibp_matrix(sh_c * base_up[i, 0], sa_c * base_up[i, 1], rho=rho_c, delta_diag=diag_c) for i in range(len(upcoming_df))]
+            stats_up = [_extract_dibp_matrix_metrics(m) for m in mats_up]
+            p_ov = np.array([s[5] for s in stats_up], dtype=float)
+            p_bt = np.array([s[6] for s in stats_up], dtype=float)
+            tot_spec_mat = np.zeros((0, len(upcoming_df)))
+            bt_spec_mat = np.zeros((0, len(upcoming_df)))
+        else:
+            tot_spec_mat = np.vstack(
+                [_predict_single_specialist(m, X_tot[:, self.tot_feat_idx], self.rho, self.dispersion) for _, m in self.tot_models]
+            ) if self.tot_models else np.zeros((0, len(upcoming_df)))
+            bt_spec_mat = np.vstack(
+                [_predict_single_specialist(m, X_bt[:, self.bt_feat_idx], self.rho, self.dispersion) for _, m in self.bt_models]
+            ) if self.bt_models else np.zeros((0, len(upcoming_df)))
+            ml_ov = np.mean(tot_spec_mat, axis=0) if len(tot_spec_mat) else aux_df["sdc_ov25"].values
+            ml_bt = np.mean(bt_spec_mat, axis=0) if len(bt_spec_mat) else aux_df["sdc_btts"].values
+            p_ov = combine_logit_pool(aux_df["sdc_ov25"].values, ml_ov, self.w_sdc_tot, self.temp_tot)
+            p_bt = combine_logit_pool(aux_df["sdc_btts"].values, ml_bt, self.w_sdc_bt, self.temp_bt)
 
         shocks = compute_3d_market_shocks(
             upcoming_df.reset_index(drop=True),
@@ -823,19 +1043,25 @@ class ChampionBundle:
             by, bn = safe_float(r.get("BTTS_Yes")), safe_float(r.get("BTTS_No"))
             dc_info = compute_executable_dc_odds(o1, ox, o2, safe_float(r.get("DC_FT_1X")), safe_float(r.get("DC_FT_X2")))
 
-            xg_h, xg_a, p1_m, px_m, p2_m = _solve_match_display_xgs(
-                o1, ox, o2, float(p_ov[i]), safe_float(aux_df.loc[i, "p_mkt_ov25"]),
-                float(aux_df.loc[i, "dc_lh"]), float(aux_df.loc[i, "dc_la"]), self.rho, self.dispersion,
-            )
-            mat_h, _, _ = harmonize_scoreline_matrix(
-                xg_h, xg_a, target_over_25=float(p_ov[i]), target_btts_yes=float(p_bt[i]),
-                max_goals=9, dixon_coles_rho=self.rho, dispersion=self.dispersion,
-            )
-            _, _, _, p1x_m, px2_m = extract_1x2_from_matrix(mat_h)
-            ws_i = float(shocks[i]["winner_shock"] or 0.0)
-            bh, ba = project_league_native_scoreline(
-                mat_h, p1_m, p2_m, p1x_m, px2_m, float(p_ov[i]), float(p_bt[i]), xg_h, xg_a, ws_i, self.scoreline_cfg,
-            )
+            if fwd_cfg:
+                xg_h, xg_a = round(sh_c * base_up[i, 0], 3), round(sa_c * base_up[i, 1], 3)
+                st_i = stats_up[i]
+                p1x_m, px2_m = float(st_i[2] + st_i[3]), float(st_i[4] + st_i[3])
+                bh, ba = _project_full_spectrum_tail_scoreline(st_i, self.scoreline_cfg)
+            else:
+                xg_h, xg_a, p1_m, px_m, p2_m = _solve_match_display_xgs(
+                    o1, ox, o2, float(p_ov[i]), safe_float(aux_df.loc[i, "p_mkt_ov25"]),
+                    float(aux_df.loc[i, "dc_lh"]), float(aux_df.loc[i, "dc_la"]), self.rho, self.dispersion,
+                )
+                mat_h, _, _ = harmonize_scoreline_matrix(
+                    xg_h, xg_a, target_over_25=float(p_ov[i]), target_btts_yes=float(p_bt[i]),
+                    max_goals=9, dixon_coles_rho=self.rho, dispersion=self.dispersion,
+                )
+                _, _, _, p1x_m, px2_m = extract_1x2_from_matrix(mat_h)
+                ws_i = float(shocks[i]["winner_shock"] or 0.0)
+                bh, ba = project_league_native_scoreline(
+                    mat_h, p1_m, p2_m, p1x_m, px2_m, float(p_ov[i]), float(p_bt[i]), xg_h, xg_a, ws_i, self.scoreline_cfg,
+                )
             alert_lbl = PLAIN_ENGLISH_SHOCK_ALERTS.get(shocks[i]["shock_alert"], shocks[i]["shock_alert"])
 
             tot_dec = _evaluate_single_unified_ticket(
@@ -1484,6 +1710,8 @@ def run_turnkey_league_pipeline(
             tot_model_specs=list(plugin_cfg.tot_model_specs) if plugin_cfg.tot_model_specs else list(auto_cfg.tot_model_specs),
             bt_model_specs=list(plugin_cfg.bt_model_specs) if plugin_cfg.bt_model_specs else list(auto_cfg.bt_model_specs),
             min_w_sdc=plugin_cfg.min_w_sdc,
+            forward_coherent_dc=bool(getattr(plugin_cfg, "forward_coherent_dc", False)),
+            full_spectrum_tail_w_flip=float(getattr(plugin_cfg, "full_spectrum_tail_w_flip", 0.0)),
             notes=plugin_cfg.notes,
         )
         cfg_src = "Custom League Plugin"
@@ -1591,19 +1819,33 @@ def run_turnkey_league_pipeline(
         temp = fit_temperature_scaler(raw_pool[ev_m], y_v[ev_m])
         return best_w, temp, apply_temperature_scaler(raw_pool, temp)
 
-    w_sdc_tot, temp_tot, p_ov_val_uni = _fit_blend_and_temp(
-        sdc_ov_val, ml_ov_val, y_ov_val, m_ov_v, aux_val["has_cross_tot"].values
-    )
-    w_sdc_bt, temp_bt, p_bt_val_uni = _fit_blend_and_temp(
-        sdc_bt_val, ml_bt_val, y_bt_val, m_bt_v, aux_val["has_cross_bt"].values
-    )
+    forward_dc_cfg: Optional[Dict[str, float]] = None
+    fwd_stats_te: List[Tuple[float, float, float, float, float, float, float, float]] = []
+    fwd_base_te: Optional[np.ndarray] = None
+
+    if lg_cfg.forward_coherent_dc:
+        forward_dc_cfg, fwd_base_v = _fit_forward_coherent_dc_mle(val_df, aux_val)
+        sh_f, sa_f = forward_dc_cfg["scale_h"], forward_dc_cfg["scale_a"]
+        best_rho, best_disp = forward_dc_cfg["rho"], 0.0
+        mats_v_f = [_build_upgraded_dibp_matrix(sh_f * fwd_base_v[i, 0], sa_f * fwd_base_v[i, 1], rho=best_rho, delta_diag=forward_dc_cfg["delta_diag"]) for i in range(len(val_df))]
+        stats_v_f = [_extract_dibp_matrix_metrics(m) for m in mats_v_f]
+        p_ov_val_uni = np.array([s[5] for s in stats_v_f], dtype=float)
+        p_bt_val_uni = np.array([s[6] for s in stats_v_f], dtype=float)
+        w_sdc_tot, temp_tot, w_sdc_bt, temp_bt = 1.0, 1.0, 1.0, 1.0
+    else:
+        w_sdc_tot, temp_tot, p_ov_val_uni = _fit_blend_and_temp(
+            sdc_ov_val, ml_ov_val, y_ov_val, m_ov_v, aux_val["has_cross_tot"].values
+        )
+        w_sdc_bt, temp_bt, p_bt_val_uni = _fit_blend_and_temp(
+            sdc_bt_val, ml_bt_val, y_bt_val, m_bt_v, aux_val["has_cross_bt"].values
+        )
 
     cal_val_ov = _paired_brier_dm_test(y_ov_val, p_ov_val_uni, aux_val["p_mkt_ov25"].values)
     cal_val_bt = _paired_brier_dm_test(y_bt_val, p_bt_val_uni, aux_val["p_mkt_btts"].values)
 
     # STEP 8: Unified & Consensus-Confirmed Single-Brain Betting Gate (3/3 Val Folds + Law 11 Val Guard) & Scoreline Fit
-    val_spec_tot_mat = np.vstack([val_preds_tot[k] for k in top4_tot_names])
-    val_spec_bt_mat = np.vstack([val_preds_bt[k] for k in top4_bt_names])
+    val_spec_tot_mat = None if lg_cfg.forward_coherent_dc else np.vstack([val_preds_tot[k] for k in top4_tot_names])
+    val_spec_bt_mat = None if lg_cfg.forward_coherent_dc else np.vstack([val_preds_bt[k] for k in top4_bt_names])
 
     tot_gate, val_tot_stats = _optimize_unified_stream_gate_on_val(
         val_df, p_ov_val_uni, aux_val, y_ov_val, "OU25_Over", "OU25_Under", "Totals", "Over 2.5", "Under 2.5", fold_size,
@@ -1619,7 +1861,10 @@ def run_turnkey_league_pipeline(
     val_bt_rows, _ = _evaluate_stream_on_slice(val_df, p_bt_val_uni, aux_val, y_bt_val, "BTTS_Yes", "BTTS_No", "BTTS", "BTTS Yes", "BTTS No", bt_gate, fold_size, spec_mat=val_spec_bt_mat)
     val_dual = _combine_dual_streams(val_tot_rows, val_bt_rows)
 
-    scoreline_cfg = derive_league_native_scoreline_thresholds(val_df, p_ov_val_uni, p_bt_val_uni)
+    if lg_cfg.forward_coherent_dc and lg_cfg.full_spectrum_tail_w_flip > 0.0:
+        scoreline_cfg = _fit_full_spectrum_tail_quantiles(val_df, stats_v_f, w_flip=lg_cfg.full_spectrum_tail_w_flip)
+    else:
+        scoreline_cfg = derive_league_native_scoreline_thresholds(val_df, p_ov_val_uni, p_bt_val_uni)
     print(
         f"[5-8] Val Locked: Totals({'ON' if tot_gate.enabled else 'OFF'}: w_SDC={w_sdc_tot:.2f}, T={temp_tot:.2f}, "
         f"{val_tot_stats['bets']}b {val_tot_stats['net_profit']:+.2f}u F={val_tot_stats['folds']}) | "
@@ -1651,10 +1896,24 @@ def run_turnkey_league_pipeline(
     y_ov_te = y_ov[test_start:n]
     y_bt_te = y_bt[test_start:n]
 
-    te_spec_tot_mat = np.vstack(te_tot_preds_list)
-    te_spec_bt_mat = np.vstack(te_bt_preds_list)
-    p_ov_te = combine_logit_pool(aux_te["sdc_ov25"].values, np.mean(te_spec_tot_mat, axis=0), w_sdc_tot, temp_tot)
-    p_bt_te = combine_logit_pool(aux_te["sdc_btts"].values, np.mean(te_spec_bt_mat, axis=0), w_sdc_bt, temp_bt)
+    if lg_cfg.forward_coherent_dc and forward_dc_cfg is not None:
+        fwd_base_te = _solve_forward_dc_base_xgs(test_df, aux_te)
+        sh_f, sa_f = forward_dc_cfg["scale_h"], forward_dc_cfg["scale_a"]
+        mats_t_f = [_build_upgraded_dibp_matrix(sh_f * fwd_base_te[i, 0], sa_f * fwd_base_te[i, 1], rho=best_rho, delta_diag=forward_dc_cfg["delta_diag"]) for i in range(n_test)]
+        fwd_stats_te = [_extract_dibp_matrix_metrics(m) for m in mats_t_f]
+        p_ov_te = np.array([s[5] for s in fwd_stats_te], dtype=float)
+        p_bt_te = np.array([s[6] for s in fwd_stats_te], dtype=float)
+        te_spec_tot_mat = None
+        te_spec_bt_mat = None
+        te_1x_eval = np.array([s[2] + s[3] for s in fwd_stats_te], dtype=float)
+        te_x2_eval = np.array([s[4] + s[3] for s in fwd_stats_te], dtype=float)
+    else:
+        te_spec_tot_mat = np.vstack(te_tot_preds_list)
+        te_spec_bt_mat = np.vstack(te_bt_preds_list)
+        p_ov_te = combine_logit_pool(aux_te["sdc_ov25"].values, np.mean(te_spec_tot_mat, axis=0), w_sdc_tot, temp_tot)
+        p_bt_te = combine_logit_pool(aux_te["sdc_btts"].values, np.mean(te_spec_bt_mat, axis=0), w_sdc_bt, temp_bt)
+        te_1x_eval = aux_te["dc_1x"].values
+        te_x2_eval = aux_te["dc_x2"].values
 
     te_tot_rows, te_tot_stats = _evaluate_stream_on_slice(test_df, p_ov_te, aux_te, y_ov_te, "OU25_Over", "OU25_Under", "Totals", "Over 2.5", "Under 2.5", tot_gate, 300, spec_mat=te_spec_tot_mat)
     te_bt_rows, te_bt_stats = _evaluate_stream_on_slice(test_df, p_bt_te, aux_te, y_bt_te, "BTTS_Yes", "BTTS_No", "BTTS", "BTTS Yes", "BTTS No", bt_gate, 300, spec_mat=te_spec_bt_mat)
@@ -1664,12 +1923,12 @@ def run_turnkey_league_pipeline(
     cal_te_bt = _paired_brier_dm_test(y_bt_te, p_bt_te, aux_te["p_mkt_btts"].values)
     cal_te_1x = _paired_brier_dm_test(
         (y_h[test_start:n] >= y_a[test_start:n]).astype(int),
-        aux_te["dc_1x"].values,
+        te_1x_eval,
         (aux_te["p1_mkt"].values + aux_te["px_mkt"].values),
     )
     cal_te_x2 = _paired_brier_dm_test(
         (y_a[test_start:n] >= y_h[test_start:n]).astype(int),
-        aux_te["dc_x2"].values,
+        te_x2_eval,
         (aux_te["p2_mkt"].values + aux_te["px_mkt"].values),
     )
 
@@ -1699,19 +1958,26 @@ def run_turnkey_league_pipeline(
         o1, ox, o2 = safe_float(r.get("FT_HomeOdds")), safe_float(r.get("FT_DrawOdds")), safe_float(r.get("FT_AwayOdds"))
         dc_odds = compute_executable_dc_odds(o1, ox, o2, safe_float(r.get("DC_FT_1X")), safe_float(r.get("DC_FT_X2")))
 
-        xg_h_i, xg_a_i, p1_m, px_m, p2_m = _solve_match_display_xgs(
-            o1, ox, o2, float(p_ov_te[i]), float(aux_te.loc[i, "p_mkt_ov25"]),
-            float(aux_te.loc[i, "dc_lh"]), float(aux_te.loc[i, "dc_la"]), best_rho, best_disp,
-        )
-        mat_h, _, _ = harmonize_scoreline_matrix(
-            xg_h_i, xg_a_i, target_over_25=float(p_ov_te[i]), target_btts_yes=float(p_bt_te[i]),
-            max_goals=9, dixon_coles_rho=best_rho, dispersion=best_disp,
-        )
-        _, _, _, p1x_m, px2_m = extract_1x2_from_matrix(mat_h)
-        ws_i = float(te_shocks[i]["winner_shock"] or 0.0)
-        bh, ba = project_league_native_scoreline(
-            mat_h, p1_m, p2_m, p1x_m, px2_m, float(p_ov_te[i]), float(p_bt_te[i]), xg_h_i, xg_a_i, ws_i, scoreline_cfg,
-        )
+        if lg_cfg.forward_coherent_dc and forward_dc_cfg is not None and fwd_base_te is not None:
+            xg_h_i = round(float(forward_dc_cfg["scale_h"]) * float(fwd_base_te[i, 0]), 3)
+            xg_a_i = round(float(forward_dc_cfg["scale_a"]) * float(fwd_base_te[i, 1]), 3)
+            st_i = fwd_stats_te[i]
+            p1x_m, px2_m = float(st_i[2] + st_i[3]), float(st_i[4] + st_i[3])
+            bh, ba = _project_full_spectrum_tail_scoreline(st_i, scoreline_cfg)
+        else:
+            xg_h_i, xg_a_i, p1_m, px_m, p2_m = _solve_match_display_xgs(
+                o1, ox, o2, float(p_ov_te[i]), float(aux_te.loc[i, "p_mkt_ov25"]),
+                float(aux_te.loc[i, "dc_lh"]), float(aux_te.loc[i, "dc_la"]), best_rho, best_disp,
+            )
+            mat_h, _, _ = harmonize_scoreline_matrix(
+                xg_h_i, xg_a_i, target_over_25=float(p_ov_te[i]), target_btts_yes=float(p_bt_te[i]),
+                max_goals=9, dixon_coles_rho=best_rho, dispersion=best_disp,
+            )
+            _, _, _, p1x_m, px2_m = extract_1x2_from_matrix(mat_h)
+            ws_i = float(te_shocks[i]["winner_shock"] or 0.0)
+            bh, ba = project_league_native_scoreline(
+                mat_h, p1_m, p2_m, p1x_m, px2_m, float(p_ov_te[i]), float(p_bt_te[i]), xg_h_i, xg_a_i, ws_i, scoreline_cfg,
+            )
         if (p1x_m > px2_m and bh < ba) or (px2_m > p1x_m and ba < bh):
             dc_contradictions += 1
 
@@ -1782,6 +2048,7 @@ def run_turnkey_league_pipeline(
         scoreline_cfg=scoreline_cfg,
         trained_through_date=ref_dt_full.strftime("%Y-%m-%d"),
         n_historical_matches=n,
+        forward_dc_cfg=forward_dc_cfg,
     )
     bundle_path = models_dir / "champion_bundle.joblib"
     joblib.dump(bundle, bundle_path, compress=3)

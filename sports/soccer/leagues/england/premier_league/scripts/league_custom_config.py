@@ -35,5 +35,7 @@ LEAGUE_CUSTOM_CONFIG = LeagueCustomConfig(
         ("LogFact-Slow", "logf", 2.8),
         ("ENetBin-Slow", "enet", 3.2),
     ],
-    notes="Custom EPL dual-speed multi-paradigm Encyclopedia configuration.",
+    forward_coherent_dc=True,
+    full_spectrum_tail_w_flip=1.4,
+    notes="Productionized Option B-2.1: Forward-Coherent Upgraded DIBP-MLE Dixon-Coles + Full-Spectrum Tail Scorelines (w_flip=1.4).",
 )

@@ -51,6 +51,8 @@ backend/uploads/
 outputs/
 catboost_info/
 sports.zip
+sports/soccer/optiplex_sync_pack.zip
+sports/soccer/data/backups/
 sports/soccer/data/soccer_historical.csv
 sports/soccer/data/soccer_historical.parquet
 sports/soccer/data/.soccer_historical_parquet.meta

@@ -1,7 +1,0 @@
-Strategy,Brier,LogLoss,Accuracy,MeanPredBTTS,ActualBTTS
-S0 Baseline Copula,0.2477,0.6886,55.0,53.76,55.0
-S1 Clean Sheet Decay (tau=0.96),0.2475,0.6882,55.33,54.88,55.0
-S2 Direct Binary Classifier,0.2475,0.6881,56.33,53.79,55.0
-S3 Dual-Engine BTTS Synthesis,0.2471,0.6873,57.0,54.34,55.0
-S4 Domain-Augmented Classifier,0.2429,0.6788,56.0,55.13,55.0
-S5 Isotonic Calibrated BTTS,0.255,0.7046,50.0,54.34,55.0

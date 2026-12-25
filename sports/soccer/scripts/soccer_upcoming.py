@@ -135,6 +135,47 @@ class SoccerUpcomingScraper:
         except Exception:
             pass
 
+    async def setup_nextgames_429_guard(self, page: Page):
+        """Transparently retries OddsPortal ajax-nextgames pagination on HTTP 429 or socket hiccups."""
+        self._ajax_completed = 0
+        self._ajax_in_flight = 0
+
+        async def handle_nextgames(route):
+            self._ajax_in_flight += 1
+            url = route.request.url
+            short_u = url.split("proxy/")[-1][:72]
+            resp = None
+            try:
+                for attempt in range(6):
+                    try:
+                        resp = await route.fetch(timeout=25000)
+                        if resp.status != 429:
+                            self._ajax_completed += 1
+                            if attempt > 0:
+                                log(f"  [429 Backoff] Recovered on try {attempt + 1} -> {short_u}")
+                            await route.fulfill(response=resp)
+                            return
+                        wait_s = 5.0 * (attempt + 1)
+                        log(f"  [429 Backoff] Rate-limited on {short_u} -> waiting {wait_s:.0f}s (try {attempt + 2}/6)...")
+                        await asyncio.sleep(wait_s)
+                    except Exception as exc:
+                        wait_s = 3.0 * (attempt + 1)
+                        log(f"  [Ajax Retry] Transient fetch error ({type(exc).__name__}) on {short_u} -> waiting {wait_s:.0f}s...")
+                        await asyncio.sleep(wait_s)
+                if resp is not None:
+                    await route.fulfill(response=resp)
+                else:
+                    await route.continue_()
+            except Exception:
+                try:
+                    await route.continue_()
+                except Exception:
+                    pass
+            finally:
+                self._ajax_in_flight = max(0, self._ajax_in_flight - 1)
+
+        await page.route("**/proxy/ajax-nextgames/**", handle_nextgames)
+
     async def extract_day_overview_matches(self, page: Page, date_obj: datetime) -> Dict[str, Any]:
         """Harvests all upcoming matches for the active day displayed on the overview page."""
         for _ in range(5):
@@ -144,32 +185,86 @@ class SoccerUpcomingScraper:
             except Exception:
                 await page.wait_for_timeout(500)
 
-        # Progressive scroll-and-wait loop matching soccer_historical architecture
-        seen_urls_step = 0
-        stagnant_cycles = 0
-        for step in range(50):
-            await page.evaluate("window.scrollBy(0, 1000)")
-            await page.wait_for_timeout(1000)
+        # Allow OddsPortal's client-side timezone swap (e.g. UTC+2 -> local TZ page=1) to settle before scrolling
+        await page.wait_for_timeout(2500)
+        while getattr(self, "_ajax_in_flight", 0) > 0:
+            await page.wait_for_timeout(400)
 
-            # Check new match links hydrated into the DOM
-            current_count = await page.evaluate(r"""() => {
+        # Full-universe progressive scroll-and-hydrate loop:
+        # Never stop early mid-page or while an ajax-nextgames 429-backoff retry is in flight;
+        # scroll to true document bottom and nudge IntersectionObserver until all pages hydrate.
+        seen_urls_step = 0
+        bottom_stagnant = 0
+        prev_ajax = getattr(self, "_ajax_completed", 0)
+
+        for step in range(300):
+            while getattr(self, "_ajax_in_flight", 0) > 0:
+                await page.wait_for_timeout(500)
+                bottom_stagnant = 0
+
+            await page.evaluate("window.scrollBy(0, 1000)")
+            await page.wait_for_timeout(550)
+
+            while getattr(self, "_ajax_in_flight", 0) > 0:
+                await page.wait_for_timeout(500)
+                bottom_stagnant = 0
+
+            cur_ajax = getattr(self, "_ajax_completed", 0)
+            if cur_ajax > prev_ajax:
+                prev_ajax = cur_ajax
+                bottom_stagnant = 0
+                await page.wait_for_timeout(1200)
+
+            state = await page.evaluate(r"""() => {
                 let matchLinks = Array.from(document.querySelectorAll('a[href*="/football/"]')).filter(a => {
                     let l = a.href;
-                    return (l.includes('/h2h/') || /-[a-zA-Z0-9]{8}\/?(?:#.*)?$/.test(l)) && 
+                    let isH2HMatch = l.includes('/h2h/') && /\/#[a-zA-Z0-9]{6,12}$/.test(l);
+                    let isDirectMatch = !l.includes('/h2h/') && /-[a-zA-Z0-9]{8}\/?(?:#.*)?$/.test(l);
+                    return (isH2HMatch || isDirectMatch) &&
                            !l.includes('/results/') && !l.includes('/standings/') && !l.includes('/outrights/');
                 });
-                return matchLinks.length;
+                return {
+                    count: matchLinks.length,
+                    y: window.scrollY,
+                    ih: window.innerHeight,
+                    sh: document.body.scrollHeight
+                };
             }""")
+
+            current_count = state["count"]
+            at_bottom = (state["y"] + state["ih"]) >= (state["sh"] - 140)
 
             if current_count > seen_urls_step:
                 seen_urls_step = current_count
-                stagnant_cycles = 0
-            else:
-                stagnant_cycles += 1
-                if stagnant_cycles == 2:
-                    # Give extra 2.5s for slow network lazy-hydration
-                    await page.wait_for_timeout(2500)
-                if stagnant_cycles >= 5:
+                bottom_stagnant = 0
+            elif at_bottom:
+                if getattr(self, "_ajax_in_flight", 0) > 0:
+                    continue
+                bottom_stagnant += 1
+                # Nudge IntersectionObserver by scrolling slightly up then back to bottom
+                await page.evaluate("window.scrollTo(0, Math.max(0, document.body.scrollHeight - 700))")
+                await page.wait_for_timeout(350)
+                await page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                await page.wait_for_timeout(1800 if bottom_stagnant == 1 else 2500)
+                while getattr(self, "_ajax_in_flight", 0) > 0:
+                    await page.wait_for_timeout(500)
+                    bottom_stagnant = 0
+                recheck = await page.evaluate(r"""() => {
+                    let matchLinks = Array.from(document.querySelectorAll('a[href*="/football/"]')).filter(a => {
+                        let l = a.href;
+                        let isH2HMatch = l.includes('/h2h/') && /\/#[a-zA-Z0-9]{6,12}$/.test(l);
+                        let isDirectMatch = !l.includes('/h2h/') && /-[a-zA-Z0-9]{8}\/?(?:#.*)?$/.test(l);
+                        return (isH2HMatch || isDirectMatch) &&
+                               !l.includes('/results/') && !l.includes('/standings/') && !l.includes('/outrights/');
+                    });
+                    return { count: matchLinks.length, sh: document.body.scrollHeight };
+                }""")
+                cur_ajax = getattr(self, "_ajax_completed", 0)
+                if cur_ajax > prev_ajax or recheck["count"] > seen_urls_step or recheck["sh"] > state["sh"] + 50:
+                    prev_ajax = cur_ajax
+                    seen_urls_step = max(seen_urls_step, recheck["count"])
+                    bottom_stagnant = 0
+                elif bottom_stagnant >= 3:
                     break
 
         await page.evaluate("window.scrollTo(0, 0)")
@@ -181,7 +276,9 @@ class SoccerUpcomingScraper:
             let allHeaders = Array.from(document.querySelectorAll('div[class*="bg-gray-med_light"]'));
             let matchLinks = Array.from(document.querySelectorAll('a[href*="/football/"]')).filter(a => {
                 let l = a.href;
-                return (l.includes('/h2h/') || /-[a-zA-Z0-9]{8}\/?(?:#.*)?$/.test(l)) && 
+                let isH2HMatch = l.includes('/h2h/') && /\/#[a-zA-Z0-9]{6,12}$/.test(l);
+                let isDirectMatch = !l.includes('/h2h/') && /-[a-zA-Z0-9]{8}\/?(?:#.*)?$/.test(l);
+                return (isH2HMatch || isDirectMatch) && 
                        !l.includes('/results/') && !l.includes('/standings/') && !l.includes('/outrights/');
             });
 
@@ -701,6 +798,7 @@ class SoccerUpcomingScraper:
 
             page = await context.new_page()
             await Stealth().apply_stealth_async(page)
+            await self.setup_nextgames_429_guard(page)
 
             base_url = "https://www.oddsportal.com/football/"
             log(f"Navigating to day 1 landing page: {base_url}...")

@@ -202,15 +202,26 @@ class LatestSoccerSyncer:
 
     def _safe_read_master_urls(self) -> Set[str]:
         """Reads existing URLs from `soccer_historical.csv` (read-only, fast column select)."""
+        return set(self._safe_read_master_url_meta().keys())
+
+    def _safe_read_master_url_meta(self) -> Dict[str, str]:
+        """Reads `{URL: Competition}` from `soccer_historical.csv` to detect promotion/relegation tag mismatches."""
         if not os.path.exists(self.csv_path):
-            return set()
+            return {}
         for _ in range(5):
             try:
-                df = pl.read_csv(self.csv_path, columns=["URL"], schema_overrides={"URL": pl.Utf8}, ignore_errors=True)
-                return set(df["URL"].drop_nulls().to_list())
+                df = pl.read_csv(
+                    self.csv_path,
+                    columns=["URL", "Competition"],
+                    schema_overrides={"URL": pl.Utf8, "Competition": pl.Utf8},
+                    ignore_errors=True,
+                )
+                urls = df["URL"].to_list()
+                comps = df["Competition"].to_list()
+                return {u: (c or "") for u, c in zip(urls, comps) if u}
             except Exception:
                 time.sleep(0.5)
-        return set()
+        return {}
 
     def load_staging(self):
         """Loads any previously staged synced rows from CSV/.bak + active WAL."""
@@ -489,9 +500,24 @@ class LatestSoccerSyncer:
                                 return out;
                             }""")
 
+                            # Promotion/Relegation Safeguard: derive expected league slug from current `/results/` URL
+                            # so `/h2h/` matches previously mislabeled under a lower/higher division get re-tagged!
+                            url_parts = [pt for pt in comp_url.replace("https://www.oddsportal.com/football/", "").strip("/").split("/") if pt and pt != "results"]
+                            expected_slug_tokens = set(re.findall(r"[a-z0-9]+", url_parts[1].lower())) if len(url_parts) >= 2 else set()
+                            master_meta = getattr(self, "_master_url_meta", {})
+
                             page_new = 0
                             for u in links:
-                                if u not in known_urls and u not in seen_new:
+                                if u in seen_new:
+                                    continue
+                                is_unknown = u not in known_urls
+                                is_retag_needed = False
+                                if not is_unknown and expected_slug_tokens and u in master_meta:
+                                    stored_tokens = set(re.findall(r"[a-z0-9]+", (master_meta.get(u) or "").lower()))
+                                    # If zero core slug tokens match (e.g. 'championship' vs 'premier league'), re-tag!
+                                    if stored_tokens and not (expected_slug_tokens & stored_tokens):
+                                        is_retag_needed = True
+                                if is_unknown or is_retag_needed:
                                     seen_new.add(u)
                                     discovered.append(u)
                                     page_new += 1
@@ -534,7 +560,8 @@ class LatestSoccerSyncer:
 
     async def run_sync(self, mode: str = "by-date", days: int = 7, green_only: bool = True, auto_merge: bool = True):
         self.load_staging()
-        master_urls = self._safe_read_master_urls()
+        self._master_url_meta = self._safe_read_master_url_meta()
+        master_urls = set(self._master_url_meta.keys())
         known_urls = master_urls | self.attempted_urls
         self.log(f"Master SSOT contains {len(master_urls):,} existing URLs (+ {len(self.synced_rows_map):,} staged).")
 
@@ -740,10 +767,12 @@ class LatestSoccerSyncer:
                             norm[h] = None
             new_rows.append(norm)
 
-        new_df = pl.DataFrame(new_rows, schema=SCHEMA)
-        combined = pl.concat([master, new_df], how="vertical")
+        new_df = pl.DataFrame(new_rows, schema=SCHEMA).with_columns(pl.lit(1).cast(pl.Int8).alias("_is_new_sync"))
+        master_tagged = master.with_columns(pl.lit(0).cast(pl.Int8).alias("_is_new_sync"))
+        combined = pl.concat([master_tagged, new_df], how="vertical")
 
-        # Canonical deduplication keeping most complete row
+        # Canonical deduplication keeping most complete row; on equal completeness,
+        # fresh authoritative sync rows win so promotion/relegation Competition/Season tags update cleanly!
         combined = combined.with_columns([
             (
                 pl.col("FT_HomeOdds").is_not_null().cast(pl.Int8)
@@ -751,9 +780,9 @@ class LatestSoccerSyncer:
                 + pl.col("BTTS_Yes").is_not_null().cast(pl.Int8)
                 + pl.col("DC_FT_1X").is_not_null().cast(pl.Int8)
             ).alias("_completeness")
-        ]).sort("_completeness", descending=True).unique(
+        ]).sort(["_completeness", "_is_new_sync"], descending=[True, True]).unique(
             subset=["Date", "HomeTeam", "AwayTeam"], keep="first", maintain_order=True
-        ).drop("_completeness")
+        ).drop(["_completeness", "_is_new_sync"])
 
         after_n = len(combined)
         after_bad = combined.filter(build_corruption_mask()).height

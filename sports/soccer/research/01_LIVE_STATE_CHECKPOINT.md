@@ -1,7 +1,7 @@
 # QUANTITATIVE SOCCER SYNDICATE: MASTER STATE & HANDOFF CHECKPOINT
-**Generated**: 2026-12-22T10:48:00+11:00  
+**Generated**: 2026-12-25T18:10:00+11:00  
 **Engine Standard**: **Oracle Unified Single-Brain vNext.3 (100% Zero-FDUK | Multi-Paradigm Encyclopedia + Per-League Custom Regimes)**  
-**Master DB Hydration Status**: Monotonically hydrated to **`1,266,259` rows** (`+7,789` brand-new completed matches up to `20 Dec 2026` + `160,423` validated OptiPlex healed patches; `2025–2026` coverage: Serie A `OU25=99.6%/BTTS=99.7%/DNB=83.8%`, Bundesliga `OU25=98.4%/BTTS=97.8%/DNB=90.2%`, Eredivisie `OU25=97.6%/BTTS=97.4%/DNB=47.5%`, Eliteserien `OU25=95.1%/BTTS=92.6%/DNB=10.2%`). Scraper (`soccer_historical.py`, `heal_corrupt_odds.py`, `sync_latest_soccer_historical.py`) live-verified across `1X2`, `OU25`, `BTTS`, `DC`, and `DNB` with non-halting EPL Canary check.  
+**Master DB Hydration Status**: Monotonically hydrated & deduplicated to **`1,263,171` unique rows** (`+7,789` brand-new completed matches up to `20 Dec 2026` + `185,390` validated OptiPlex healed patches merged with `/h2h/` metadata preservation; `39 / 52` matched Green Tier leagues `99–100%` clean for `2015–2026`, EPL `5,091` pure rows across all `20/20` clubs incl. Coventry City with `FT_HomeOdds 100.0%`, `OU25_Over 99.6–100.0%`, `BTTS_Yes 98.7–99.3%`, `DC_FT_1X 99.3–100.0%`). Scraper (`soccer_historical.py`, `heal_corrupt_odds.py`, `sync_latest_soccer_historical.py`) live-verified across `1X2`, `OU25`, `BTTS`, `DC`, and `DNB` with non-halting EPL Canary check.  
 **Machine-Verified Ledger**: [`sports/soccer/reports/oracle_champions_registry.json`](file:///d:/Project/Desk/sports/soccer/reports/oracle_champions_registry.json) & [`sports/soccer/reports/clean_audit_summary.json`](file:///d:/Project/Desk/sports/soccer/reports/clean_audit_summary.json)  
 **Global Dashboard**: [`sports/soccer/reports/global_syndicate_interactive_equity_visualizer.html`](file:///d:/Project/Desk/sports/soccer/reports/global_syndicate_interactive_equity_visualizer.html)
 
@@ -25,7 +25,7 @@
 
 | Competition | League Regime & Source | Pure Rows | 3-Fold Val PnL | Blind 300 Holdout | Max DD | Combined OOS | Holdout Brier vs Mkt (`OU2.5 / BTTS`) | Exact / Draw % (Pred vs Act) | Winning Encyclopedia Totals Top-4 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **English Premier League** | `balanced_elite` *(Custom Plugin)* | 5,035 | `0b` (`+0.00u`) | `0b` \| **`+0.00u`** | `0.00u` | `0b` (`+0.00u`) | **`-0.1`** / `+16.8` bps | `24` / `33` \| `36.7% / 31.0%` | `ENetLogit`, `RBFSVM`, `CatBin`, `HurdleGLM` |
+| **English Premier League** | `balanced_elite` *(Custom Plugin: Forward-Coherent DIBP-MLE)* | 5,093 | `0b` (`+0.00u`) | `0b` \| **`+0.00u`** | `0.00u` | `0b` (`+0.00u`) | `+5.4` / **`-5.0`** bps | **`44`** / **`18`** \| `64.0% / 29.0%` | `DIBP-MLE (sh=0.968, sa=1.022, rho=-0.078)` |
 | **UEFA Conference League** | `continental_mismatch` *(Auto DNA)* | 1,155 | `93b` (`+25.19u`) | `45b` \| **`+2.68u`** (`+6.0%`) | `10.29u` | `138b` (**`+27.87u`**) | **`-5.3`** / `+53.3` bps | `33` / `24` \| `36.7% / 24.3%` | `MLPNet`, `HurdleGLM`, `ETBin`, `XGBPois` |
 | **Italy Serie B** | `low_block_attrition` *(Custom Plugin)* | 4,198 | `84b` (`+25.29u`) | `40b` \| **`+1.87u`** (`+4.7%`) | `4.58u` | `124b` (**`+27.16u`**) | `+5.2` / `+17.2` bps | `33` / `22` \| `61.0% / 28.7%` | `XGBPois`, `HurdleGLM`, `LGBPois`, `ETBin` |
 | **France Ligue 1** | `low_block_attrition` *(Custom Plugin)* | 3,742 | `66b` (`+12.66u`) | `17b` \| **`+0.25u`** (`+1.5%`) | `3.17u` | `83b` (**`+12.91u`**) | `+9.7` / `+59.6` bps | `27` / `34` \| `33.7% / 24.0%` | `CatBin`, `ENetLogit`, `HurdleGLM`, `LGBPois` |

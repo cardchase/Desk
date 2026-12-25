@@ -91,6 +91,11 @@ These models represent the core peer-reviewed academic literature specifically d
 * **Karlis & Ntzoufras Bivariate Poisson (2003, 2005)**: Constructs true joint bivariate Poisson distributions by introducing a shared random shock variable $Z \sim \text{Poisson}(\lambda_0)$:
   $$X = X_1 + Z, \quad Y = Y_1 + Z$$
   This allows covariance $\text{Cov}(X, Y) = \lambda_0 \ge 0$, modeling game tempo and open pitch conditions.
+* **Karlis-Ntzoufras Diagonal-Inflated Overdispersed Bivariate Poisson (`DIBP-NB`) + Exact Scoreline Log-Likelihood MLE**: Our Syndicate's upgraded generative scoreline super-model unifying four real-football adjustments on top of vanilla Dixon-Coles:
+  1. **Bivariate Shared Tempo ($\lambda_3$)**: Models open-game chaos where one early goal triggers end-to-end scoring by *both* sides ($2\text{-}2$, $3\text{-}2$, $3\text{-}1$, $4\text{-}2$).
+  2. **Overdispersed Negative Binomial Tails ($\kappa$)**: Relaxes Poisson's rigid $\text{Var} = \text{Mean}$ assumption ($\text{Var} = \lambda + \kappa \lambda^2$) to capture modern blowout tails ($4\text{-}0$, $4\text{-}1$, $5\text{-}2$).
+  3. **Diagonal Draw Inflation ($\delta$) + Dixon-Coles Coupling ($\rho$)**: Explicitly boosts the entire draw diagonal ($0\text{-}0, 1\text{-}1, 2\text{-}2, \dots$) via $(1-\delta)P + \delta D_{\text{diag}}$ alongside low-score correlation $\rho$, fixing Poisson's classic draw underestimation.
+  4. **Exact Scoreline Log-Likelihood MLE (`scale_H`, `scale_A`, $\rho$, $\kappa$, $c_3$, $\delta$)**: Fits every parameter strictly on Validation (`Val-900`) by maximizing the exact log-probability assigned to the *actual observed scoreline* $-\sum \log P(H_i, A_i)$ — guaranteeing forward-coherent `Over 2.5`, `BTTS`, `Double Chance`, and `Most Likely Score` probabilities all flow from a single calibrated $10\times 10$ matrix.
 * **Weibull Count Process (Boshnakov et al., 2017)**: Replaces Poisson inter-arrival times (memoryless exponential) with Weibull distributions; models duration dependence and game state momentum.
 
 ### 2.2 Latent Skill & Dynamic Rating Systems

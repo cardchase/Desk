@@ -1,8 +1,0 @@
-Strategy,Brier,LogLoss,Accuracy,MeanPredOver,ActualOver
-S0 Baseline Copula,0.2473,0.6877,54.0,55.9,56.0
-S1 Negative Binomial NB2,0.2472,0.6875,55.0,54.7,56.0
-S2 Asymmetric Mixture Copula,0.2473,0.6877,54.33,54.33,56.0
-S3 Direct Binary Classifier,0.2482,0.6902,51.67,54.01,56.0
-S4 Market-Augmented Classifier,0.2367,0.6663,58.67,55.81,56.0
-S5 Dual-Engine Synthesis,0.2472,0.6876,50.33,54.17,56.0
-S6 Isotonic Calibrated Totals,0.2541,0.72,51.0,54.81,56.0

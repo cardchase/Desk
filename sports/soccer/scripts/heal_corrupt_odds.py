@@ -642,7 +642,10 @@ class CorruptOddsHealer:
                 old_clean = validate_and_sanitize_odds(dict(row))
                 merged = {}
                 for h in HEADERS:
-                    if h in STRING_COLS:
+                    if h in ("Country", "Competition", "Season"):
+                        # NEVER let a /h2h/ re-scrape overwrite an already-assigned Country/Competition/Season!
+                        merged[h] = old_clean.get(h) if old_clean.get(h) not in (None, "") else fresh_clean.get(h)
+                    elif h in STRING_COLS:
                         merged[h] = fresh_clean.get(h) if fresh_clean.get(h) not in (None, "") else old_clean.get(h)
                     else:
                         merged[h] = fresh_clean.get(h)

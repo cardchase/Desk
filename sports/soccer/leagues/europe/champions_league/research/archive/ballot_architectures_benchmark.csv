@@ -1,9 +1,0 @@
-Architecture,OptA_Bets,OptA_Wins,OptA_WinRate_%,OptA_Profit_u,OptA_ROI_%,OptA_MaxDD_u,Tiered_Stake_u,Tiered_Profit_u,Tiered_ROI_%,BTTS_Val_Bets,BTTS_Val_Profit_u,BTTS_Val_ROI_%,Combined_Bets,Combined_Profit_u,Combined_ROI_%
-1. Standalone HistGB Poisson,53,27,50.94,5.67,10.7,5.0,140.0,5.74,4.1,134,7.93,5.92,187,13.6,7.27
-2. Standalone LightGBM Poisson,49,25,51.02,5.95,12.14,6.1,134.0,1.27,0.95,127,2.39,1.88,176,8.34,4.74
-3. Standalone TabNet Regressor,61,28,45.9,-5.01,-8.21,14.68,153.0,-9.32,-6.09,154,7.74,5.03,215,2.73,1.27
-4. Standalone FT-Transformer,63,30,47.62,-0.66,-1.05,8.0,159.0,-5.64,-3.55,167,5.06,3.03,230,4.4,1.91
-5. Ballot A: Pure Tree Consensus (HistGB+LGBM),47,25,53.19,8.2,17.45,5.1,136.0,7.35,5.4,125,5.85,4.68,172,14.05,8.17
-6. Ballot B: Tree + Transformer (50/50),54,28,51.85,4.69,8.69,6.25,142.0,4.22,2.97,151,9.23,6.11,205,13.92,6.79
-7. Ballot C: Tri-Paradigm (40% Tree / 30% TabNet / 30% Trans),57,31,54.39,7.95,13.95,5.51,139.0,10.02,7.21,144,7.99,5.55,201,15.94,7.93
-8. Ballot D: Grand Quad Super-Engine (Champion),58,32,55.17,10.84,18.69,5.31,142.0,11.94,8.41,141,4.7,3.33,199,15.54,7.81
