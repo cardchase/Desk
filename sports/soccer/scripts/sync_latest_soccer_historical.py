@@ -83,11 +83,14 @@ def is_other_writer_running() -> Optional[str]:
     """Checks if `soccer_historical.py` or `heal_corrupt_odds.py --merge` is active."""
     try:
         import psutil
-        for p in psutil.process_iter(["name", "cmdline"]):
+        my_pid = os.getpid()
+        for p in psutil.process_iter(["pid", "name", "cmdline"]):
+            if p.info.get("pid") == my_pid:
+                continue
             cmd = " ".join(p.info["cmdline"] or [])
             if "python" not in (p.info["name"] or "").lower():
                 continue
-            if "soccer_historical.py" in cmd:
+            if "soccer_historical.py" in cmd and "sync_latest_soccer_historical.py" not in cmd:
                 return "soccer_historical.py"
             if "heal_corrupt_odds.py" in cmd and "--merge" in cmd:
                 return "heal_corrupt_odds.py --merge"
