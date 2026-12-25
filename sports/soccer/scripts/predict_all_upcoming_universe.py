@@ -602,6 +602,19 @@ def main() -> None:
     if "URL" in raw_df.columns:
         raw_df = raw_df.drop_duplicates(subset=["URL"]).copy()
     clean_df, _ = sanitize_odds_dataframe(raw_df)
+    # Upcoming OddsPortal O/U summary rows report cross-book best prices (sharp -1.5%..+2.0% overround),
+    # which single-bookmaker [2%, 18%] historical vig checks null out. Restore mathematically valid
+    # sharp cross-book pairs (-1.5%..+18.0% overround) for upcoming display & Tempo/BTTS Shock math.
+    for c_over, c_under in [("OU25_Over", "OU25_Under"), ("BTTS_Yes", "BTTS_No")]:
+        if c_over in raw_df.columns and c_under in raw_df.columns:
+            ro = pd.to_numeric(raw_df[c_over], errors="coerce")
+            ru = pd.to_numeric(raw_df[c_under], errors="coerce")
+            overround = (1.0 / ro) + (1.0 / ru)
+            valid_sharp = (ro > 1.01) & (ru > 1.01) & (overround >= 0.985) & (overround <= 1.18)
+            restore_mask = valid_sharp & (clean_df[c_over].isna() | clean_df[c_under].isna())
+            if restore_mask.any():
+                clean_df.loc[restore_mask, c_over] = ro.loc[restore_mask]
+                clean_df.loc[restore_mask, c_under] = ru.loc[restore_mask]
     clean_df["HomeTeam"] = clean_df["HomeTeam"].map(canonicalize_team_name)
     clean_df["AwayTeam"] = clean_df["AwayTeam"].map(canonicalize_team_name)
     clean_df["Date_Clean"] = pd.to_datetime(clean_df["Date"], format="mixed", errors="coerce")
