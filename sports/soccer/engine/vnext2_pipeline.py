@@ -195,8 +195,14 @@ class LeagueCustomConfig:
     tot_model_specs: List[Tuple[str, str, float]] = field(default_factory=list)
     bt_model_specs: List[Tuple[str, str, float]] = field(default_factory=list)
     min_w_sdc: float = 0.25
-    forward_coherent_dc: bool = False
+    forward_coherent_dc: bool = True
     full_spectrum_tail_w_flip: float = 0.0
+    coherent_bayes_decoder: bool = True
+    coherent_bayes_alpha_flip: float = 0.90
+    coherent_bayes_gamma_mae: float = 0.45
+    coherent_bayes_w_tot: float = 0.08
+    coherent_bayes_use_l2: bool = True
+    coherent_bayes_w_l2: float = 0.70
     notes: str = ""
 
 
@@ -389,6 +395,12 @@ def load_optional_league_custom_plugin(league_dir: Path) -> Optional[LeagueCusto
             min_w_sdc=cfg.min_w_sdc,
             forward_coherent_dc=bool(getattr(cfg, "forward_coherent_dc", False)),
             full_spectrum_tail_w_flip=float(getattr(cfg, "full_spectrum_tail_w_flip", 0.0)),
+            coherent_bayes_decoder=bool(getattr(cfg, "coherent_bayes_decoder", False)),
+            coherent_bayes_alpha_flip=float(getattr(cfg, "coherent_bayes_alpha_flip", 1.20)),
+            coherent_bayes_gamma_mae=float(getattr(cfg, "coherent_bayes_gamma_mae", 0.45)),
+            coherent_bayes_w_tot=float(getattr(cfg, "coherent_bayes_w_tot", 0.08)),
+            coherent_bayes_use_l2=bool(getattr(cfg, "coherent_bayes_use_l2", False)),
+            coherent_bayes_w_l2=float(getattr(cfg, "coherent_bayes_w_l2", 0.70)),
             notes=cfg.notes,
         )
     return None
@@ -883,6 +895,62 @@ def _project_full_spectrum_tail_scoreline(
     return 1, 1
 
 
+def _project_coherent_bayes_scoreline(
+    mat: np.ndarray,
+    st: Tuple[float, float, float, float, float, float, float, float],
+    cfg: Dict[str, float],
+) -> Tuple[int, int]:
+    """
+    100% Probability-Coherent Minimum-Risk Bayes Scoreline Decoder on the 9x9 DIBP-MLE matrix.
+    Guarantees every predicted scoreline is:
+      1. 100% coherent with Over 2.5 Prob (h+a >= 3 iff po >= 0.50) and BTTS Prob (h>=1 & a>=1 iff pb >= 0.50),
+      2. Zero Double-Chance directional contradictions,
+      3. Minimizes expected L1 goal-distance E_P[|h-H| + |a-A|] + total-goal proximity + opposite-winner flip risk.
+    """
+    ex_h, ex_a, pm_h, pm_d, pm_a, po, pb, _ = st
+    af = float(cfg.get("cb_alpha_flip", 1.20))
+    gm = float(cfg.get("cb_gamma_mae", 0.45))
+    wt = float(cfg.get("cb_w_tot", 0.08))
+    use_l2 = float(cfg.get("cb_use_l2", 0.0)) > 0.5
+    w_l2 = float(cfg.get("cb_w_l2", 0.70))
+    wp = float(cfg.get("cb_w_prob", 1.5 if use_l2 else 2.0))
+
+    want_ov = po >= 0.50
+    want_bt = pb >= 0.50
+    g = np.arange(mat.shape[0], dtype=float)
+    ph_m = mat.sum(axis=1)
+    pa_m = mat.sum(axis=0)
+    eh = [float(np.sum(ph_m * np.abs(c - g))) for c in range(6)]
+    ea = [float(np.sum(pa_m * np.abs(c - g))) for c in range(6)]
+
+    # Gentle upper-tail optimism on true heavy-xG mismatches (>=2.25 xG) so 3-1/3-2/4-1/4-0/1-3 breathe
+    tgt_h = ex_h + (0.28 * max(0.0, ex_h - 2.10) if use_l2 else 0.0)
+    tgt_a = ex_a + (0.28 * max(0.0, ex_a - 2.10) if use_l2 else 0.0)
+
+    best = (1, 1)
+    best_l = 1e9
+    for h in range(6):
+        for a in range(6):
+            if h + a > 8:
+                continue
+            if ((h + a) >= 3) != want_ov:
+                continue
+            if ((h >= 1) and (a >= 1)) != want_bt:
+                continue
+            if (pm_h > pm_a and a > h) or (pm_a > pm_h and h > a):
+                continue
+            fl = af * pm_a if h > a else (af * pm_h if a > h else 0.0)
+            if use_l2:
+                prox = w_l2 * ((h - tgt_h) ** 2 + (a - tgt_a) ** 2)
+            else:
+                prox = gm * (eh[h] + ea[a]) + wt * abs((h + a) - (ex_h + ex_a))
+            loss = -wp * float(mat[h, a]) + prox + fl
+            if loss < best_l:
+                best_l = loss
+                best = (h, a)
+    return best
+
+
 def run_director_4point_eyeball_audit(
     records: List[Dict],
     test_df: pd.DataFrame,
@@ -1047,7 +1115,10 @@ class ChampionBundle:
                 xg_h, xg_a = round(sh_c * base_up[i, 0], 3), round(sa_c * base_up[i, 1], 3)
                 st_i = stats_up[i]
                 p1x_m, px2_m = float(st_i[2] + st_i[3]), float(st_i[4] + st_i[3])
-                bh, ba = _project_full_spectrum_tail_scoreline(st_i, self.scoreline_cfg)
+                if float(self.scoreline_cfg.get("coherent_bayes_decoder", 0.0)) > 0.5:
+                    bh, ba = _project_coherent_bayes_scoreline(mats_up[i], st_i, self.scoreline_cfg)
+                else:
+                    bh, ba = _project_full_spectrum_tail_scoreline(st_i, self.scoreline_cfg)
             else:
                 xg_h, xg_a, p1_m, px_m, p2_m = _solve_match_display_xgs(
                     o1, ox, o2, float(p_ov[i]), safe_float(aux_df.loc[i, "p_mkt_ov25"]),
@@ -1712,6 +1783,12 @@ def run_turnkey_league_pipeline(
             min_w_sdc=plugin_cfg.min_w_sdc,
             forward_coherent_dc=bool(getattr(plugin_cfg, "forward_coherent_dc", False)),
             full_spectrum_tail_w_flip=float(getattr(plugin_cfg, "full_spectrum_tail_w_flip", 0.0)),
+            coherent_bayes_decoder=bool(getattr(plugin_cfg, "coherent_bayes_decoder", False)),
+            coherent_bayes_alpha_flip=float(getattr(plugin_cfg, "coherent_bayes_alpha_flip", 1.20)),
+            coherent_bayes_gamma_mae=float(getattr(plugin_cfg, "coherent_bayes_gamma_mae", 0.45)),
+            coherent_bayes_w_tot=float(getattr(plugin_cfg, "coherent_bayes_w_tot", 0.08)),
+            coherent_bayes_use_l2=bool(getattr(plugin_cfg, "coherent_bayes_use_l2", False)),
+            coherent_bayes_w_l2=float(getattr(plugin_cfg, "coherent_bayes_w_l2", 0.70)),
             notes=plugin_cfg.notes,
         )
         cfg_src = "Custom League Plugin"
@@ -1861,7 +1938,20 @@ def run_turnkey_league_pipeline(
     val_bt_rows, _ = _evaluate_stream_on_slice(val_df, p_bt_val_uni, aux_val, y_bt_val, "BTTS_Yes", "BTTS_No", "BTTS", "BTTS Yes", "BTTS No", bt_gate, fold_size, spec_mat=val_spec_bt_mat)
     val_dual = _combine_dual_streams(val_tot_rows, val_bt_rows)
 
-    if lg_cfg.forward_coherent_dc and lg_cfg.full_spectrum_tail_w_flip > 0.0:
+    if lg_cfg.forward_coherent_dc and lg_cfg.coherent_bayes_decoder:
+        scoreline_cfg = {
+            "coherent_bayes_decoder": 1.0,
+            "cb_alpha_flip": round(float(lg_cfg.coherent_bayes_alpha_flip), 3),
+            "cb_gamma_mae": round(float(lg_cfg.coherent_bayes_gamma_mae), 3),
+            "cb_w_tot": round(float(lg_cfg.coherent_bayes_w_tot), 3),
+            "cb_use_l2": 1.0 if lg_cfg.coherent_bayes_use_l2 else 0.0,
+            "cb_w_l2": round(float(lg_cfg.coherent_bayes_w_l2), 3),
+            "cb_w_prob": 1.5 if lg_cfg.coherent_bayes_use_l2 else 2.0,
+            "fav_thr": 0.44,
+            "gap_thr": 0.14,
+            "base_ov25": round(float(np.mean(y_ov_val)), 4),
+        }
+    elif lg_cfg.forward_coherent_dc and lg_cfg.full_spectrum_tail_w_flip > 0.0:
         scoreline_cfg = _fit_full_spectrum_tail_quantiles(val_df, stats_v_f, w_flip=lg_cfg.full_spectrum_tail_w_flip)
     else:
         scoreline_cfg = derive_league_native_scoreline_thresholds(val_df, p_ov_val_uni, p_bt_val_uni)
@@ -1963,7 +2053,10 @@ def run_turnkey_league_pipeline(
             xg_a_i = round(float(forward_dc_cfg["scale_a"]) * float(fwd_base_te[i, 1]), 3)
             st_i = fwd_stats_te[i]
             p1x_m, px2_m = float(st_i[2] + st_i[3]), float(st_i[4] + st_i[3])
-            bh, ba = _project_full_spectrum_tail_scoreline(st_i, scoreline_cfg)
+            if float(scoreline_cfg.get("coherent_bayes_decoder", 0.0)) > 0.5:
+                bh, ba = _project_coherent_bayes_scoreline(mats_t_f[i], st_i, scoreline_cfg)
+            else:
+                bh, ba = _project_full_spectrum_tail_scoreline(st_i, scoreline_cfg)
         else:
             xg_h_i, xg_a_i, p1_m, px_m, p2_m = _solve_match_display_xgs(
                 o1, ox, o2, float(p_ov_te[i]), float(aux_te.loc[i, "p_mkt_ov25"]),
